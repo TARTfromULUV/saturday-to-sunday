@@ -3,6 +3,13 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.1.9 — The draft, before it happens
+
+- **Fixed: a class Madden hasn't drafted yet read as drafted.** A player's card said "Drafted 2031 · Went R1 · Pick 1" as soon as MyDynasty sent the class to Madden. On a linked pair it now says Projected, with "Madden hasn't drafted yet", until Madden's draft has run.
+- **Fixed: the Big Board's rows for players who had declared opened nothing.** Once a player left the roster at Players Leaving, the board lost his school and position and his row had no card to open. The board now finds the players who left this year, so each row shows who he is and opens his card.
+- **Fixed: the recruiting class year was missing on a player's card in the offseason** and for a player who had left, which is most of the cards you open in December. It shows all year now.
+- **A redshirt the save doesn't mark is read from the draft board.** A card that said "Junior" for the board's "RS JR" says "Redshirt Junior", and his recruiting class is counted a year earlier to match.
+
 ## 2.1.8 — Edit a storyline
 
 - **You can edit a storyline you gave the paper.** On Your storyline, Edit opens its headline and what it is about; Save hands the paper the new words. The next issue follows the storyline as it reads now, so a story that has turned from fact to talk can be told that way. It stays the lead if it was, and it ends when it was going to. A storyline that has ended can't be changed.
