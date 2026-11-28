@@ -3,6 +3,10 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.1.8 — Edit a storyline
+
+- **You can edit a storyline you gave the paper.** On Your storyline, Edit opens its headline and what it is about; Save hands the paper the new words. The next issue follows the storyline as it reads now, so a story that has turned from fact to talk can be told that way. It stays the lead if it was, and it ends when it was going to. A storyline that has ended can't be changed.
+
 ## 2.1.7 — Connect ChatGPT, again
 
 - **Fixed: closing ChatGPT's sign-in window left Connect stuck.** S2S kept waiting on the window you had closed, for up to ten minutes, and Connect did nothing new. Now Connect ends the sign-in that is waiting and opens the window again, and the waiting message has its own "Closed that window? Open it again".
