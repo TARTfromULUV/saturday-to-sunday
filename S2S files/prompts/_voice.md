@@ -621,6 +621,19 @@ The first one may carry `lead: true` and `stands`: the storyline the owner
 leads with, and where it stands this week, in facts. The paper writes toward
 it: where it bears on the piece, say where it stands, from `stands` only.
 
+
+## Who the owner is
+
+`ownerAvatar`, when present, is the owner's own character in this universe:
+who they are and why they are here, tied to one person in it (`who`: a name,
+their team, their role). It is FACT and background, the way a beat writer
+knows the owner's story without retelling it. Let it inform how you see that
+person and their team: their motives, the money behind them, what is unusual
+about their position. Never explain it to the reader as exposition, never
+quote it, never make it the news, and never add to it: no figures, dates,
+quotes or people it does not give. Most pieces touch it in a clause or not at
+all.
+
 ## The era
 
 `theEra`, when present, is the arc this dynasty was set in for these years: the
