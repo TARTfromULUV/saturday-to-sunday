@@ -3,6 +3,17 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.9 — The Arc up top, and Ask Claude
+
+- **The Arc is the first tile in the top bar.** Tap it and it drops down: what needs you, Read my save, the Arc's six sections, the TV map, the Winter Meetings, Storylines, and the app's own Settings, How it works, Features, Support and About. It replaces Learn more. A red dot means a setting changed in the game and is waiting on you.
+- **The top bar tells the truth outside the season.** Hours say Locked when there are none to spend, and the stage and the weeks to the lock share one tile.
+- **The preseason home looks like the season's.** The four squares are there (Marketplace, Game Day and Coach open in week 1; Send pulses), with the paper's story, a This week calendar and your storyline under them. The season's home gets the same widgets.
+- **Marketplace views and filters.** Your board shows By sponsorship, with the front-runner named, or Closest to close, every company by its bar. Filter by open only, ready to sit down, saved, big money, or through a booster.
+- **Theo's tiers show the trade.** Each tier says how many program points his pay takes from the game, and which partners it holds steady against the ones left for you to keep up.
+- **Ask Claude about your league.** From the Arc: pick a topic (the postseason, TV contracts, conferences, the charter, money, storylines) and download a brief for Claude, with your league's state, where its folder is, and how to answer. Paste Claude's answer back: its storylines go to the paper, its notes on the league's record.
+- **Player cards keep the class short.** FR, SO (RS) and so on.
+- **No more money share.** Theo's pay comes straight off your budget; the rest goes into the game.
+
 ## 2.2.8 — Settings watched, and bowls by tier
 
 - **Change a setting in the game, and S2S asks about it.** Each read of your save keeps your Dynasty Settings and the All in One mod's playoff settings. Anything that moved since the last read shows up on the Arc in plain words ("Playoff teams changed in the game: 12 → 16"). Keep it with a reason and the paper writes it as news; change it back and the question closes itself. Read my save on the Arc reads your save on the spot.
