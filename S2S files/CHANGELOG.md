@@ -3,6 +3,13 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.3 — The Arc in one list, and Storylines in one place
+
+- **The Arc is one list.** In AD mode, every league setting is a row under its topic: Money, TV, Players, Postseason, Conferences and Grades. A setting S2S keeps has an Edit button: pick a value, add your reason if you want the paper to have it, and save. One only the game can change says where it lives in the game, and whether your save matches.
+- **Seven more settings you can change from the phone:** booster money, how TV deals renew, the transfer portal, realignment, how big a conference can grow, rumors and shock years. Each one can go back to the Arc's setting.
+- **What doesn't match, up top.** If your save is off from the Arc (the portal settings, a conference move still to make in the game), the Arc says so first.
+- **Storylines, in one place.** Your storyline screen is now Storylines, under Learn more: your team's lead, and the league's notes and penalties, which used to be rulings on the Arc. The old storylines page in Settings is gone; links to it open Storylines. Write a story about something that happened still has its own page.
+
 ## 2.2.2 — Postseason payouts, and the week's total
 
 - **Postseason payouts are yours to set.** On the Arc, under the TV deals: what the conference title game, a bowl, and each round of the playoff pay a school. Set one with your reason and it pays that from the next game booked; the paper reports it. Undo puts the old amount back.
