@@ -3,6 +3,13 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.8 — Settings watched, and bowls by tier
+
+- **Change a setting in the game, and S2S asks about it.** Each read of your save keeps your Dynasty Settings and the All in One mod's playoff settings. Anything that moved since the last read shows up on the Arc in plain words ("Playoff teams changed in the game: 12 → 16"). Keep it with a reason and the paper writes it as news; change it back and the question closes itself. Read my save on the Arc reads your save on the spot.
+- **The playoff, read from your save.** The Arc's playoff row now shows what your save has against what the Arc wants.
+- **The charter's bill.** With a charter on file, your school's move to another league costs it: the exit fee at the first Recap in the new league, the grant of rights each year it runs, and half the conference share while new. It's a row of its own in what you raised.
+- **Bowls pay by tier.** Each bowl's tier (flagship, major, regional, minor) is read from your save's bowl tie-ins, and a bowl pays by its tier, tilted by the Arc. Set any tier's payout on the Arc, under Postseason.
+
 ## 2.2.7 — The offseason runs the Arc
 
 - **The charter.** Each conference now has rules for leaving it: an exit fee, the grant of rights, and what a new member gets. Set them on the Arc, under The charter. With a charter on file, a school only moves if it comes out ahead within six years, and each move on the table says whether it's worth it. With none, schools move as before.
