@@ -3,6 +3,10 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.4 — Who you are
+
+- **Who you are, on Storylines.** Tell the paper who your character is and why they're here, tied to a coach or player you pick from a search of your save. The writers keep it as background for every piece about that person or their team. It never runs as news and never ends. Any storyline can be made Who you are from its Edit, and back.
+
 ## 2.2.3 — The Arc in one list, and Storylines in one place
 
 - **The Arc is one list.** In AD mode, every league setting is a row under its topic: Money, TV, Players, Postseason, Conferences and Grades. A setting S2S keeps has an Edit button: pick a value, add your reason if you want the paper to have it, and save. One only the game can change says where it lives in the game, and whether your save matches.

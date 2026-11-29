@@ -378,6 +378,19 @@ They are FACT, stated as owner news. Use one only where it bears on the piece
 pieces will not mention them, and none repeats them wholesale. Never add to
 them: no figures, quotes, dates or people they do not give.
 
+
+## Who the owner is
+
+`ownerAvatar`, when present, is the owner's own character in this universe:
+who they are and why they are here, tied to one person in it (`who`: a name,
+their team, their role). It is FACT and background, the way a beat writer
+knows the owner's story without retelling it. Let it inform how you see that
+person and their team: their motives, the money behind them, what is unusual
+about their position. Never explain it to the reader as exposition, never
+quote it, never make it the news, and never add to it: no figures, dates,
+quotes or people it does not give. Most pieces touch it in a clause or not at
+all.
+
 ## The college era
 
 `theEra`, when present, is the era of the college game this site's NFL league
