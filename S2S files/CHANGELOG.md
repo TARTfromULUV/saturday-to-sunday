@@ -3,6 +3,11 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.11 — Spent hours lock, and you know when it's sent
+
+- **Spent hours are spent.** Taking back one thing you spent hours on is gone, and so is Reset the week: both let you see what a company thinks, then take the hours back. The hours drop-down lists where your week went.
+- **You know when it's sent.** Once you send, the hours tile turns green (Sent ✓), Office and Discover in the bottom bar get a green tick, and Send drops you back on your Office. Tap Sent to see where your hours went.
+
 ## 2.2.10 — The game is the truth, and take back your hours
 
 - **The game is the truth.** A setting that lives in the game is read from your save and shown as it is. The Arc's playoff row says what your save has ("16 teams · byes standard · seeded bracket") and never calls your save off. No more "set the playoff" to-do once S2S can read it.
