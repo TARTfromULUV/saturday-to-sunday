@@ -3,6 +3,12 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.7 — The offseason runs the Arc
+
+- **The charter.** Each conference now has rules for leaving it: an exit fee, the grant of rights, and what a new member gets. Set them on the Arc, under The charter. With a charter on file, a school only moves if it comes out ahead within six years, and each move on the table says whether it's worth it. With none, schools move as before.
+- **The Winter Meetings vote on the whole Arc.** Every setting and every charter rule comes up, one at a time, with how the room voted. Your vote counts twice and you can overrule. What carries is set when you close, the meetings say what happened, and the paper covers it.
+- **Learn more drives it.** When the Winter Meetings are open, a banner leads Learn more. The Arc opens in place: each of its sections jumps straight to its settings.
+
 ## 2.2.6 — Settings, tidied
 
 - **Front Office shows what AD mode uses.** With AD mode on, Settings ▸ Front Office is two rows: open AD mode, or use the old office on this device instead. The old office's own settings (its AD phone, League view, the Budget's second grades, its role, Coach mode and Lock once sent) only touched the old office, so they show only while it's the one the Office button opens.
