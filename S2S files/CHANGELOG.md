@@ -3,6 +3,17 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.2 — Postseason payouts, and the week's total
+
+- **Postseason payouts are yours to set.** On the Arc, under the TV deals: what the conference title game, a bowl, and each round of the playoff pay a school. Set one with your reason and it pays that from the next game booked; the paper reports it. Undo puts the old amount back.
+- **Pieces a week is the week's total.** The number in Settings now counts every piece a league writes that week, the extras included (the team notebook, mock drafts, awards, tributes). Until now those ran on top, so 3 a week wrote about 8. If you want what you had, raise the number. The Column and Picks always run first.
+
+## 2.2.1 — Buy games, and the bracket in the Yearbook
+
+- **The playoff bracket is in the Yearbook.** Each college season's bracket is now kept as it was played, and the Yearbook's champions page shows it: every round, the scores, the bowls, who had a bye. If you use MyDynasty, your past seasons are filled in from its yearly snapshots the next time S2S catches up (it runs by itself once after this update).
+- **Past brackets, one tap from the playoff picture.** Under the playoff picture (college and NFL) there is a row of past seasons; a tap opens that year's Yearbook on its bracket.
+- **Buy games, read from MyDynasty.** If you set buy games in MyDynasty's scheduler, AD mode's Money (The numbers) now shows them: each game you pay for or are paid for, what you earned, what you paid, and the net, in dollars. S2S only reads them. MyDynasty moves those points in your save itself, so they are not added to what you raise.
+
 ## 2.2.0 — The Arc, as a sandbox
 
 - **The Arc has a settings sheet.** One screen lists every part of the Arc, who keeps it (S2S or the game), every conference's TV deal, your rulings, and the Arc year by year.

@@ -168,9 +168,11 @@ folder; your dynasties and settings are stored elsewhere and aren't touched.
 
 ### Does this use up my ChatGPT allowance?
 
-Not much: a full season is about a fifth of Free's month at 4 articles an
-issue. To write less, lower the pieces a week (Universe ▸ Every week) and turn
-SportsCenter off under Writer. Settings ▸ Usage shows this month's share.
+A piece is about 0.3% of ChatGPT Free's allowance, so roughly 350 pieces use it
+up. Pieces a week counts every piece a league writes that week, so 4 a week for
+a 28-week season is about a third, and two leagues double it. To write less,
+lower Pieces a week (Universe ▸ Every week) and turn SportsCenter off under
+Writer. Settings ▸ Usage shows what's left.
 
 ---
 
