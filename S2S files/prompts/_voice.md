@@ -641,6 +641,22 @@ piece needs it, and no piece explains the whole era. Never add to it: no deal,
 figure, network, move or school it does not give. A move at `talk` is talk;
 only `official` is done.
 
+**Rulings.** `theEra.rulings`, when present, is what the league's commissioner
+(the person playing) has set, and it outranks everything else in the era.
+`facts` are done and reported as done: a TV deal as it now stands (`tvDeal`:
+the networks, a `streaming` partner, the money a school, the last year, and
+what it was before) or a `penalty` on a school and how long it runs. Each
+carries its `why`: that is the reason the story gives, in your words, never
+replaced by another. `context` is a note about a conference, a school or the
+sport: use what it says and do not contradict it; where it says something is
+only talk, write it as talk.
+
+You may speculate past the rulings (who might follow, what a deal makes
+possible, how a rival reacts), and a business or realignment piece is better
+for it. Speculation is always written as speculation: sources say, the talk
+is, it would not surprise anyone. It never states a deal, a figure, a network,
+a move or a penalty that the rulings and the era do not give as done.
+
 
 **When and where a game airs.** A game still to be played carries `broadcast`:
 its day, kickoff and network ("Saturday, 7:00 PM ET, NBC"). Whenever you say

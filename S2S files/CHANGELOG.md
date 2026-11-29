@@ -3,6 +3,19 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.0 — The Arc, as a sandbox
+
+- **The Arc has a settings sheet.** One screen lists every part of the Arc, who keeps it (S2S or the game), every conference's TV deal, your rulings, and the Arc year by year.
+- **Rulings.** Set any conference's TV deal yourself (networks, a streaming partner, money a school, the last year) with the reason; add a penalty on a school or a league; add a note that only gives the writers context. Each can be undone. The writers report a ruling as fact with your reason, use a note as background, and write anything past that as talk.
+- **The Arc's transfer settings are written at Send.** When the Arc wants different portal settings than your save has, Send writes them (a backup first, read back after). "Keep mine" turns that off. What only the game can change (a conference move, the playoff format, conference rules) is a to-do list on Send.
+- **Changed in the game.** A school moved in the conference editor, the transfer settings, or a conference's rules changed in the game and not on file: your office and the Arc ask about it. Say it is part of the Arc (with a reason the paper writes from), or that you'll put it back. Left alone through two more weeks of play, it is taken as part of the Arc.
+- **A Transfer Week copy of your save.** S2S keeps a copy the first time it reads a save in Transfer Week. The Arc can roll the save back to it (asked twice; the save you have is backed up first).
+- **Your word on a story.** Under any college story: a box to tell the writers what they should know about it. It goes into the next issue as background.
+- **Conference prestige moves sponsor money.** A sponsorship pays up to a tenth more in a top-graded conference and a tenth less at the bottom. The Arc says where you stand.
+- **Discover: charts, rulings and the rumour mill.** The Paper's business writer posts charts (TV money by league, where your money comes from, the gate game by game); a tap opens the Paper's Business page. Your rulings run as news. The Rumour Mill carries conference talk, marked as talk.
+- **The Paper's Business pages.** Wire ▸ Business opens with every league's TV money as a chart and lists what is on the record (rulings and their reasons). A program's Business tab leads with its league's money: the TV deal a school, the partners, how long, and any penalty in force.
+- **Not in this version:** buy games. That waits on a look at what MyDynasty keeps in your folder.
+
 ## 2.1.9 — The draft, before it happens
 
 - **Fixed: a class Madden hasn't drafted yet read as drafted.** A player's card said "Drafted 2031 · Went R1 · Pick 1" as soon as MyDynasty sent the class to Madden. On a linked pair it now says Projected, with "Madden hasn't drafted yet", until Madden's draft has run.
