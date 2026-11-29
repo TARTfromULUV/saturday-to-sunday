@@ -3,6 +3,11 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.5 — The TV map
+
+- **One card a league.** On the TV map, each league's card shows its deal in full, then one row a school: S2S's rough read of how it feels (For it, Fine, Sore, Leaving) and why, such as its prime-time window or being pushed to streaming.
+- **The TV map has a page of its own.** Open it from AD mode's Learn more, or from the TV section of the Arc. It's still in the Wire, under Business.
+
 ## 2.2.4 — Who you are
 
 - **Who you are, on Storylines.** Tell the paper who your character is and why they're here, tied to a coach or player you pick from a search of your save. The writers keep it as background for every piece about that person or their team. It never runs as news and never ends. Any storyline can be made Who you are from its Edit, and back.

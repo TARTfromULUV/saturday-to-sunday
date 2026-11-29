@@ -5601,11 +5601,14 @@ table.cls .cls-conf { display: block; margin-left: 1.3rem; font-size: .7rem; col
 .tvm-issues { margin: 0 .8rem .6rem 1.9rem; padding: 0; font-size: .84rem; display: grid; gap: .2rem; }
 .tvm-sub { margin: .4rem .8rem .2rem; font: 800 .64rem var(--ui); letter-spacing: .12em; text-transform: uppercase; color: var(--shell-faint); }
 .tvm-schools { margin: 0 .6rem .6rem; display: grid; gap: .1rem; }
-.tvm-s { display: grid; grid-template-columns: auto 1fr; column-gap: .45rem; align-items: start; padding: .4rem .3rem; border-top: 1px solid var(--shell-hair); font-size: .83rem; }
+.tvm-s { display: grid; gap: .15rem; padding: .45rem .3rem; border-top: 1px solid var(--shell-hair); font-size: .83rem; }
+.tvm-sh { display: flex; align-items: center; gap: .45rem; min-width: 0; } .tvm-sh .tvm-feel { margin-left: auto; }
+.tvm-feel { font: 700 .66rem var(--ui); font-style: normal; letter-spacing: .04em; border-radius: 999px; padding: .1rem .5rem; background: var(--shell-hair); color: var(--shell-faint); white-space: nowrap; }
+.tvm-feel.up { background: rgba(26,122,60,.14); color: #1a7a3c; } .tvm-feel.dn { background: rgba(196,41,31,.12); color: #c4291f; } .tvm-feel.out { background: rgba(196,41,31,.2); color: #c4291f; }
+.tvm-sub i { font-style: normal; font-weight: 600; letter-spacing: 0; text-transform: none; margin-left: .3rem; }
+.tvm > .tvd { margin: .2rem .6rem .5rem; }
 .tvm-s:first-child { border-top: 0; }
-.tvm-s img, .tvm-s .sw { grid-row: span 2; margin-top: .1rem; }
 .tvm-s span { color: var(--shell-soft, var(--shell-faint)); }
-.tvm-s.out b::after { content: ' · eyeing the exit'; font-weight: 600; color: #c4291f; font-size: .72rem; }
 .tvm-s.ours { background: rgba(200,16,46,.05); border-radius: 8px; }
 .tvm-deal { margin: 0 .6rem .7rem; }
 .tvm-deal > summary { cursor: pointer; font-size: .82rem; font-weight: 700; color: var(--link, #0a84ff); padding: .2rem .2rem; }
