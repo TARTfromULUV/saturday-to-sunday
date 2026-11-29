@@ -3,6 +3,13 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.10 — The game is the truth, and take back your hours
+
+- **The game is the truth.** A setting that lives in the game is read from your save and shown as it is. The Arc's playoff row says what your save has ("16 teams · byes standard · seeded bracket") and never calls your save off. No more "set the playoff" to-do once S2S can read it.
+- **Changed in the game, on file.** A Dynasty or playoff setting you change in the game shows as "your save has it now". Add why and the paper writes it as news; there's no "put it back".
+- **Take back your hours.** The hours drop-down lists what you spent your week on, each with an ×. Tap it and the hours come back; what you did after it is done again. Reset the week is there too. Until you send.
+- **The next-stop button sits on the bottom bar.** No more gap above it.
+
 ## 2.2.9 — The Arc up top, and Ask Claude
 
 - **The Arc is the first tile in the top bar.** Tap it and it drops down: what needs you, Read my save, the Arc's six sections, the TV map, the Winter Meetings, Storylines, and the app's own Settings, How it works, Features, Support and About. It replaces Learn more. A red dot means a setting changed in the game and is waiting on you.
