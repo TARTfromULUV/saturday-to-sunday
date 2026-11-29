@@ -3,6 +3,11 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.6 — Settings, tidied
+
+- **Front Office shows what AD mode uses.** With AD mode on, Settings ▸ Front Office is two rows: open AD mode, or use the old office on this device instead. The old office's own settings (its AD phone, League view, the Budget's second grades, its role, Coach mode and Lock once sent) only touched the old office, so they show only while it's the one the Office button opens.
+- **Settings is in Learn more.** AD mode's Learn more has a Settings row that opens the same Settings as Up to date at the top.
+
 ## 2.2.5 — The TV map
 
 - **One card a league.** On the TV map, each league's card shows its deal in full, then one row a school: S2S's rough read of how it feels (For it, Fine, Sore, Leaving) and why, such as its prime-time window or being pushed to streaming.
