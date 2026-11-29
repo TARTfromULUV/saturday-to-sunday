@@ -9,6 +9,8 @@ What changed in each version, newest first. The app shows this in
 - **Seven more settings you can change from the phone:** booster money, how TV deals renew, the transfer portal, realignment, how big a conference can grow, rumors and shock years. Each one can go back to the Arc's setting.
 - **What doesn't match, up top.** If your save is off from the Arc (the portal settings, a conference move still to make in the game), the Arc says so first.
 - **Storylines, in one place.** Your storyline screen is now Storylines, under Learn more: your team's lead, and the league's notes and penalties, which used to be rulings on the Arc. The old storylines page in Settings is gone; links to it open Storylines. Write a story about something that happened still has its own page.
+- **Comment on a story.** Under any college story, add a comment: it posts with a made-up reader name, marked as yours, and the writers have it as background at once. On Storylines it waits for you to say what it is: more on one of your storylines, a correction to one, a storyline of its own, background, or nothing to keep. Leave it and it stays background.
+- **Penalties say what you can do.** Each penalty on Storylines tells you how to make it real: for a bowl ban, swap the school out of its bowl in MyDynasty's bowl editor. If the school plays in the postseason anyway, the paper writes the ban as lifted (or, for one that was only reported, as never having come) and lets it go. A new penalty can be marked as only reported.
 
 ## 2.2.2 — Postseason payouts, and the week's total
 
