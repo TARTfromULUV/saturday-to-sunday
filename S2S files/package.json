@@ -1,6 +1,6 @@
 {
   "name": "s2s",
-  "version": "2.2.2",
+  "version": "2.2.3",
   "type": "module",
   "updateRepo": "TARTfromULUV/saturday-to-sunday",
   "updateBranch": "main",
@@ -24,6 +24,5 @@
   },
   "engines": {
     "node": ">=18"
-  },
-  "betaBuild": true
+  }
 }
