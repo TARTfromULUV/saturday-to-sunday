@@ -7917,6 +7917,22 @@ html[data-bare] main.bare:has(.s5) { max-width: none; width: 100%; margin: 0; pa
 /* [madden] "Closed that window? Open it again", in the sign-in's waiting line (app.js cxWaitHtml): a button that reads as a link. */
 .linkbtn { display: inline; padding: 0; background: none; border: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; }
 
-/* [madden] THE WEEK IS SENT (the owner, November 29): a green tick on Office and Discover in the dock */
-.of-tab.is-sent .fp-ic.dock { position: relative; box-shadow: inset 0 0 0 2px rgba(69,212,131,.75); }
-.dock-sent { position: absolute; top: -5px; right: -5px; width: 18px; height: 18px; border-radius: 50%; background: #2fb36b; color: #fff; font: 800 11px/18px Inter, sans-serif; text-align: center; box-shadow: 0 0 0 2px var(--ink, #0a0a0c); }
+/* [madden] FOUR, OFFICE FIRST (the owner, November 30): the S2S logo is the Office, with a gold ring and a gold label */
+.tabbar.bar1 .of-office .fp-ic.of-s2s { background: none; padding: 0; overflow: visible; }
+.tabbar.bar1 .of-office .fp-ic.of-s2s img { width: 100%; height: 100%; border-radius: 13px; box-shadow: 0 0 0 2px #fdbb30; }
+.bar1 .tab.tile.of-office, .bar1 .tab.tile.of-office.on { color: #fdbb30; }
+.bar2-four .dock-tray { display: grid; justify-items: center; align-items: center; }
+.bar2-four .fp-ic svg { color: var(--shell-ink); }
+
+/* [madden] BUSINESS IN THREE VIEWS (the owner, November 30): the Money board's rows, a bar to the leader */
+.biz-sw, .car-sw { margin: 4px 0 12px; }
+.biz-mlist { display: grid; }
+.biz-mrow { display: grid; grid-template-columns: 22px 28px minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 8px 0; border-top: 1px solid var(--rule, rgba(0,0,0,.08)); }
+.biz-mrow:first-child { border-top: 0; }
+.biz-mrow.ours { background: color-mix(in srgb, var(--accent, #c8102e) 7%, transparent); border-radius: 8px; }
+.biz-mmain { display: grid; gap: 2px; min-width: 0; }
+.biz-mmain small { color: var(--muted, #777); font-size: .72rem; }
+.biz-mbar { display: block; height: 6px; border-radius: 3px; background: var(--accent, #c8102e); margin-top: 3px; }
+.biz-mamt { font-variant-numeric: tabular-nums; }
+.biz-rate { margin-top: 8px; } .biz-rate summary { cursor: pointer; font-size: .78rem; color: var(--muted, #777); }
+.biz-ev-amt { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
