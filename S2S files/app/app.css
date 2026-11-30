@@ -7936,3 +7936,6 @@ html[data-bare] main.bare:has(.s5) { max-width: none; width: 100%; margin: 0; pa
 .biz-mamt { font-variant-numeric: tabular-nums; }
 .biz-rate { margin-top: 8px; } .biz-rate summary { cursor: pointer; font-size: .78rem; color: var(--muted, #777); }
 .biz-ev-amt { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* [madden] the report card marks the six grades S2S can move */
+.gr-s2s { font-style: normal; font: 700 .55rem/1 var(--ui, Inter, sans-serif); padding: 2px 4px; border-radius: 4px; background: color-mix(in srgb, #fdbb30 22%, transparent); color: #a26f00; vertical-align: middle; letter-spacing: .04em; }

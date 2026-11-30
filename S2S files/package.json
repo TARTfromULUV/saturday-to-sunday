@@ -1,6 +1,6 @@
 {
   "name": "s2s",
-  "version": "2.2.12",
+  "version": "2.2.13",
   "type": "module",
   "updateRepo": "TARTfromULUV/saturday-to-sunday",
   "updateBranch": "main",
