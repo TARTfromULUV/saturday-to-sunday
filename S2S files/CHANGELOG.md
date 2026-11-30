@@ -3,6 +3,13 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.19 — The board by type, and national deals wait for their door
+
+- **The board is listed by type:** National, then Hybrid, then Fill, each under its own heading.
+- **A national deal waits for its door.** Before week 8, a national company won't warm past 50, with you or with any other school: you can get them listening, but nobody gets them deciding. At 50, calls and lunches are grey and say why; a note (1 hour) keeps them from cooling until the door opens. Hybrid deals are unchanged.
+- **Your save comes back in line:** start the week over (the card on the Office) and any national deal past 50 comes back down to it. Otherwise it comes down when the week advances.
+- **The jersey patch's bids show from 40** (it was 60), so you can see who's bidding while you warm them.
+
 ## 2.2.18 — Start the week over after an update
 
 - **After an update, start the week over.** When a week opened under an older S2S, the Office offers to start it over under the new version, once: your hours come back and everything goes back to how the week opened, even if you'd already sent it, so you can send it again. Your money stays as it is (program points already in your save are never written twice), and nothing in the room is undone.
