@@ -3,6 +3,15 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.12 — Four buttons, a cleaner Business page, and your grades
+
+- **The bottom bar is four: Office, Discover, Paper, and the league switch.** Office is first and wears the S2S logo with a gold ring; the Paper is a newspaper icon. With no NFL side it's three.
+- **Your team is at the top.** Tap your school's name in the office's header (or the logo in the paper's masthead) for your team's page.
+- **No ticks in the bar when the week is sent.** The green Sent tile up top says it.
+- **Wire ▸ Business in three views: Stories, TV deals, Money.** Stories is every Business story, then the donor wire's biggest. TV deals is every league's deal and the map. Money is one board (NIL, Facilities, and Donors with Zip's Economy Overhaul), each school with a bar to the leader, and the biggest NIL deals. The spending buckets, My School, League, History and Building are gone: they repeated each other or read the same for every school.
+- **The Carousel in three views: This week, All moves, Trees.** Trees is what used to hide under "More from the carousel".
+- **Your grades on the Office.** The six grades S2S can move, each with a bar to its next letter and what moved it this week. The Send says what it does to them, and the Arc's grades switch sits up top in plain words.
+
 ## 2.2.11 — Spent hours lock, and you know when it's sent
 
 - **Spent hours are spent.** Taking back one thing you spent hours on is gone, and so is Reset the week: both let you see what a company thinks, then take the hours back. The hours drop-down lists where your week went.
