@@ -3,6 +3,23 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.21 — How a deal plays
+
+- **New names.** **Anchor deals** (the big national contracts: jersey patch, food service, pouring rights, apparel, facility), **Game-day deals** (in-game moments, radio, the field logos, the ad banner), **Agency sales** (the field ribbon).
+- **The season in stages**, shown at the top of your board. **Prospect** (week 1): reach out and star, nothing else. **Nurture** (weeks 2–5): find out, warm them, pitch them; no sit-downs yet. **Negotiate** (weeks 6–7): game-day deals sit down at 80, and the backdoor opens. **Close** (week 8 on): anchor deals sit down.
+- **Your board as a pipeline.** Each open sponsorship shows a slot for every place: green (warm), gold (working), outlined (starred), empty (open). The goal: 3 to 5 real targets on every open sponsorship by week 6, with a nudge when one is short.
+- **A deal card, grouped.** The same groups on every card: **Find out**, **Warm them**, **Close them**, then **Pitch them**. A group shows only when it's open.
+- **Find out** replaces Discover (and the separate Theo's read button): it shows only while the number has a "?", and says why.
+- **This week's move** is one button: **Host them on game day** at home (a suite: a win counts big, a loss costs you), **Send Theo** away (he goes where he's best), the community night on a bye. The booth, the banner trial and the suite day are gone.
+- **The note is automatic:** anyone you worked last week holds.
+- **Pitching.** Every company has an appetite for each other sponsorship it fits, hidden until you pitch it (5 hours): **Interested** (+3), **Open to it**, or **Not interested** (−2, and closed with them for the year). Interested or open, **work them for it** and they move over with their warmth. The backdoor skips a sponsorship they turned down.
+- **The stage in the top bar.** "Week 3 · Nurture" pulses where "12 to the lock" was; tap it for the four stages, where you are in this one, the weeks to the lock, and how many sponsorships have met the goal.
+- **The board rolls up.** One line a sponsorship: its places as squares and a count, red when it's short of the goal. Tap it to open the sponsorship. Three views: **By type**, **Closest to close**, **Short of goal**.
+- **Work a company in place.** Tap a company on the board and it opens right there with this week's moves; the full card (pitching, history) is one tap further.
+- **An ⓘ on every move**, on the far right: tap it to read what the move does, right under it.
+- **Play the bids** (it was Shop the bids) shows on the jersey patch only once two companies are bidding.
+- **The promises live in the room.** Tell, hold loosely and hold for the table are off the deal card.
+
 ## 2.2.20 — The long play
 
 - **Three groups on the board.** **The long play**: the five big national deals (jersey patch, food service, pouring rights, apparel, facility and energy) sit down from week 8. **Quick close**: radio, in-game moments, the field logos and the ad banner sit down any week. **The field ribbon** is sold through the agency: take its offers, counter, or let a rival have them.
