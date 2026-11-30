@@ -3,6 +3,10 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.18 — Start the week over after an update
+
+- **After an update, start the week over.** When a week opened under an older S2S, the Office offers to start it over under the new version, once: your hours come back and everything goes back to how the week opened, even if you'd already sent it, so you can send it again. Your money stays as it is (program points already in your save are never written twice), and nothing in the room is undone.
+
 ## 2.2.17 — The room at 8 hours an exchange
 
 - **The room costs 8 hours an exchange** (it was 5): 8 to walk in, 8 for each answer or thing you put on the table, six exchanges at most. Walking in warm still closes fast; a long fight now costs real time.
