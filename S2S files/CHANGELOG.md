@@ -3,6 +3,15 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.14 — The close, part 1
+
+- **The room is paid by the exchange.** 5 hours to walk in and 5 for each answer, 30 at most. Walk in warm and your first answer can close it. Walk out any time: they keep where you left them. Shaking and standing up are free.
+- **Their word costs 5 hours,** and Theo gives it one word: solid, probably or shaky. It's surer the closer they are to 100 and the stronger your champion. When it falls through, you hear why.
+- **Theo's push.** From 70, for his hours, once a week: he tries to get you in the room early. It can work, or it can cool them, more the further from 80 you pushed.
+- **The people are the moves.** Call your contact (they become your champion), go over their head to the one who signs (more if it lands, but no more champion), take them to lunch, send a quick note so they don't cool, or let a booster on call make the intro.
+- **Calls don't say what they'll do.** Every call carries some luck; you see what it did after. Discover leaves the card once you know them or they're warm.
+- **Promises, three ways.** Tell them now (5 hours, it moves them, it's in the deal), hold on loosely (free; at the table you honor it or hush it and hope they forget), or hold it for the table (free, and you must play it there). The card shows who else you've promised the same thing to. Promise one sponsorship to too many and word gets around, or the university's board steps in and signs one for you.
+
 ## 2.2.13 — The press, answered blind, and filing after you send
 
 - **The press doesn't tell you how an answer lands.** Pick the one you'd say. It's final, and then it says what it did.
