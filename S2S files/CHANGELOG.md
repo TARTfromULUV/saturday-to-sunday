@@ -3,6 +3,14 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.15 — The close, part 2
+
+- **Each sponsorship runs its own way.** Bubbles on every sponsorship say its tier (National, Hybrid or Fill), what it moves beyond the money, and how many places it has: the jersey patch, pouring rights, food service and facility 5; the radio, game moments and field walls 4; the apparel maker and the field 3.
+- **National deals open in week 8.** The apparel maker, the jersey patch, the field logos, pouring rights, food service and facility and energy: warm them before it, close from week 8 on.
+- **Your pre-season list.** The first week of a season stars two companies in your market on each open sponsorship. They sit under it until you reach out.
+- **Who you sign shows on game day.** A local partner lifts fan support, a regional one a little, a national one costs a little. It goes into the day's fan score.
+- **What a partner moves.** With the league's grades on, a signing nudges the grade its sponsorship is tied to: concessions and game moments move Atmosphere (more for a local partner), the radio, the facility and a national jersey patch move Brand (more for a national one). The apparel maker and the field are money and the fans. It replaces the flat Brand step every sponsor used to give.
+
 ## 2.2.14 — The close, part 1
 
 - **The room is paid by the exchange.** 5 hours to walk in and 5 for each answer, 30 at most. Walk in warm and your first answer can close it. Walk out any time: they keep where you left them. Shaking and standing up are free.
