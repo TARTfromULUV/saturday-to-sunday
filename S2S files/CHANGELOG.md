@@ -3,6 +3,12 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.16 — The close, part 3
+
+- **The field has two logos.** Each 25-yard logo is its own partner at half the field's worth: sign one and keep working the other.
+- **The field walls are sold through an agency.** Four panels, each a quarter of the walls' worth. From week 2, most weeks the agency brings an offer: a company, its price, two weeks to answer, and another school's AD looking at it too. Take it (5 hours) or counter once (5 hours): it comes up about a tenth, or the other AD gets it.
+- **The jersey patch is a bidding market.** The companies you're working on the patch bid in the open once they're at 60, highest first. Shop the bids (5 hours, once a week): most come up, some hold, now and then one drops out. The top bid closes the usual way from week 8.
+
 ## 2.2.15 — The close, part 2
 
 - **Each sponsorship runs its own way.** Bubbles on every sponsorship say its tier (National, Hybrid or Fill), what it moves beyond the money, and how many places it has: the jersey patch, pouring rights, food service and facility 5; the radio, game moments and field walls 4; the apparel maker and the field 3.
