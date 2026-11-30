@@ -3,6 +3,19 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.13 — The press, answered blind, and filing after you send
+
+- **The press doesn't tell you how an answer lands.** Pick the one you'd say. It's final, and then it says what it did.
+- **Ask Theo.** For his hours (2 early in the season, 4 later), Theo names the answer he'd give. He's right about as often as his tier: a better Theo reads the room better.
+- **Raised, by color.** Tap the raised tile: one bar split by where the money came from (sponsors gold, ad boards blue, game day green), each with its share, then the goal and Open Money · Your staff.
+- **The Game Day bar follows you into the Marketplace.** It stays on a company's card and every Marketplace view, and goes away when you leave the week's stops.
+- **Discover peeks at the Paper.** The Paper's stories always carry their picture, a two-line synopsis, likes, and the comments in a quiet drop-down, then See more in the Paper. The week's scores sit in a strip you swipe, and the biggest game's expert pick is a square in the feed. A tap on any of them opens the Paper.
+- **Every grade, in one place.** Your grades card on the Office leads with the six S2S moves; The game's own grades (facilities, contender, coach prestige and stability, pro potential) fold out under them. Your team's report card marks the six with an S2S tag.
+- **Your profile, in Coach.** Coach ▸ Your profile: your coach as the save has him (level, record, prestige, job security, the contract and what the board expects, schemes), who you are, your coordinators, what the game says about the coach, and your office's staff. Your coach card is one tap away.
+- **One Storylines list, one composer.** Everything the paper follows is one list, each tagged (Who you are, Your team, A person, The league, Penalty, Background). ＋ Write a storyline asks what it is about (your team, a person you search for, another school, a conference, the sport), what kind (a storyline, background, who you are, a penalty), the words, and when it ends. The three old forms are gone.
+- **The TV deal composer.** Edit a league's deal on the Arc: the networks with a score bug in the game (ESPN, FOX, CBS, NBC, TNT, USA, The CW, the league's own), a streaming partner and whose bug its games wear, the money (the Arc's or yours), and the windows S2S lays out for the paper. TNT and USA join the networks.
+- **Filing after you send.** Sorting a comment, writing a storyline, a note on the Arc or Ask Claude's answer still goes through once the week is sent. The paper picks it up in its next issue, and the Sent card lists it under "Since you sent".
+
 ## 2.2.12 — Four buttons, a cleaner Business page, and your grades
 
 - **The bottom bar is four: Office, Discover, Paper, and the league switch.** Office is first and wears the S2S logo with a gold ring; the Paper is a newspaper icon. With no NFL side it's three.
