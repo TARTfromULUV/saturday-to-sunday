@@ -3,6 +3,19 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.20 — The long play
+
+- **Three groups on the board.** **The long play**: the five big national deals (jersey patch, food service, pouring rights, apparel, facility and energy) sit down from week 8. **Quick close**: radio, in-game moments, the field logos and the ad banner sit down any week. **The field ribbon** is sold through the agency: take its offers, counter, or let a rival have them.
+- **One number, a bar per sponsorship.** A company has one warmth number. A deal's card shows what that number would sit down for now: each sponsorship they fit, ready at 80, the long play from week 8. A pivot keeps all their warmth (it was 85%), so moving a long-play company to a quick deal costs nothing but the call.
+- **No more 50 ceiling.** A national company can warm as far as you take it; it just can't sit down before week 8. Before week 8, no other school closes a national deal either.
+- **The backdoor.** Sign a company to a quick deal and they stay on your board for a national deal they fit (the one you pivoted them from, or the biggest open one) as your **partner**: they start there at 60% of their warmth plus 20 to 30, more the closer to full price they paid. Every home game after that moves them: a win +5 to +8, a loss −3 to −6. Away games don't.
+- **The clash.** About a third of national companies, ready to sit down, ask for a quick sponsorship another partner holds: "We want the in-game moments. Not Linux." Answer before you sit: **move them off** (5 hours: your partner loses it and their own deal with you cools 20), **offer the ad banner instead** (5 hours: about half take a seat; the rest cool 8), or **say no** (they walk).
+- **Home, away and bye weeks.** Each season week knows its kind from your schedule, and every deal gets that week's own moves. **Home** (your hours): at your booth on game day (6), a suite for the game (8: a win +10 to +14, a loss costs you), their logo on the banner for one game (4). **Away** (you're on the sideline, so Theo goes, on his own away hours: 10 a week, 14 with an assistant, 18 with an office): Theo visits their headquarters (6), takes them to lunch (4), brings them to the booster golf outing (6). **Bye**: a suite day at the stadium, no game (8). Each once a week a company.
+- **The bye week's community night.** On a bye week, bring up to three players to a community night for one company (6 hours, once a week). What they bring is their **following**, not how good they are, so the viral punter can be your best pick. The team always pays a little morale and never gains any: −1 after a win, −2 after a loss, written into your save's team confidence at Send. A player with 20,000 followers or more enjoys it (+1 his own). One night in six it goes wrong: −2 for the team, and the company gains half.
+- **Theo's strengths.** Three, one to three dots each, on his card: reads sponsors (his lunches), reads boosters (the golf outing), hosting (the visits). Five dots in all, six with an assistant, seven with an office.
+- **60 hours a week from your first year.** No easier first year at 100: you learn the game on the same week you'll play every year. A league already in its first year gets 60 from its next week.
+- **New names:** the ad boards are **the ad banner** (the ring around the jumbo and the in-game ads), and the field walls are **the field ribbon**.
+
 ## 2.2.19 — The board by type, and national deals wait for their door
 
 - **The board is listed by type:** National, then Hybrid, then Fill, each under its own heading.
