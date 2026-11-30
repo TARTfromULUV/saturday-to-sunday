@@ -3,6 +3,10 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.17 — The room at 8 hours an exchange
+
+- **The room costs 8 hours an exchange** (it was 5): 8 to walk in, 8 for each answer or thing you put on the table, six exchanges at most. Walking in warm still closes fast; a long fight now costs real time.
+
 ## 2.2.16 — The close, part 3
 
 - **The field has two logos.** Each 25-yard logo is its own partner at half the field's worth: sign one and keep working the other.
