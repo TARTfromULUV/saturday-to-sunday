@@ -3,6 +3,11 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.24 — Scout from a company's card
+
+- **Scout from a company's own card.** Off your board, "Where they fit" now has **Scout** (2 hours) on each sponsorship they fit, next to the star and Reach out, and shows the read once you have it ("Scouted: maybe interested").
+- Each fit's moves sit on their own row, and the count says that sponsorship's real number of places (it always said 3).
+
 ## 2.2.23 — A tighter Marketplace on phones
 
 - **Nothing runs into the edges.** Inside an opened sponsorship, the ranked companies, the cut line, the bids and the best fits sit inside the card's padding, so the rounded corners on a phone no longer clip them.
