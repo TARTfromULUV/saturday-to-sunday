@@ -3,6 +3,14 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.27 — A Marketplace with a pulse
+
+- **Heat.** Every company has a heat for each sponsorship, 0 to 100: how hot the market reads them this week. It starts with what's known (a booster who knows them, local fans, a scout's read) and moves every week with the news, rival ADs and your home wins. The deck, the best fits and your analyst's report rank by heat weighted by what they'd pay, so nothing is alphabetical and big money isn't buried.
+- **The feed.** The top of the Marketplace: your analyst (her report and the one she'd chase), your boosters (who they know, and "Put on call"), rival ADs (who they're meeting, who they passed on), the business press, and what happened on your board this week. Every post ends in a move.
+- **Every read says where it came from:** "Read from Joss's report" or "your scout".
+- **Boosters in Prospect.** Their tips in the feed, and a tag and more heat on the companies they know.
+- **Starting the week over wipes it.** Your stars now go back too. And in a Prospect week, your board goes back to zero: no companies (the owner's own brands stay), no stars, no scouting, passes, rankings or answers, and your analyst's report comes in fresh.
+
 ## 2.2.26 — Prospecting, made quick
 
 - **The scouting report.** Each Prospect week, your market analyst brings five companies for each open anchor deal, already scouted (her reads, right about 8 times in 10 at her middle tier; a better analyst is right more often). Free. Week 2 brings five more, none from week 1.
