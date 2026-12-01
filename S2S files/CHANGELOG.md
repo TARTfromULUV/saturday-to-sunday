@@ -3,6 +3,12 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.26 — Prospecting, made quick
+
+- **The scouting report.** Each Prospect week, your market analyst brings five companies for each open anchor deal, already scouted (her reads, right about 8 times in 10 at her middle tier; a better analyst is right more often). Free. Week 2 brings five more, none from week 1.
+- **The prospect deck.** "Build your lists" on the job card opens a deck for each anchor deal: one card a company, with its worth, its read, who knows them and what kind of company it is. **Keep** (★) or **Pass**: swipe right or left, or tap. The report's picks come first, then the next best fits. Keep your list's worth (5, or 3 for apparel) and the next deck opens.
+- **Scouting by hand is 1 hour** (it was 2), for anyone the report didn't cover.
+
 ## 2.2.25 — A scouted filter
 
 - **Best fits filter by scouting.** Each sponsorship's best fits have **All · Not scouted · Scouted**. Not scouted hides the ones you've read and brings the next fits up, so you can keep prospecting.
