@@ -3,6 +3,11 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.23 — A tighter Marketplace on phones
+
+- **Nothing runs into the edges.** Inside an opened sponsorship, the ranked companies, the cut line, the bids and the best fits sit inside the card's padding, so the rounded corners on a phone no longer clip them.
+- **Tighter best fits.** Smaller rows and buttons, so more of the list fits on a screen.
+
 ## 2.2.22 — The season on rails
 
 - **Four stages, one goal each.** **Prospect** (preseason to week 2): star and scout, no reaching out; goal: 5 starred on each anchor deal. **Nurture** (weeks 3–6): reach out, find out, warm them; goal: your final 3 on each anchor deal. **Negotiate** (week 7): game-day deals sit down, and the backdoor. **Close** (week 8 on): anchor deals sit down, about one a week.
