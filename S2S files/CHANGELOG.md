@@ -3,6 +3,11 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.25 — A scouted filter
+
+- **Best fits filter by scouting.** Each sponsorship's best fits have **All · Not scouted · Scouted**. Not scouted hides the ones you've read and brings the next fits up, so you can keep prospecting.
+- **All has a Scouted menu** (Scouted or not · Not scouted · Scouted), and each company's line says where it's scouted and what the read was.
+
 ## 2.2.24 — Scout from a company's card
 
 - **Scout from a company's own card.** Off your board, "Where they fit" now has **Scout** (2 hours) on each sponsorship they fit, next to the star and Reach out, and shows the read once you have it ("Scouted: maybe interested").
