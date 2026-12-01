@@ -3,6 +3,20 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.2.22 — The season on rails
+
+- **Four stages, one goal each.** **Prospect** (preseason to week 2): star and scout, no reaching out; goal: 5 starred on each anchor deal. **Nurture** (weeks 3–6): reach out, find out, warm them; goal: your final 3 on each anchor deal. **Negotiate** (week 7): game-day deals sit down, and the backdoor. **Close** (week 8 on): anchor deals sit down, about one a week.
+- **This week's job.** A card at the top of the Marketplace: the stage, the one job, and a checklist that fills as you go.
+- **Scouting.** In Prospect, scout a company for a sponsorship before you reach out (2 hours): likely, maybe or unlikely to be interested, right about as often as your market analyst is good.
+- **Their interest counts.** Every company is interested, open to it, or not really interested in each sponsorship it fits. On the one you're working them for, not really interested means calls move them half as much. Find out tells you; a pitch tells you for another sponsorship.
+- **Reaching out costs 5 hours** (it was 10).
+- **Rank your companies.** Each sponsorship lists its companies in your order: ▲ ▼, or drag them. Your #1 is who you sit with first, your #2 the fallback.
+- **The cut.** When Negotiate opens, each anchor deal keeps your final 3. The rest come off, unless you've moved them to a game-day deal.
+- **Answer chips.** Every company shows what you've learned: the last move, a number that was high, their interest, what they said to a pitch, a booster's door, a partner.
+- **Best fits inside each sponsorship.** Open one and the best fits are listed under your board, with star, scout and reach out right there, and who knows them among your boosters.
+- **Your league comes along.** A league started before 2.2.22 is brought onto the rails the first time it opens: every company on your board gets its interest in the sponsorship it's on, and each sponsorship your current order (warmest first). A league already past week 7 isn't cut out of the blue. Start the week over from the Office card to get this week's hours back under the new rules.
+- **The side track.** The field ribbon gets one agency offer a week, weeks 8 to 12. From week 10, an anchor deal with nobody left on it gets one backfill offer from the ad agency, at 80%, for a year.
+
 ## 2.2.21 — How a deal plays
 
 - **New names.** **Anchor deals** (the big national contracts: jersey patch, food service, pouring rights, apparel, facility), **Game-day deals** (in-game moments, radio, the field logos, the ad banner), **Agency sales** (the field ribbon).
