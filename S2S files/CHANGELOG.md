@@ -3,6 +3,202 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.2 — Winter Meetings fix
+
+- **The Winter Meetings open when two staffers share a name.** If the analyst or director you had was dealt the same name as the one who comes with the job, the screen broke and the year could not turn. Now the one who comes with the job is always someone else.
+
+## 2.4.1 — The numbers
+
+- **The Marketplace’s numbers are set.** 2.4.0 shipped with every one of them a first guess, and it was too easy: a full ad board every season, a review of 99, a first signing in week 3. Nothing was added or taken away. Only the numbers moved.
+- **What a typical year looks like now.** Your first signing comes around week 5. The ad board closes at 6 to 8 of 10. The board gives you a B. An A takes a great year: about one first year in ten. A careless year is a C or a D.
+- **Leads start colder, and a call warms them a little less.** The owner’s own brands used to be at your table in week 2. Now they take calling like anyone else.
+- **A seat on the ad board is hard to lock in.** A name is locked in at 85, not 70. A pitch is 5 hours and adds 4 to 8, so it takes most of a season. Rule of thumb: pick a few names early and pitch them every week.
+- **The ad board’s week is one offer a window.** Five windows, five offers, 6 hours each. Most are turned down, and the chip still says how likely a yes is.
+- **Theo and a booster fill less of it.** Theo places a seat for every 70 energy he has left. A booster’s call places one seat. Ten of ten takes a strong board of your own and one of them to finish it.
+- **The review weighs how you got there.** A seat you sold counts far more than a seat Theo or a booster placed. The energy Theo has left counts for more. A broken promise is 8 off, not 6. The raise counts up to 105% of the goal. A clean 7 of 10 beats a full board got by burning Theo.
+- **A first year is marked against a fair number.** What the board “would have set” now counts game day, as a real goal does. Before, a first year cleared it every time.
+- **The board’s goal is a little higher:** what’s booked plus 88% of what’s open to sell, and 72% if you argue it down. You should beat it about half the time.
+- **A season you started on 2.4.0 carries on.** Nothing is re-marked: a review you already have stands, and a name you locked in at 70 keeps its seat.
+- **The lock’s tick on a rolodex bar sits where the lock is.** It was drawn at 70 whatever the number.
+
+## 2.4.0 — The rail
+
+- **Your board is built from leads now.** In the preseason you get the word out; who answers comes back the next week as a lead. Nobody is reached out to, starred or dealt from a deck any more, and the analyst's weekly report is gone.
+- **The Seed.** Hours go to channels, not companies. Cold outreach is 5 hours a sponsorship: the most leads, the coldest. Asking a booster is 10 hours and their one call: warm, and only who they know. Sending Theo costs 20 of his energy, none of your hours. The screen says about how many leads to expect.
+- **New leads sit above your sponsorships.** A lead is a name and where it came from until you scout it (2 hours). Then you see its first number with a ?, the sponsorship it asked for, and every sponsorship it fits: what it's worth there, and which of its three wants that sponsorship delivers.
+- **Place, rolodex or pass.** Placing is free. Send a lead to your rolodex to keep it for the ad board, or pass and it's gone for the year.
+- **Three companies a sponsorship, one sponsorship a company.** If a sponsorship has its three, a lead can replace one. The coldest is suggested, and whoever comes out goes to your rolodex.
+- **Nobody is cut at week 6.** Your board is only cut down by you.
+- **Off the board isn't gone.** Taking a company off sends it to your **Ad board rolodex**, a list under your sponsorships. Only a pass on a lead takes a company out of the year.
+- **Week 1 is for leads.** No calls yet, and no company on your board moves. Each one says "Calls open in week 2".
+- **One call and one follow-up a company a week.** It was two calls. Your first call tells you their real number, how they move and who signs, so Find out is gone. Most calls warm them; about one in five cools them a little. A follow-up is lunch, hosting, Theo or a persuade, and it opens the week after your first call.
+- **Every greyed button says why.** Tap it.
+- **Pitching a second sponsorship is gone.** A deal can still carry a seat on the ad banner, and a company can be moved to another sponsorship from its card (10 hours).
+- **A company that calls you is a lead,** not a deal that appears on your board. The owner's own brands call in the first week.
+- **Theo has energy.** 100 a year. Getting the word out costs 20, a backfill 15. At 70 or more he's sharp. From 40 to 69 he's tired and his numbers are off by more. Under 40 he's burnt out and half his numbers are wrong. It's full again next year.
+- **The top bar has four meters:** hours, raised, Theo's energy and promises open. Tap one to see what it means.
+- **Board · Sit-downs · Backfill.** The Marketplace's three tabs. Sit-downs lists everyone at 80 or more with their Sit down button. It's grey until someone is ready, and it pulses when someone is. A sponsorship's line shows a red count of who's ready.
+- **Backfill.** Four ways to fill an open spot, in any week of the season. **Theo** (15 energy): about one name an open spot, three at most. **A booster** (their one call): up to two warm leads, only who they know. **Ask one back** (2 hours): a name in your rolodex, back onto a spot it fits. A no costs the hours and you can ask again next week. **You** (free): pick any company in your market and it's on your board, with no number until you call.
+- **One borrow a week.** Theo or one booster, not both. What they find is in your new leads next week.
+- **Boosters aren't on call any more.** On call, doors, the free intro and dinner are gone, and so is the Boosters tab. A booster takes a seat in your box only when a promise calls for it.
+- **All is the "You" picker.** The search of every company is inside Backfill, and each company that fits an open spot has a button to put it there.
+- **Send shows your Marketplace:** hours unspent, how full your board is, what's coming next week, and who's ready to sit down.
+- **Do this week for me.** On Send. The game scouts your leads, places each on the sponsorship it asked for, calls the dearest companies and sends Theo to backfill, then lists what it did. It never follows up, moves anyone or sits down, so it plays worse than you would. In the preseason it sends cold outreach only.
+- **The sit-down is a table now.** Each round they say something. Read it, and play the card that answers it: lead with one of their three wants, persuade, hold your number, add an ad banner seat, or offer a second year. Each card plays once. The right card raises their number and the dollars on the table. A wrong one costs the round and some patience, and a line says why.
+- **They say it plainly when they're keen** (90 and up), or when your champion or the one who signs is across the table. Otherwise they're vague, and you go on feel.
+- **Shake any time** at what's on the table. At 100 they say yes to your number. **Stand up** costs nothing.
+- **A time-out isn't the end.** Out of rounds or patience, they're done for the week and stay on your board, never below 70 for it. Next week you sit again or take their word at what was on the table.
+- **A second year** is about 10% less a year, and it counts as one of your three long deals. Every other deal is for one year.
+- **A seat at the table** is one of the ad banner's seats, given, not sold.
+- **Midnight oil.** Out of hours at the table, borrow 15 from next week, once a sit-down. Next week starts 15 short and Theo loses 10 energy.
+- **Try to close.** A company in the 70s whose number you know: 5 hours, once a week, long odds that rise toward 80. If they bite, it closes for a year at about a quarter off. If not, they cool 12.
+- **A signing doesn't lose the others.** Each company that was on the sponsorship becomes a runner-up on your Board. Ask about another sponsorship it fits (2 hours): a warm yes, a plain yes, "let us think" until next week, or a no that cools them. A chip says how likely a yes is, and you see who is on that sponsorship now. On a yes they take an open spot, or the spot of a company you name, and that one goes to your rolodex. Or send them to the rolodex. Unanswered, they go there when the week closes.
+- **Moving a company to another sponsorship** is that same 2-hour ask. It was 10 hours and they never answered.
+- **Your board says a line** when a deal signs: pleased, lukewarm or worried, against the pace of your goal. It's on the Board tab with the signing, and in the week's news.
+- **Reset the week takes a sit-down back.** Nothing at the table is final any more. Play the same cards and you get the same answers.
+- **Fixed: the first tab read "Board · 31"** with three companies on your board. The count is your companies; the red badge beside it is gone.
+- **Do this week for me** never sits down, tries to close or answers a runner-up.
+- **Heat is off the board.** A company's line no longer shows it, and Rank by is Interest, Fit or Their list.
+- **Fixed: "Get the word out" was squashed** into a narrow column over your board in a season already under way.
+- **The agency and a handshake** no longer offer a company that is one of your leads or in your rolodex.
+- **A season already under way** opens on the new rules: each sponsorship keeps your top three, the rest go to your rolodex, and stars are dropped. If the word never went out this year, you can send it once from your board.
+- **The rolodex is a game of its own.** Every name in it has its own interest in the ad board, starting from how they left you: lower if they're sore, higher for a runner-up who was close. **Pitch the ad board** is 2 hours, once a week a name, and raises it. Left alone, it fades about 4 a week.
+- **Locked in at 70.** A name that reaches 70 has a seat on the ad banner before the ad board opens. It shows as locked in, and it no longer fades.
+- **The ad board has its own week.** The last selling week, week 14, the Marketplace has a fourth tab. Ten seats. It opens with the seats already taken: the ones you gave at the table and the names you locked in. Then five windows, two offers a window, 5 hours an offer, to a name in your rolodex or a company still unsigned on your board. A yes takes a seat. A no is final. Your record and your market nudge the odds, and a chip says how likely a yes is.
+- **Then Theo and a booster.** After the windows Theo can place a seat for every 25 energy he has left, and it's spent. One booster who's with you can place up to three, for their one call. Then you close it. What's open stays open.
+- **The agency no longer fills the ad banner.** It filled every open seat in week 8, which left none to give at the table. The handshake is gone too. A season where the agency already filled keeps those seats.
+- **Ten seats on the ad banner,** whatever the stadium. It was eight.
+- **No week doors.** A company sits down when it's at 80, whatever the week. Anchor deals waited for week 8 and game-day deals for week 7.
+- **The board's review.** When the year is over the Recap carries a mark out of 100 and a grade: what you raised against the goal, sponsorships signed, the ad board ("8 of 10, 5 by you"), Theo's bonus for the energy he kept, the promises you kept and broke, and what's locked for next year. A first year is marked against the goal the board would have set.
+- **Argue your case, or let it stand.** One choice, and it's final. Arguing can move you up a little, do nothing, or mark you down. Letting it stand is safe.
+- **A no from Backfill costs more.** A rolodex name that won't come back to your board is also a little cooler on the ad board.
+- **Game-day sponsorships deliver wants now.** Game moments: seen on TV, a full building, a winner. The field: seen on TV, a full building, customers near campus. Radio: customers near campus, loyal fans, a big name. Moving a company onto one always read "a long shot" before.
+- **Do this week for me** pitches the ad board with the hours it has left. It never plays the ad board's week and never answers the review.
+- **Theo's line says when runners-up are waiting,** when the ad board is open, and when the review is in.
+- **Heat is off the deal card too.**
+- **Fixed: a sponsorship's line said "sits down week 8".** Nothing waits for a week now.
+- **Boosters are people you pick now.** Each year five are on your list. One or two are new faces, and one you kept a promise to stays on it.
+- **Pick three in week 0,** on Get the word out. A fourth costs 15 of that week's hours. A season already under way starts with the first three.
+- **A booster's card** says who they are, who they know and which sponsorships those fit, a standing perk while they're with you, what their one call is for, and how they collect: "asks small", "hard to read", "tends to overreach".
+- **Three perks:** a company they know starts 4 warmer when you place it, a $25K cheque at the review, or every ad board pitch lands 2 higher.
+- **How they collect is hearsay** until you know them. One or two are known to the school. The word around town can be wrong. In week 0 Theo can read one booster for 10 energy: truer, not certain.
+- **One call a booster a year:** an introduction (warm leads, in week 0 or from Backfill) or ad board seats in the last selling week. Only a booster you picked takes a call.
+- **A call leaves a promise.** You aren't told what it is, when it's due or how big.
+- **It comes due as a card,** one to five weeks later, when a week opens: keep it or break it. Send waits on your answer. A call made too late for that comes due at the review.
+- **What they ask:** dinner with their group (hours), seats in your box on game day, a say in a deal (a company they know takes a place, and they sit in at the table: less patience), an ad banner seat for a friend, someone to meet, or three of your players at a golf outing (their morale dips, written to your save at Send). Or "I'll hold onto it": it comes back later, a size bigger.
+- **Keep it** and it happens. From then on you know exactly how that booster collects, and what they asked last time.
+- **Break it** and nothing happens now. That booster is done with you this year and off next year's list, the others say less next year, and the review marks you down 6.
+- **Collects later.** Some years one booster on the list is marked this way. Their call brings no card that year. When the year is over you keep them (one of your three places next year, and the promise comes due in it, a size bigger) or cut them (nothing owed, and that place stays empty all year).
+- **Where boosters live:** week 0, Backfill and the ad board, not your board. Backfill has a row for each of yours: who they'd bring now, and where the call stands. A sponsorship with a place open says when a call would help: "June knows Tyson · call unused". Tap it.
+- **Promises** is the fourth meter. Tap it for Your boosters: each one's perk, call and promise.
+- **The last selling week,** Send says whose call is still unused.
+- **Do this week for me** never calls a booster and never answers a promise.
+- Every new number is a first guess and will be tuned.
+
+## 2.3.9 — Tap the bar
+
+- **The bottom bar works.** Marketplace, Game Day, Coach, Send and Office at the bottom of your week didn't take a tap. They do now, from the Marketplace and from a company's card.
+- **A deal card is its own screen.** Tap a company, then **Deal card ›**, and you're on its page: Back at the top, its name bar and pills under it. It no longer opens inside the list.
+- **Heat on every row,** as a number next to where you stand on their list, and a fourth quick rank: Interest, Heat, Fit, Their list.
+- **Tap a company and it says your next move,** with how they move under it ("Moves on calls, week after week") once you've found out.
+- **The race shows who you're up against.** Their list in order, each school by its logo and name, you in your place.
+- **Scout first.** A company you haven't reached is three steps for each sponsorship it fits: 1 Scout them, 2 What matters to them, 3 Put them on your board (hold a spot, or reach out).
+- **Persuade is under Your moves too,** as "Change what they want", beside Find out, Warm them and hosting.
+- No rule, cost or number changed. The board's data now carries each row's heat and how they move, and a deal's list of schools: numbers the office already kept.
+
+## 2.3.8 — Grab and move
+
+- **Grab a company and move it.** Every company on your board has a handle on its left (three lines). Drag it up or down with your finger or the mouse; the others step aside, and the order saves when you let go. It isn't behind ⋯ any more.
+- **The bar on every row.** Each company shows its interest out of 100 with the sit-down mark at 80, the spot it holds, where it stands (Talking, Warm, Ready) and one line about it. You read the whole sponsorship without opening anything.
+- **Rank by, in a tap:** Most interest, Best fit, or Their list (where you stand on theirs). It sets your order the way a drag would; drag after to fine-tune.
+- **Tap a company for what you can do:** the one move it needs, its **Deal card** (opens in place, as before), ▲ ▼, and **Take off the board**. Taking off a company you've reached asks once first, because they won't take your call again this year.
+- Fixed: dragging a row with the mouse did nothing since 2.2.22.
+- Looks only: no rule, cost or number changed.
+
+## 2.3.7 — The stack
+
+- **A company's name bar stays put.** It sat behind your hours and raised on some phones; now it rides right under the top however far you scroll, with the number and **Done** on it.
+- **The deal card is six parts you open one at a time:** Wants, Race, Moves, People, Add-ons, Log. They are pills on the name bar (tap one to jump there) and sections down the card. A rolled-up section says its headline: "1 of 3 known", "#4 of 4 on their list", "5 you can make this week". Your moves is open first, and rolls up when you've made the last one.
+- **A color on the left edge.** On your board it is the sponsorship's state: grey empty, gold working, red wrote you, green done. On a deal card it is what the section is for: blue to know them, gold to spend hours, grey for the record.
+- **An ⓘ is two lines:** what it does, and when it's best.
+- **A layout for each part:** the race is a ladder with you on it, the mix is a row of chips, and the bar draws how sure the number is as a band.
+- **A best fit is one row,** with Scout and Reach out beside the name. The open sponsorship's own line sticks under the top while you're in it.
+- **Messages land above the bottom bar,** not over the top of the screen.
+- Looks only: no rule, cost or number changed.
+
+## 2.3.6 — Vertical again
+
+- **Your board is a list again.** All ten sponsorships, one line each: the name, what it's worth and when it sits down, and its spots on the right (green when it's done). Tap one to open it; tap it again to roll it up. One is open at a time, and the one closest to closing opens first. The ‹ › arrows and the swipe are gone.
+- **Work a company right there.** Tap a company's name and its whole deal card opens under it: the bar, the race, what they want, your moves, the people, the add-ons, your log. Its name bar sticks to the top, under your hours, while you scroll, and **Done** rolls it back up. Drag a company to reorder, or use ⋯.
+- **Boosters have their own tab again:** Your board · All · Boosters. Their posts are out of All, which is now the market's other talk (the press, rival ADs, your analyst), the search and Theo. A booster's door and intro are still on each deal card.
+
+## 2.3.5 — The bar flips
+
+- **Inside your week, the bottom bar is your week.** In the Marketplace, Game Day, Coach and Send (and a company's card), the bar at the bottom flips to Office, then the four: the one you're on fills in its room's color, the done ones get a ✓, and the next one is ringed. Tap the next one and it saves the step you're leaving, the way the Game Day pill did.
+- **Office takes you home,** and the usual bar (Office, Discover, Paper, NCAA) rises back in.
+- **More room at the top.** On a phone the step track and the next pill give way to the bar; the top is just the week, your hours and raised, and The Arc. On a wide screen, with no bar at the bottom, the track stays.
+- The bar slides in when it flips, and stays still if your phone is set to reduce motion.
+
+## 2.3.4 — Room to breathe
+
+- **The bar folds as you scroll.** Past the top, the week, your hours and what you've raised sit in one row, and the track slims to its circles with the step you're on named.
+- **The next step is a pill, not a bar.** Game Day › sits in the bottom-right corner instead of across the screen.
+- **One header a sponsorship.** APPAREL big, one line under it (what it's worth, when it sits down, the spots held and reached), the dots small. The card under it no longer repeats the name, the tags or the spot dots. The Marketplace title is gone too: the track says where you are, and the count is on the Your board tab.
+- **One move a row.** Each company shows its number, name, where it stands and the one move it needs. ▲ ▼, letting the spot go, a scout and what the move does sit behind ⋯ and open in place.
+- **This week's job folds** in every stage except building your lists, and folds back when you've read it.
+- **The market's talk, a line a post.** Two boosters who know the same company say it once, with both names.
+- **A little motion:** the next sponsorship slides in from the side you went, a row's ⋯ opens in place, a step you finish pops green on the track, the pill rises in. All of it stays still if your phone is set to reduce motion.
+
+## 2.3.3 — Persuade
+
+- **Persuade them.** On the deal card, under a want you're weak at, a Persuade button offers to trade it for one you're strong at ("a full building over seen on TV"). 10 hours, once a company a week. Your champion carries it inside, so it lands more often the stronger they are, and most often with the one who signs; the card says the odds. If it lands, they warm and the want is swapped for the year (the card shows what it was). If not, they cool a little.
+- **Also in the mix.** A new card on the deal shows everything else moving their heat, each with its plus or minus: a booster who knows them, local fans, your scout's read, the press, a rival after them. Two are new and count for every company: **your TV deal** (your Conference grade) and **your season** (your record, or your ranking). The facts are marked: you can't change them, so make up for a weak one with an add-on.
+
+## 2.3.2 — The boardroom
+
+- **Sitting down is 5 hours a round.** 5 to walk in, 5 for each exchange after, six at most: 30 hours for the longest sit-down. It was 8 a round.
+- **Take your champion's word.** The first time is always a pitch: you have to sit down with them once. After that, their word costs no hours, from the deal card or from the table (from the second exchange). The table says the odds straight: "about 1 in 10 it falls through." The stronger your champion and the higher you got it, the likelier it holds.
+- **When it falls through, it hurts.** Your contact had no say: the deal is off the books, the sponsorship is open again, and the company won't talk to you until next year. It goes in the week's news and your log. (It used to come back at 70%.)
+- **Stand up at 98 or more and it closes itself next week.** No more rounds needed.
+- **Hot deals come first.** The office leads with what's closing: a word you're waiting on, a deal that closes itself, anyone at 90 or more.
+
+## 2.3.1 — The deal card
+
+- **A company on your board is one long page.** No more Inbox, Deal, People and Profile tabs: everything you can do for that account is on one screen, top to bottom.
+- **Across the top, the spot's other companies:** Patch · 1 Gatorade · 2 Celsius · 3 Open. Tap one to switch; tap Open to go back to that sponsorship in the Marketplace.
+- **The bar, and how sure it is:** the number with a ± (±3 when you talk to the one who signs, ±4 with a strong champion, up to ±12 on a contact's word), then their fit, your champion and their heat.
+- **What they want vs. you:** each want next to the grade it's judged on (Atmosphere, Tradition, Brand…), your letter, and Strong, Some or Weak. Their top want is marked.
+- Then the race, your moves, the people with a champion meter (warming, on your side, strong), add-ons (pitch them another sponsorship), your log with them, and who they are, folded at the bottom.
+
+## 2.3.0 — One at a time
+
+- **A new top bar.** The week and its stage on the left (tap it for where you are in the season), Up to date and The Arc on the right, no box. Under them, your hours and what you've raised as two bars; tap either for the details.
+- **Your week is a track at the top.** In the Marketplace, Game Day, Coach and Send, the four sit across the top: the one you're on pulses, the ones you've saved get a ✓. Tap any to jump there.
+- **The Marketplace is one sponsorship at a time.** Patch in the middle, ‹ and › on either side (or swipe), a dot for each of the ten, green when it's done. Its spots, its best fits and the way to fill an open spot are right under it. You land on whichever is closest to closing.
+- **Two tabs: Your board and All.** The Boosters tab is gone: your boosters are under All now, folded, with the market's talk on top and Theo at the bottom. This week's job folds to one line (it stays open in Prospect, where you build your lists).
+- Gone from the board: the Anchor / Game-day groups and the three view buttons.
+
+## 2.2.30 — Said once
+
+- **A best-fit row says each thing once.** The heat chip gave its reason ("June Pettigrew knows them", "Teo's report: likely") right next to the booster chip and the scout-read chip that already said it. Now the heat chip only shows when its reason is new: the press, a rival after them, a rival passing, your home win.
+
+## 2.2.29 — Dinner with a booster
+
+- **Dinner with a booster.** 10 hours, once a week a booster, on call or not. They tell you what every company they know wants from the sponsorship they know them for: three reads for the price of two scouts. The Dinner button is on each booster in the Boosters tab, with an ⓘ that says what it's for.
+- **A company's card leads with the race and what they want.** On the Deal tab: who else is on their list and who's ahead, then their wants for this deal (Strong, Some, Weak), then your next move.
+- A woman booster's button says "Take her off call".
+
+## 2.2.28 — Spots on your board
+
+- **Prospect is the preseason and week 1, 40 hours each.** Nurture is weeks 2 to 6. Reaching out opens in week 2. The Marketplace is open in the preseason.
+- **Hold a spot.** Each anchor deal has its spots (apparel 3, the rest 5). In the prospect deck, Keep is now **Spot 1, Spot 2…**: spot 1 is who you sit with first. Swipe right holds the next open spot. The spot stays theirs when you reach out.
+- **What they want.** Every company wants three things from a sponsorship, only things that make sense for it (a full building for pouring rights, a winner or TV for apparel, growing in your region for a national brand), each set against your school's real grades, record and region: **Strong, Some or Weak**. You know their first want; your analyst's report shows two; a scout shows all three. The fit (strong, some, weak) shows on every spot.
+- **A scout is 5 hours** (it was 1). Two 40-hour Prospect weeks read about two-thirds of your spots, not all of them.
+- **Each sponsorship is its spots.** Numbered, in your order, working and planned together, each with where it stands, the race (your place on their list, and who's ahead), its fit, and the one move it needs next. ▲ ▼ moves a spot. No red "0 of 3" in week 2: the count is spots held.
+- **Host them on the week you pick.** Host them on game day lists this week (if it's home) and your home weeks to come, with seats left. The 8 hours are spent now; they take a seat in that week's box, and the result moves them after that game. **Game Day ▸ Your box** shows who visits which week.
+- **A color for each room.** Marketplace gold, Game Day green, Coach purple, Send silver: a band under the top bar, and the next room's button in its color.
+- **Smaller things.** The tips say the real hours (reach out 5, scout 5); a woman booster's card says "Who she knows".
+
 ## 2.2.27 — A Marketplace with a pulse
 
 - **Heat.** Every company has a heat for each sponsorship, 0 to 100: how hot the market reads them this week. It starts with what's known (a booster who knows them, local fans, a scout's read) and moves every week with the news, rival ADs and your home wins. The deck, the best fits and your analyst's report rank by heat weighted by what they'd pay, so nothing is alphabetical and big money isn't buried.
