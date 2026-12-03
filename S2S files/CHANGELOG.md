@@ -3,6 +3,22 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.6 — Plain words
+
+- **The info bubbles are in plain words.** “The one who signs” is now “the decision-maker”. A “champion” is a contact who is “on your side”. Each move says what it does, when to use it and its hours.
+- **A row’s i says who your contact is.** They are either the decision-maker, or someone who can push for you inside. A chip by the name says which.
+- **Their top want is color coded on the row.** Green: you’re strong at it. Amber: you have some of it. Red: you’re weak at it. A company you picked blind says “Call to learn what they want.”
+- **Grab a company to reorder it.** Press and hold its row, then drag it up or down. No handle. “Make them number 1” is still under ⋯.
+- **The jersey patch’s bids explain themselves.** The block says what it is, the button is “Make them bid”, and an i says what it does, what it costs and when it’s worth it. It also says why any kind of company can be on the patch.
+- **Your board is in a set order:** Apparel, Patch, The Field, Pouring, Food, Radio, Game moments, Facility and energy, then the Field ribbon, then the ad board.
+- **The ad board rolodex lists who is seated first.** A green check and “Seated”, no bar and no pitch. The names still to pitch come after. A company that holds a seat is no longer in the list to pitch.
+- **Board, Sit-downs and Backfill stay pinned as you scroll,** right under the top bar, so you always see which one you’re in.
+- **The bar at the bottom sits a little lower.**
+- **Game Day’s Your box:** From your board is above Who visits when. Each company shows its sponsorship and its interest bar, highest first.
+- **Send is shorter.** The week’s steps as a checklist, one line for each thing you’d lose by sending now, and one Send button. Your board, next week, the paper, your save and your grades are under Details.
+- **Next and Back at the bottom of each of the week’s screens,** in the same order as the bar.
+- **Nothing about how the game plays changed,** and nothing in your save.
+
 ## 2.4.5 — One move a row
 
 - **A company’s row shows one move: the next one.** Sit down or Try to close when it’s there. If not, this week’s follow-up. If not, the call.
