@@ -3,6 +3,70 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.10 — Your sponsors and the board
+
+- **Marketplace has “Your sponsors” and “The board”.** The board is the one you work, as before. It opens there.
+- **Your sponsors lists the sponsors on your books this year.** Each row shows the sponsorship, the money, how long the deal runs, their bar and whether their night has run. “Deal ends this year” is marked. Tap a row for their account: check in, do the appearance they’re owed, the renewal talk, stand by them.
+- **One place for a sponsor’s account.** It used to sit under the signed row on the board. That row now links to Your sponsors.
+- **A sponsor stays on your books the year after their deal’s term.** Before, a deal that ran out left your books at the year’s turn and the company went back on the board as one more row. Now they are your current sponsor for that year: an account with a bar, a night on Game Day, and no new money. Their bar starts where it ended.
+- **Their sponsorship is open on the board, and they hold spot 1,** marked “Current sponsor”, from week 0. Three challengers can sit beside them, so that sponsorship has four rows. A sponsorship with no current sponsor keeps its three.
+- **A current sponsor is cheaper to work.** They start from their bar this year. Every move with them costs half the hours, rounded up: a call is 5, lunch is 3. They still have to sit down and sign.
+- **Their number to stay starts at what they paid.** The table works as it does for anyone.
+- **An unhappy sponsor won’t talk about next year.** Under 40 on their bar, every move on their row is grey and the row says why. Their night, a check-in or the renewal talk can lift them back over the line this season.
+- **Don’t renew.** It is on the current sponsor’s row, with a confirm. They leave the board for good this year and their spot goes, so the sponsorship is back to three challengers. They finish this year’s deal and can still have their night.
+- **How you leave them is in the news.** At 60 or more you part on good terms. From 40 to 59 it is a plain line. Under 40 it is sour, and your other current sponsors each lose 2 on their bar. That happens once a year.
+- **A deal you sign on a current sponsor’s sponsorship is next year’s.** It counts in what you raised when you sign it, as a signing always has. The new sponsor is on your books from the year’s turn. “Signed for next year” lists them under Your sponsors.
+- **A sponsorship with years left stays sold.** It has no row to work on the board. Your sponsors shows how many years are left.
+- **A current sponsor stays on their sponsorship.** “Move to another sponsorship” is not on their row.
+- **Finishing their deal.** Once someone else signs their sponsorship for next year, or you say Don’t renew, a current sponsor is marked “Finishing their deal”. Their bar holds for the rest of the year and other schools leave them alone. They still have their night if it hasn’t run, with its report and no talk after.
+- **At the year’s turn nobody is added twice.** A current sponsor you signed stays. One you didn’t sign is gone, and the sponsorship is open.
+- **Your first year is the same as before.** No deal’s term is over yet, so nobody is a current sponsor. The apparel maker you inherit is paid for the first year; they become your current sponsor at the first turn.
+- **A season already under way keeps everything.** A company that was back on your board to sign again becomes your current sponsor the first time you open the office: same row, same number, and their account starts from it that day.
+- **Nothing here promises next year.** There is no contract extension. You sign them, or you don’t.
+
+## 2.4.9 — Sponsor nights
+
+- **Each sponsor brings a night.** Game Day ▸ Promotion is now your sponsors’ nights. Every sponsor on your books this year brings one night for the season. One night a home game, one night a sponsor a year. Blackout night, Family 4-pack and Tailgate lot are still here, at the same size; now each belongs to a sponsorship.
+- **The nights:** Blackout night (Apparel), Replica jersey day (Patch), Kids on the field (The Field), Tailgate lot (Pouring), Family 4-pack (Food), Live from the lot (Radio), Fireworks night (Game moments), Free parking night (Facility and energy), Hometown night (the owner’s brands on the ad banner). Each leans its own way: the gate, the fans, food, memorabilia or parking. Some cost money. Free parking night gives the parking money away.
+- **Each row shows what you need to pick.** The night, whose it is, what it does for your Saturday, what it costs, the sponsor’s bar, what they want most and how strong you are at it, and a forecast in words: “Looks good”, “Could go either way” or “Long shot”. A chip marks a deal that ends this year.
+- **Three counters at the top:** sponsors waiting, home games left, and how many will go without.
+- **After the game, the night is scored for the sponsor,** 0 to 100. A good fit raises the odds. It does not guarantee. A big opponent widens the swing both ways. Now and then the sponsor fumbles their own side, and the report says it was on them.
+- **The score moves their bar,** by between 10 down and 12 up, with a line on the bar that says why. A sponsor who gets no night all year ends the year 5 lower.
+- **Nights cost no hours.** You pick before you Send, as before.
+- **A first year still has choices.** The school’s inherited sponsor and the owner’s two brands bring nights. When no sponsor is waiting, the school runs its own Student night.
+- **Last home game.** Game Day opens on “This week” or “Last home game”. The report has the result, what the day raised, the fan score and the crowd; the night and how it went for the sponsor, with their bar before and after; who was in your box and how each moved; and how your setup worked. It is there on road weeks and byes too.
+- **The talk.** The week after a night, the sponsor wants a word: “Talk to Nike about Blackout night”. It is first under Needs you on the Office, and on top of the report. After a bad or a middling night you give two answers: Own it, Push back or Make it right, then A second night this year, Give them your time or Leave it there. After a good night you give one: Thank them, or Ask about renewing early.
+- **You see where their bar lands at the end,** with the words they leave you with. No answer shows a number.
+- **What the answers cost:** Make it right gives them a free seat on the ad banner for the year, if one is open. A second night uses one of your home games still to come. Give them your time is 10 hours. The rest are free. Everything is settled this season.
+- **A talk you don’t hold by Send is gone.** They take the silence as leaving it there.
+- **A booster can call them after a talk that went badly.** One who is with you and knows them or their field. Once, and it is his one call for the year.
+- **The field ribbon is off your board.** The agency sells it on its own, one panel a week from week 8. Its money is still in what you raised, on its own line: “The field ribbon (the agency)”.
+- **A promotion you had already set this week stays on.** It becomes its sponsor’s night. If no sponsor brings it, it runs as it was.
+- **Do this week for me** still does the Marketplace only. It does not pick a night or hold a talk.
+
+## 2.4.8 — Finish the week later
+
+- **Play your game first, finish AD mode after.** Once your game was played, AD mode used to read the week as having no game: Game Day said “No home game this week” and the promotion was refused. Now the week’s game stays the week’s game until you advance. Game Day’s settings and the promotion stay open until you Send, and the gate is booked under them.
+- **Game Day shows the result.** “Played: won 31 to 17”, under the title.
+- **Hosting closes at kickoff.** Once the game is played you can’t host a company for it, from the Marketplace or from Game Day, so nobody hosts after knowing the result. The buttons are greyed and say why. A company you booked before kickoff keeps its seat and still gets the result. Later home weeks are not affected.
+- **Advanced without sending? You can still finish that week.** AD mode opens on the week you didn’t send, with one line: “The game is on week 6. Finish week 5 first, or skip it.” Its screens work as usual. Send then sends it late and moves you to the game’s week.
+- **Or skip it.** “Skip this week” asks once, in the page. The week then rolls as a week you never sent, exactly as it always has.
+- **If the game is more than one week ahead,** only the week you were on can be finished. The weeks in between roll as weeks you never sent, and the line says how many.
+- **What a late Send puts in your save:** program points you’re owed, the Arc’s transfer settings, and team morale from that week, which lands with this week.
+- **What a late Send leaves out,** and says so on the Send screen: the league’s grades for that week (they move at this week’s Send), and a single player’s morale from a community night.
+- **A played game no longer turns the week into a bye,** so bye-week moves don’t appear after you play.
+- **Only season weeks are held.** The preseason, the postseason and the offseason roll as before. “Do this week for me” is unchanged.
+
+## 2.4.7 — One box, one price
+
+- **A seat in your box costs the same from either screen.** Seating a company from Game Day now costs the same 8 hours as “Host them on game day” from the Marketplace, because it is the same move. Before, the Game Day seat was free and gave 3 interest on the spot. That was a glitch.
+- **What a seat does now, from either screen:** 8 hours, once a week with that company. A win raises their interest 10 to 14. A loss lowers it a little. Nothing moves until the game is played.
+- **Game Day’s rows show the price.** Each company under From your board has an “8 · Host” button. It is greyed, with the reason, when you can’t host them: not enough hours, already worked this week, not called yet, or your box is full.
+- **A seat already in your box this week stays.** If your save has one from before this update, it keeps its place, counts toward the four, and costs nothing.
+- **The jersey patch’s bids are one line.** “5 · Make them bid” with its i, greyed with a short reason when it can’t be made. What each bidder offers a year is on that company’s own row, marked “offer”. The separate list is gone.
+- **The page holds still.** Open a sponsorship or a section and its header rolls up to the top, under the pinned bars. Close it and the header stays where it was. More, ⋯ and an i no longer move the page. After a call or any other move, the row you acted on stays where it was.
+- **Do this week for me never used the free seat,** so it plays the same as before.
+
 ## 2.4.6 — Plain words
 
 - **The info bubbles are in plain words.** “The one who signs” is now “the decision-maker”. A “champion” is a contact who is “on your side”. Each move says what it does, when to use it and its hours.
