@@ -3,6 +3,30 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.5 — One move a row
+
+- **A company’s row shows one move: the next one.** Sit down or Try to close when it’s there. If not, this week’s follow-up. If not, the call.
+- **More opens the rest, in place.** Go over their head, lunch, hosting, Send Theo, Persuade: all still there, one tap away. A grey one still says why.
+- **When there’s nothing to do with them this week, the one button is grey and says why.**
+- **A full board says so.** The button at the bottom reads “Board is full”, not “Backfill · 0 open”. It still opens Backfill.
+- **Nothing about how the game plays changed.**
+
+## 2.4.4 — A leaner board
+
+- **The Marketplace is as lean as the plan drew it.** Nothing about how the game plays changed: no rule, no odds, no number. Only what is on the screen.
+- **A company on your board is one row.** Its name, what it is worth, its bar, and four steps: Call, Know them, Warm, Sit down. One line says what the sponsorship does for them.
+- **This week’s moves are on the row.** The call, then the follow-ups: an intro, lunch, hosting, Send Theo, Persuade. No tap to open anything. A grey one says why when you tap it.
+- **What a move does is behind an i.** One i on each row lists every move in two lines, and how the company moves.
+- **The deal card is gone.** Tap a company’s name anywhere and you land on its row. The table is still its own screen, and so is a company you haven’t placed yet.
+- **The rest is under ⋯ on the row:** Make them number 1, Move to another sponsorship, a community night in a bye week, and Off the board · to the rolodex.
+- **Taken off the board:** the red counts and “Wrote” chips, This week’s job, the legend, the booster line under a sponsorship, Rank by, the drag handle and the arrows. Heat, the race with the other schools and the log went with the deal card.
+- **The board says where you stand:** spots filled, percent and signed at the top, one worth figure a sponsorship, and Backfill · how many open at the bottom, with your hours left.
+- **The ad banner moved into the ad board rolodex.** Its seats are on the rolodex’s line and inside it. It is no longer a row among your sponsorships.
+- **Backfill is shorter.** Theo, your boosters, ask one back, and you. “You” is one tap: up to five names that fit an open spot, and Search for the rest. The market’s talk, Theo’s card and Off your board this year are off it.
+- **The office’s Needs you is what needs an answer:** a promise due, or someone ready to sit down. A company that wrote is no longer a row there.
+- **Game Day reads shorter.** Each setting is its name and its choices. What lower and higher do is behind an i beside it. The same on Promotion and Your box.
+- **A season you already started carries on.** Nothing in your save changed.
+
 ## 2.4.3 — A mid-season start, caught up
 
 - **Start AD mode in mid-season and the weeks you missed are played for you.** Before, the office opened on an empty board whatever the week, and you were a month behind. Now it opens at the season’s first week S2S has on file and plays each week since, plainly: cold outreach, leads scouted and placed, calls, Theo on backfill.
