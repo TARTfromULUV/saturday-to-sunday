@@ -3,6 +3,13 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.3 — A mid-season start, caught up
+
+- **Start AD mode in mid-season and the weeks you missed are played for you.** Before, the office opened on an empty board whatever the week, and you were a month behind. Now it opens at the season’s first week S2S has on file and plays each week since, plainly: cold outreach, leads scouted and placed, calls, Theo on backfill.
+- **This week is still yours.** All its hours are there and nothing is sent. Sit-downs, your boosters’ calls and Theo’s seed are left to you.
+- **Nothing is written to your game’s save for the weeks it played.** The home games in them are booked as weeks you never sent.
+- **A league with no earlier weeks on file starts as before.**
+
 ## 2.4.2 — Winter Meetings fix
 
 - **The Winter Meetings open when two staffers share a name.** If the analyst or director you had was dealt the same name as the one who comes with the job, the screen broke and the year could not turn. Now the one who comes with the job is always someone else.
