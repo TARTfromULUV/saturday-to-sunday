@@ -3,6 +3,14 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.11 — Working a sponsor counts
+
+- **A move on a current sponsor’s row is a touch.** A sponsor’s bar slips each week you leave them alone, 3 a week in their deal’s last year. Before, only their account stopped that: a check-in, the appearance they’re owed, the renewal talk, standing by them. Now a call, a lunch or any move of yours on their row on the board stops it too.
+- **Their night is a touch.** The weeks count from the night, as well as the night’s own score for them.
+- **Why:** you could work a sponsor toward next year’s deal every week, give them a good night, and still watch their bar fall under 40, where they won’t talk.
+- **A sponsor you leave alone still slips.** Nothing changes for them.
+- **A sponsor finishing their deal is the same as before.** Their bar holds.
+
 ## 2.4.10 — Your sponsors and the board
 
 - **Marketplace has “Your sponsors” and “The board”.** The board is the one you work, as before. It opens there.
