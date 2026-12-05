@@ -3,6 +3,46 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.15 — Theo's push costs him too; signed on top; road weeks skip Game Day
+
+- **Theo's push for a sit-down costs his energy as well as your hours.** It's 5 energy, or 10 if he worked the week before. With less than that, the button is grey and says why.
+- **Signed sponsorships go to the top of your board,** with a light green tint. What's still open comes below them.
+- **On a road week or a bye, Game Day is greyed out.** There's nothing to set, so it counts as done and Next steps over it. If last home game's sponsor talk is still waiting, Game Day stays open for it.
+- **Do this week for me is up front:** on your week's home, under the four buttons, and at the top of Send.
+
+## 2.4.14 — NFL Week 1 asks to be written
+
+- **The NFL's Week 1 Kickoff issue lights up Generate again.** When you advanced from the preseason into Week 1, the app said "Up to date" with nothing to write. That rule is for college, where Week 0 has no issue of its own. In the NFL, Week 1 makes the Kickoff issue, so the light now pulses and tapping it writes that issue.
+
+## 2.4.13 — Theo gets his energy back
+
+- **Theo's energy refills.** It used to be one pool for the whole year. Now he gets 4 back each week, 8 on a bye week, and half that in a week he works. Leave him alone for a few weeks and he's sharp again.
+- **Working him two weeks in a row costs more.** In the week after one he worked, each job costs 5 more energy. The cost on each button includes it, and his energy card says why.
+- **A backfill costs by the job.** It's 5 energy for each open spot he goes after, up to 3 (15). It used to be a flat 15.
+- **His bonus at the review is based on his average for the year,** not what's left at the end, and only the part over 50 counts. Resting him in the last weeks no longer buys the whole bonus.
+- **Make them bid is gone.** It was only on the jersey patch. To push a company's number up, sit down with them; that works on every sponsorship. This also fixes a company you'd just placed on the patch being left out of the bid. A bid already run in your save still counts.
+- **An ad-board pitch takes 6 hours, and Theo needs 90 energy to place a seat.** It was 5 and 70. The hours the bid used to take, and a fresher Theo, would otherwise fill the ad board most years.
+
+## 2.4.12 — Draft picks by school and by coach
+
+- **Draft ▸ Sat → Sun ▸ Pipelines has By region, By school and By coach.** By region is the page you had. The same tabs are in Universe ▸ Legacy ▸ Pipelines.
+- **By school ranks every school by how many of its players were drafted,** with first-rounders, top-10 picks and a small bar for each draft year. The top ten are also shown as bars, with your school marked. Tap a column to sort.
+- **Tap a school** to see its picks by draft year, its highest pick, the head coaches who had those players, and every pick, each opening the player's card.
+- **By coach ranks head coaches the same way.** Pick how a coach gets credit: **Brought him in** goes to the head coach in the player's first season at that school, and **Sent him to the draft** goes to the head coach in his last season there. A season with no staff on file isn't credited to anyone, and the page tells you how many picks that leaves out.
+- **Only Madden's real draft counts.** MyDynasty's draft is a simulation, so it isn't counted. A year shows up once your linked Madden franchise has held its draft. With no Madden franchise linked, the page tells you that.
+- **Madden's draft is the real one, everywhere.** With a Madden franchise linked, every "drafted" in the app comes from Madden: the History records and each season's count, school and coach comparisons, class re-ranks, the yearbook's draft page, the stars hit rate, region pipelines, the Hall of Fame and Sat → Sun. MyDynasty still makes the draft class and the draft stock. Its simulated draft is never counted as a pick. If you don't link a Madden franchise, MyDynasty's draft is still used, and comparisons label it as simulated.
+- **A college player's card shows his Madden pick.** Before Madden drafts his class, MyDynasty's spot shows as projected. Once Madden has drafted, a player Madden didn't take shows no pick, even if MyDynasty had him going in round 1. Before, a player already in the NFL could still show MyDynasty's round and pick.
+- **Business ▸ Stories shows this season's donor wire.** It used to read the Economy Overhaul's archive, which only adds a season when the mod records one at the end of the year, so it could sit years behind (it showed 2028). It now shows this season's biggest Booster Club cards, the same weekly cards Wire ▸ Donors lists, with a link to every week. The archive is used only when there is no weekly log, and then the heading says which season it is.
+- **A coach who played in your dynasty shows his playing days.** His coach card gets a section with his position and school, his college seasons with the stats for his position, totals, honors, his Madden draft pick, his NFL career and his grad-assistant class, plus a link to his player card. It only shows when there's evidence he played here: MyDynasty's grad-assistant record, or the game's former-player flag with a player of his name at his alma mater. A real coach who happens to share a dynasty player's name gets nothing.
+- **Wire ▸ Coaches, cut to fit.** Every list stops at five rows, then a link opens the rest on a page of its own with a back button. Your school and your conference come first.
+- **Carousel is Changes and People.** "This week" and "All moves" were the same board, because the carousel lands all at once, so they're now one: **Changes**. It has the lead story, the year in four numbers, your conference, the three biggest moves nationally, and **All schools ›**. Each school's change is one row: who left and why, and who came in and from where, so the In and Out chips are gone. A hire who played in your dynasty says so ("played QB at Iowa"). The All schools page filters by head coaches or coordinators and by your conference or all, and lists the extensions as one line of names.
+- **Trees is now People:** your coaching tree drawn as a tree (four branches, then Full tree ›), the players who followed their coach, the new head coaches as a line of names, and former players on staff, with the grad-assistant pipeline behind a link.
+- **Hot seat leads with your coach's seat** on a meter from safe to on the brink. Only the hottest tier gets full rows. The warmer seats are a line of names, and Everyone on the seat › has the full list.
+- **Rankings shows the top three and your coach,** then Top 25 › on its own page.
+- **The AD phone has no Reset the week.** It let you see how a company moved and then take your hours back. The AD board dropped it on November 29, and the phone now matches. Sit down asks you to confirm first, since it takes 30 hours and can't be undone.
+- **Fix: coaches credited with the season before they arrived.** Reads during the offseason come after the carousel, but they still carry the year that just ended. So a coach hired in the 2027 offseason was given his new school's 2027 season, even though another coach had it. Offseason reads no longer write to a coach's seasons or to the coaching tree. During the offseason, the season that just ended is no longer handed to whoever holds the job now. Records already written are repaired once, from the app's saved in-season weeks.
+- **Fix: MyDynasty no longer writes over Madden's picks.** A player's record could show MyDynasty's simulated round and pick labelled as Madden's. Madden's pick now always stands. If Madden drafts a player MyDynasty had marked undrafted, he no longer shows as undrafted.
+
 ## 2.4.11 — Working a sponsor counts
 
 - **A move on a current sponsor’s row is a touch.** A sponsor’s bar slips each week you leave them alone, 3 a week in their deal’s last year. Before, only their account stopped that: a check-in, the appearance they’re owed, the renewal talk, standing by them. Now a call, a lunch or any move of yours on their row on the board stops it too.
