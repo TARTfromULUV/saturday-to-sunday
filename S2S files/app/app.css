@@ -5908,6 +5908,12 @@ button.mk-slot { cursor: pointer; }
 .fnd-box svg { width: 20px; height: 20px; flex: none; color: var(--shell-faint); }
 .fnd-box input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; font: 600 1rem var(--ui); color: var(--shell-ink); }
 .fnd-row { text-decoration: none; color: inherit; }
+.fnd-h { font: 700 .78rem var(--ui); letter-spacing: .08em; text-transform: uppercase; color: var(--shell-faint); margin: 1rem 0 .3rem; }
+.fnd-h small, .fnd-conf summary small { font-weight: 600; opacity: .7; margin-left: .3rem; }
+.fnd-conf { border-bottom: 1px solid var(--shell-rule); }
+.fnd-conf summary { cursor: pointer; padding: .7rem 0; min-height: 44px; box-sizing: border-box; font: 700 .95rem var(--ui); color: var(--shell-ink); }
+.fnd-conf .fnd-list { padding-bottom: .4rem; }
+.fnd-rk { font-style: normal; font-weight: 600; color: var(--shell-faint); font-size: .85em; }
 .fnd-logo { width: 2rem; height: 2rem; object-fit: contain; flex: none; border-radius: 50%; background: #fff; }
 .fnd-logo.photo { object-fit: cover; }
 .fnd-lg { flex: none; font: 800 .6rem var(--ui); letter-spacing: .08em; padding: .2rem .4rem; border-radius: 5px; color: #fff; background: var(--ncaa-red, #b31217); }

@@ -3,6 +3,31 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.18 — A story that came back as raw code reads right; every team from the search; no field ribbon
+
+- **A story no longer prints as its own code.** Now and then a writer's reply has a small flaw (a stray backslash, a quote in the wrong place, a note after the end), and the story printed as `{"headline":"…` with the article title missing. The app now reads the headline, the standfirst and the body out of it anyway.
+- **Issues already written are fixed too.** A story saved that way reads right the next time you open it.
+- **Every team from the search.** Tap the magnifying glass at the top of the paper: before you type, it lists every team, in both leagues, under its conference. Yours opens first. Type part of a name and the matching teams show above the players. Tap a team to open its page.
+- **The field ribbon is gone.** The agency doesn't sell it any more, and it's off what you raised. A save with panels already sold drops them, and their money, the next time you open the office.
+
+## 2.4.17 — Storylines on Discover, fans in the Office; reply to any post; Back is back
+
+- **Your storylines moved to Discover.** The card at the top of Discover shows your lead storyline, how it stands, how many you follow, and how many comments are waiting to be sorted. Tap it to open Storylines.
+- **The Office is shorter.** Under your week: the game (its headlines turning), then three boxes, your fans, your partners and the board's goal. This week's tile and the Discover tile are gone; Discover is the button in the bar.
+- **Reply to any Discover post.** Open the replies and type: "Yeah, but you're the backup." Your reply stays on that post with a **you** chip, the same way your comments stay on the Paper. It doesn't take you anywhere.
+- **Every reply also waits on Storylines,** like a Paper comment: add it to a storyline, call it background, a correction, or something new. Or tap **Just a comment** and it's only for fun. Nothing changes, and the writers leave it alone.
+- **‹ always goes back one step,** to the screen you were on, not to the Office. Open a chart's page in the Paper from Discover, tap back, and you're on Discover where you were, at the same spot. Storylines' own back does the same.
+
+## 2.4.16 — Discover is about football
+
+- **Discover has Yours and Everyone.** Yours is your program: your last game, your rank, your players, and what your fans, partners and board are saying. Everyone is the whole country. The switch is at the top, with how many posts each has.
+- **The posts come from your save.** Your last final. Your rank in the poll, week by week, as a line. The week's biggest poll movers. Upsets. A school whose quarterback job changed hands. A player chasing a season record, as a bar to the record, with his pace. The Heisman race with each player's move from last week. Draft stock risers and fallers. One advanced board a week (pancakes, yards after contact, fewest sacks allowed…) so the linemen and the DBs get a post too. Coaches on the hot seat, in flames, never a number. Every number is read from what S2S already keeps. Only the voices are written.
+- **People post them.** The paper's writers, each on their beat, a Numbers account that posts the charts, the Rumour Mill, fans of both schools in the replies, and **the players themselves**: your most-followed player after a game, a new starting quarterback, a player on the Heisman list or chasing a record. A player's post shows his following.
+- **A chart with a story opens the story.** When the newest issue ran a piece about the same thing, the post carries it ("The story · Read it in the Paper ›"). The rest open their page in the Paper: a player's card, the poll, the record book, the awards race, the big board.
+- **⋯ on a post: Add to my storylines, or Stop posts like this.** Add makes it one of your storylines (the facts of the post, about that player or school) and opens it to edit, so you say where it goes next and the paper follows it. A post that's already in a storyline says so. Stop hides that thread from then on. "N stopped" at the bottom of Discover lets it back.
+- **Discover opens before AD mode starts.** The football feed is your save's, not the office's. Your office's posts join it once you run the department.
+- **The NFL side comes next.** Its Discover is still the office's feed for now.
+
 ## 2.4.15 — Theo's push costs him too; signed on top; road weeks skip Game Day
 
 - **Theo's push for a sit-down costs his energy as well as your hours.** It's 5 energy, or 10 if he worked the week before. With less than that, the button is grey and says why.
