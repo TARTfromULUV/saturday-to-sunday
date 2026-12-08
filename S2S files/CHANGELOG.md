@@ -3,6 +3,88 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.26 — NCAA violations in AD mode
+
+- **Now and then, compliance finds something.** A booster bought dinner, a tutor did the work, a collective paid for nothing. Three levels, from a slap on the wrist to pay for play. About one week in eight, two a year at most.
+- **You answer on the Send screen.** Self-report it, fight it, fix it quietly, or turn these off. Each choice says where it lands, never how much. The week waits until you answer.
+- **The penalty is real.** Program points come out of your save. A player named in it sits: the game shows him resting, and he's back by himself. Fines and quiet fixes come off what you raise this year.
+- **A bowl ban is yours to do.** Swap your school out of its bowl in My Dynasty. S2S checks the bowls at your next read: if you're still in one, the ban never happened and the paper never hears of it.
+- **After a suspension, check your depth chart.** The game can leave a duplicate at his spot. It's on your to-do list when he's back.
+- **A quiet fix can come back**, a few weeks on and one level worse.
+- **The All in One mod's penalties show up too.** When the mod's Donor Ledger takes program points from your school (a compliance fine, a tampering charge or an NIL package), AD mode tells you that week, and the paper follows it. The mod already took the points, so S2S doesn't take them again.
+- **Screenshot the Penalties tab when it happens.** It's on your to-do list. The game doesn't say which kind of penalty it was, so one screenshot lets S2S name it next time.
+- **This changes how AD mode plays**, so a week that opened under an older version offers to start over.
+- **The Arc has an NCAA row:** turn violations on or off, and set how hard the NCAA leans.
+
+## 2.4.25 — Coach mode writes your save
+
+- **Suspend a player and Madden sits him.** Two games, then he's back by himself. Madden's injury report calls it "Resting"; the paper calls it what it is.
+- **Bench him and the depth chart moves.** He swaps places with the man below him.
+- **Holdouts S2S starts are real in Madden.** He shows as holding out every week until the talks end. (Madden clears a holdout each week, so S2S puts it back at every Send.)
+- **Discipline has a cost.** A fine, a benching or a suspension leaves him frustrated for a few weeks, and his confidence drops. Madden counts it down.
+- **Your GM and your locker room move Madden's approval ratings** a little each week, so your coach rating follows what you do here.
+- **Your storylines are on Madden's news ticker** for the week.
+- **Send shows everything it will write,** under "Into your save". Close Madden first: S2S backs up your save, writes it, and checks every change took. If one didn't, your save goes back the way it was and the week stays open.
+- **The night before.** Now and then one of your best players does something dumb the night before a game. It waits at the top of Send: suspend him (he sits, the room holds), let it slide (he plays, the room and your approval take the hit), fine him, or turn these off. The line at the bottom of Send turns them back on.
+- **Trades are still yours to make** on Madden's Trade screen. Fines are still just the story: the save has no player wallet.
+
+## 2.4.24 — Coach mode on the NFL side (version one)
+
+- **Coach is in the bar on the NFL side.** Tap it and you run the building: the people who need you this week, and hours to spend on them (60 in camp, 40 a week after).
+- **Storylines that run for weeks.** A holdout, trade talks, a player you call in that can end in a fine, a benching or a suspension. Madden starts the ones it shows (a holdout, a trade demand); S2S starts 3 to 5 a season of its own; you can start one from your roster.
+- **One call a week on each.** Every choice says where it lands (S2S's story, or a step you take in Madden), never what it moves. You see that after. Ask your new chief of staff and you get their read for 2 hours. It's right about seven times in ten.
+- **The Wednesday presser.** One or two questions about what's going on. What you say goes in the paper.
+- **Steps you take in Madden get checked.** Bench him, sit him two games, re-sign him: S2S looks at your next read and the storyline goes the way you went.
+- **Nothing goes into your save yet.** Trade blocks and holdouts will come once we know the save takes them.
+
+## 2.4.23 — The Stadium Builder: no coins, one paste, and capacity that counts in Dynasty
+
+- **The Stadium Builder is its own screen.** Open it from the Arc's drop-down (or Orders). Pick the school, the opening season, the capacity phase, the field and the stadium's name, and tap **Write the order**. No coins, no deal, no Front Office.
+- **One paste starts the build.** **Copy the Claude prompt** gives you the stadium prompt with your order's path already in it. Paste it into a Claude session on your PC and it builds in the editor. The editor plugin is there too, under "Or run the editor plugin".
+- **Capacity counts in Dynasty, not only in Play Now.** The build patches AIO's own tuning file with the new capacity and carries it inside the stadium mod. The card tells you the load order in plain words: **the stadium mod sits below AIO**.
+- **Check it in the game.** Load your dynasty, open the stadium screen, and type what it reads on the order's card. It shows **Confirmed**, **Not yet confirmed**, or **Doesn't match** (with what to check).
+- **What a build doesn't change** is listed on the card: the facilities level, prestige, atmosphere and crowd fill live in your save, and the builder never writes the save.
+- **Your PC's rules ride in every prompt:** nothing goes in the game folder, MMC's anti-cheat files stay, no Repair in the EA app, the right Mod Manager, never as administrator.
+- **Each part of the build reads back** from the build's report: built, testing, failed, or waiting.
+
+## 2.4.22 — Your sponsors' art goes to the editor; every signing is for next year
+
+- **A sponsor you sign in AD mode now sends its art to the S2S editor plugin.** Marketplace ▸ Your sponsors ▸ a sponsor ▸ **In your game** shows where it goes (the jersey patch or the field's 25s), whether that spot is **Confirmed** or still **Testing**, and how the build is going. Tap **Send to the editor**, then **I see it in the game** once it shows up.
+- **Every deal you sign this season starts next year.** Its money still counts toward this year's raise. In year one, your only current sponsor is the apparel maker the school already has.
+- **The Marketplace has three tabs:** **Current** (on your books this year), **Next year** (everyone you've signed), and **The board** (deals in the works).
+- **A current sponsor who loses their spot to next year's signings hears about it once.** Their bar drops 15, and their game-day night is worth half.
+- **This changes how AD mode plays**, so a week that opened under an older version offers to start over.
+
+## 2.4.21 — Start the week over only when AD mode itself changed
+
+- **"Start this week over" now comes up only when an update changed how AD mode plays**: its moves, hours, money, deals or the week's steps. An update that only changes how something looks (the paper's layout, a screen's wording) leaves your week alone and offers nothing.
+- **When it does come up, the card says what changed in AD mode**, so you can decide whether it's worth replaying the week.
+
+## 2.4.20 — Search everything
+
+- **The magnifier at the top opens Search.** The box is ready to type in, and under it are buttons to narrow it down.
+- **Where:** All, NCAA or NFL. You only see the leagues you have.
+- **What:** Players, Teams, Coaches, or Recruits (college).
+- **Sort:** Best overall, Highest paid, Position, Team, Youngest or Name for players. Best record or Poll for teams, Most wins or Best win % for coaches, Top ranked or Stars for recruits.
+- **Pick lists for position, team, conference (division in the NFL) and class.** Each one only lists what's in your leagues. Clear puts them all back.
+- **Type a name and the table narrows as you type.** Leave the box empty and the buttons give you a ranked table: the NFL's highest paid, the best quarterbacks in your conference, your school's juniors.
+- **The results are a table.** Tap a column heading to sort by it, and tap it again to flip it. The column you sort by moves next to the name, so Highest paid shows the pay straight away. The table scrolls sideways inside its own box, and the page never does.
+- **Tap a row to open that player's card, team page, coach's card or recruit's card.** Back brings you to your search as you left it.
+- **Pay is the game's own numbers.** In the NFL it's the contract's money per year. In college it's the NIL a player is paid this year.
+- **Players who have left still turn up when you type their name,** below everyone on a roster, with where they are now.
+## 2.4.19 — Fewer moves a week; the sit-down is a conversation; two ways to leave the table
+
+- **Each company shows only the moves that fit where they are.** Just found: the call. Getting to know them: a call, hosting them, Theo. Warming up: lunch and Theo's push. Ready: sit down. Every other move is still under **More**.
+- **Every move says what it does, and whether it's a sure thing.** Lunch is **safe**: always +3 to +6. Hosting is **win or lose**: a win is +10 to +14, a loss costs a little. Theo's push is **a gamble**.
+- **Theo's push is only for 75 to 79.** It says how often it works ("About 2 in 5 they sit down this week"), what a miss costs, and Theo's read. Under 75 there's nothing to close yet; at 80 you sit down.
+- **Try to close and Take their word are gone.** A deal is signed at the table.
+- **Tap "On your side" or "Decision-maker" by a name** to see what it means and what it changes. A move that leans on it says so ("On your side: better odds").
+- **The sit-down is a conversation.** Round 1 you pitch an angle: why you, the price, or cover for their boss. Hit what's on their mind and it lands; miss and they tell you what it is. Then each round they raise one objection, said plainly, and you pick one of three answers to it. Each answer says what it costs ("Your number comes down 5%") and how likely it is to land, if you can read them. A miss costs a patience, and they press the same point.
+- **Theo at the table** now tells you which answer he'd play. He isn't always right.
+- **Leaving the table is a choice of two.** **Agree now, settle the money next week**: 3 hours, signed now at what's on the table, and next week one short round on the money from their row (ask for all of it, meet halfway, or a second year). **Pick it up next week**: free, and you come back to the same round with no walk-in, but they cool 2 to 4 and a rival can step in. The sheet tells you when waiting might pay: their budget may open, you have a home game coming, or you're short on hours.
+- **A week that ends while you're at the table** is picked up next week the same way.
+- **A sit-down in progress in an older save** ends as a time-out. Nothing is lost: they stay on your board.
+
 ## 2.4.18 — A story that came back as raw code reads right; every team from the search; no field ribbon
 
 - **A story no longer prints as its own code.** Now and then a writer's reply has a small flaw (a stray backslash, a quote in the wrong place, a note after the end), and the story printed as `{"headline":"…` with the article title missing. The app now reads the headline, the standfirst and the body out of it anyway.
