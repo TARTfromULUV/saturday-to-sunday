@@ -3,6 +3,15 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.27 — Your first year starts with sponsors
+
+- **You walk into your first year with a sponsor on every sponsorship**, the ones the last AD signed. They show on **Current**. Every one of their deals ends this year.
+- **Each one holds spot 1 on next year's board.** Keep them, or find someone who pays more. How keen they are to stay is picked at random, in the same range for everyone (55 to 70), so nobody starts angry or locked in.
+- **They pay this year, and none of it counts toward your goal.** The first year is for learning how it works, with no pressure.
+- **They're on Game Day.** Whatever week you start, the home games left are yours to give out: a night for a sponsor helps keep them.
+- **If you started AD mode before 2.4.22,** any deal you signed this season was still sitting on Current. It moves to **Next year** now, and its money still counts in this year's raise.
+- **This changes how AD mode plays**, so a week that opened under an older version offers to start over.
+
 ## 2.4.26 — NCAA violations in AD mode
 
 - **Now and then, compliance finds something.** A booster bought dinner, a tutor did the work, a collective paid for nothing. Three levels, from a slap on the wrist to pay for play. About one week in eight, two a year at most.
