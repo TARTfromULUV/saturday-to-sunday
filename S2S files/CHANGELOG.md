@@ -3,6 +3,22 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.30 — Next year and your starting sponsors, kept
+
+- **Deals you signed this season move to Next year, and stay there.** 2.4.29 moved them, but "Start this week over" put the week back to how it opened, before the move, and the move didn't run again. Now it runs on the next read, and the week's own starting point gets it too, so starting the week over keeps it.
+- **A deal still on a handshake moves too.** A verbal deal is a signing, so it goes to Next year with the rest.
+- **The sponsors you walked in with are back on Current**, for a first year that lost them the same way. None of them is a company you already signed.
+- Both happen the next time you open the office. You don't need to advance a week or start it over.
+
+## 2.4.29 — Theo holds nobody steady, and nights from Current
+
+- **Theo no longer holds your current sponsors steady.** Every current sponsor's bar slowly drifts down until you work them: a check-in, their game-day night, or a move on their row on the board stops it for the week. Each one has your moves now (check in, the appearance, the renewal talk, stand by them), and another school can come for any of them. Theo's job is finding people. An assistant or an office buys him more hours on road weeks and a sharper read.
+- **Give a sponsor their night from Current.** Open their row: pick one of your home games still to come, or this week's. Game Day shows the same night, and you can take it back from either.
+- **The tabs run the way a deal moves:** The board · Next year · Current.
+- **Each booster brings their own companies.** Two of your boosters no longer bring the same names, unless your market is too small to go round.
+- **Putting a company on your board yourself costs 3 hours.** Searching the market is still free. Asking one back from your Rolodex stays 2 hours.
+- **Company names open their card** on the booster cards, in Backfill, and in your Rolodex.
+
 ## 2.4.28 — Year-one sponsors, for saves that missed them
 
 - **Deals you signed at the table before 2.4.22 now move to Next year.** 2.4.27 skipped every deal signed at a sit-down, so they stayed on Current. Their money still counts in this year's raise.
