@@ -3,6 +3,13 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.31 — Pending weeks, the money on every card, road weeks, and leads only where they can go
+
+- **Every card at the table says what it does to the money.** A card that lands raises what's on the table: it now says by how much (for example "+$120K, to $3.4M") and how far they come up. Cards that cost you (price the gap, meet them, a second year) say what the money drops to. A card that can miss says what a miss costs. Once your number is on the table already, a card says it only moves them toward yes.
+- **A finished week says Pending.** Once every stop of the week is done but you haven't sent it (say you're playing the game first), the bar shows Pending, and the Office has a Pending card that takes you to Send.
+- **Road weeks on Game Day open on your last home game.** There's nothing to do on game day away from home, so This week drops the Promotion and Your box tabs and tells you when your next home game is. The settings stay, for that game.
+- **A sponsorship that's already signed isn't listed on a lead any more.** You can't place them there, so it doesn't take up the card. If every sponsorship they fit is signed, the card says so: the ad board rolodex, or pass.
+
 ## 2.4.30 — Next year and your starting sponsors, kept
 
 - **Deals you signed this season move to Next year, and stay there.** 2.4.29 moved them, but "Start this week over" put the week back to how it opened, before the move, and the move didn't run again. Now it runs on the next read, and the week's own starting point gets it too, so starting the week over keeps it.
