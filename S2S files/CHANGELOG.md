@@ -3,6 +3,35 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.31 — Pending weeks, the money on every card, road weeks, and leads only where they can go
+
+- **Every card at the table says what it does to the money.** A card that lands raises what's on the table: it now says by how much (for example "+$120K, to $3.4M") and how far they come up. Cards that cost you (price the gap, meet them, a second year) say what the money drops to. A card that can miss says what a miss costs. Once your number is on the table already, a card says it only moves them toward yes.
+- **A finished week says Pending.** Once every stop of the week is done but you haven't sent it (say you're playing the game first), the bar shows Pending, and the Office has a Pending card that takes you to Send.
+- **Road weeks on Game Day open on your last home game.** There's nothing to do on game day away from home, so This week drops the Promotion and Your box tabs and tells you when your next home game is. The settings stay, for that game.
+- **A sponsorship that's already signed isn't listed on a lead any more.** You can't place them there, so it doesn't take up the card. If every sponsorship they fit is signed, the card says so: the ad board rolodex, or pass.
+
+## 2.4.30 — Next year and your starting sponsors, kept
+
+- **Deals you signed this season move to Next year, and stay there.** 2.4.29 moved them, but "Start this week over" put the week back to how it opened, before the move, and the move didn't run again. Now it runs on the next read, and the week's own starting point gets it too, so starting the week over keeps it.
+- **A deal still on a handshake moves too.** A verbal deal is a signing, so it goes to Next year with the rest.
+- **The sponsors you walked in with are back on Current**, for a first year that lost them the same way. None of them is a company you already signed.
+- Both happen the next time you open the office. You don't need to advance a week or start it over.
+
+## 2.4.29 — Theo holds nobody steady, and nights from Current
+
+- **Theo no longer holds your current sponsors steady.** Every current sponsor's bar slowly drifts down until you work them: a check-in, their game-day night, or a move on their row on the board stops it for the week. Each one has your moves now (check in, the appearance, the renewal talk, stand by them), and another school can come for any of them. Theo's job is finding people. An assistant or an office buys him more hours on road weeks and a sharper read.
+- **Give a sponsor their night from Current.** Open their row: pick one of your home games still to come, or this week's. Game Day shows the same night, and you can take it back from either.
+- **The tabs run the way a deal moves:** The board · Next year · Current.
+- **Each booster brings their own companies.** Two of your boosters no longer bring the same names, unless your market is too small to go round.
+- **Putting a company on your board yourself costs 3 hours.** Searching the market is still free. Asking one back from your Rolodex stays 2 hours.
+- **Company names open their card** on the booster cards, in Backfill, and in your Rolodex.
+
+## 2.4.28 — Year-one sponsors, for saves that missed them
+
+- **Deals you signed at the table before 2.4.22 now move to Next year.** 2.4.27 skipped every deal signed at a sit-down, so they stayed on Current. Their money still counts in this year's raise.
+- **A first year started in the offseason gets its sponsors.** 2.4.27 read the offseason's empty Recap as a year already worked and gave you none. Now every sponsorship you can sell has a sponsor on it, each ending this year.
+- Both happen the next time you open the office. You don't need to advance a week.
+
 ## 2.4.27 — Your first year starts with sponsors
 
 - **You walk into your first year with a sponsor on every sponsorship**, the ones the last AD signed. They show on **Current**. Every one of their deals ends this year.
