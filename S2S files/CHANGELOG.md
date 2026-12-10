@@ -3,6 +3,12 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.32 — Your box: once a season a company
+
+- **Your box has two seats now, not four.** A booster's promise takes one of them, so there's always one for a sponsor.
+- **You can host a company in your box once a season.** After they've had their game, Host on them says so until next season.
+- **A company booked for your box can't be hosted again before that game, or in its week.** Booking Bojangles last week for this week's home game left Host open on them this week. Now it says they're in your box for this week's game already. Before the game, it names the right week: it read one week late.
+
 ## 2.4.31 — Pending weeks, the money on every card, road weeks, and leads only where they can go
 
 - **Every card at the table says what it does to the money.** A card that lands raises what's on the table: it now says by how much (for example "+$120K, to $3.4M") and how far they come up. Cards that cost you (price the gap, meet them, a second year) say what the money drops to. A card that can miss says what a miss costs. Once your number is on the table already, a card says it only moves them toward yes.
