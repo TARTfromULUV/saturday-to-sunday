@@ -3,6 +3,12 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.28 — Year-one sponsors, for saves that missed them
+
+- **Deals you signed at the table before 2.4.22 now move to Next year.** 2.4.27 skipped every deal signed at a sit-down, so they stayed on Current. Their money still counts in this year's raise.
+- **A first year started in the offseason gets its sponsors.** 2.4.27 read the offseason's empty Recap as a year already worked and gave you none. Now every sponsorship you can sell has a sponsor on it, each ending this year.
+- Both happen the next time you open the office. You don't need to advance a week.
+
 ## 2.4.27 — Your first year starts with sponsors
 
 - **You walk into your first year with a sponsor on every sponsorship**, the ones the last AD signed. They show on **Current**. Every one of their deals ends this year.
