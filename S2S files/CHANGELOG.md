@@ -3,6 +3,24 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.36 — Place a lead blind, and your sponsors on Game Day
+
+- **A lead can go on a sponsorship without a scout.** Under New leads, an unscouted lead now lists the sponsorships it fits, with Place, or Replace when that sponsorship is full. Placing is free. You see nothing of them, not even a number, until your first call: their bar is a ? on the board. Scouting still costs 2 hours and still shows you everything first. A lead has to be scouted before it can go to the rolodex.
+- **Current moved to Game Day.** Your sponsors this year are now in Game Day's Promotion tab, under the nights, so a sponsor's night and their account are in one place. Each row still opens their account, their night (pick a home game for it) and their place in your game. The Marketplace's tabs are The board and Next year. A signed deal's "their account" link opens it there.
+- **Promotion on road weeks too.** On a road week or a bye, Game Day has Saturday and Promotion, so you can still give a sponsor a night at a home game ahead.
+- **Last home game is on the left, This week on the right.** A home week still opens on This week.
+
+## 2.4.35 — Reads, not numbers, and your grades
+
+- **Cards hint at what they're good for. They don't tell you what they'll land.** At the table, a card says things like "If it lands: they warm, and the money goes up", "Sure, but it costs you money" or "A strong answer warms them and moves the money up". No dollar amounts, no "they come up 2 to 4", no "lands about 7 times in 10". You still see exactly what happened after you play it.
+- **Every card carries Theo's read: likely, either way, or long shot.** It's his guess, and it's right about 7 times in 10. With the decision-maker, or someone on your side, across the table, he reads the room better, about 9 in 10. A card you pay for (price the gap, meet them, a second year, a seat) reads "sure". Settling the money works the same way.
+- **The same goes for the board.** Lunch says it always warms them a little. Theo's push says the warmer they are, the better it goes. Persuade says it works more often the more your contact is on your side. None of them gives odds.
+- **Your grade instead of Strong / Some / Weak.** Each want shows how much it matters to them (Their #1, #2, #3) and your grade at it: the letter (Atmosphere B−) or the fact (your record 7–2, ranked #12, a local company). It's still colored green, amber or red, and it's marked **Match** where you're strong at one of their top two.
+
+## 2.4.34 — NFL coach mode, back in the workshop
+
+- **NFL coach mode is off in the public download and the beta** while it's redesigned. Nothing in your league changes: it's only hidden, and AD mode and the college side work as before.
+
 ## 2.4.33 — Coach mode: the Office, and Madden's own to-dos
 
 - **NFL coach mode opens on an Office now**, like AD mode's. At the top are your week, your record and your next game. Below that is **This week**, with tiles for the Locker room, Roster & trades, the Game plan, the Press and Send.
