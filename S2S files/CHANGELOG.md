@@ -3,6 +3,14 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.33 — Coach mode: the Office, and Madden's own to-dos
+
+- **NFL coach mode opens on an Office now**, like AD mode's. At the top are your week, your record and your next game. Below that is **This week**, with tiles for the Locker room, Roster & trades, the Game plan, the Press and Send.
+- **This week starts with what Madden itself has on your desk.** The franchise in-box requests about your players come first, in the game's own words (for example "Is he unhappy with the depth chart?"). You answer them in Madden, and S2S ticks them off at your next read. Your running media goals come next, then the storylines that need your call, the game plan, the presser and Send.
+- **Your club in Madden's news.** This week's News Center headlines about your club sit under the list.
+- **No hours.** Nothing in coach mode costs hours any more, and no choice is refused for time. The top bar counts what's left to do instead.
+- The in-box and media goals show up after your next sync from Madden.
+
 ## 2.4.32 — Your box: once a season a company
 
 - **Your box has two seats now, not four.** A booster's promise takes one of them, so there's always one for a sponsor.
