@@ -8061,3 +8061,18 @@ html[data-bare] main.bare:has(.s5) { max-width: none; width: 100%; margin: 0; pa
 .srch-more { display: block; width: 100%; margin: .7rem 0 0; min-height: 44px; border-radius: 12px; border: 1px solid var(--shell-rule); background: var(--shell-card); color: var(--shell-ink); font: 700 .85rem var(--ui); cursor: pointer; }
 .srch-more small { font-weight: 500; color: var(--shell-faint); }
 .srch-foot { margin: .6rem 0 0; font-size: .74rem; color: var(--shell-faint); }
+
+/* [madden] 2.4.40: this league's playoff, its rules, what S2S isn't sure of, and the correction */
+.pf-rules { margin: 0 0 .4rem; padding-left: 1.1rem; font-size: .86rem; line-height: 1.45; }
+.pf-flags { margin: .5rem 0; padding: .6rem .75rem; border-left: 3px solid var(--accent, #b8862b); background: color-mix(in srgb, var(--accent, #b8862b) 8%, transparent); border-radius: 6px; font-size: .84rem; }
+.pf-flags ul { margin: .3rem 0; padding-left: 1.1rem; }
+.pf-flags small { display: block; opacity: .8; }
+.pf-fix { margin-top: .5rem; font-size: .86rem; }
+.pf-fix summary { cursor: pointer; font-weight: 600; }
+.pf-grid { display: flex; flex-wrap: wrap; gap: .5rem .75rem; margin: .4rem 0; }
+.pf-grid label { display: flex; flex-direction: column; gap: .15rem; font-size: .78rem; min-width: 5.5rem; }
+.pf-grid input[type=number] { width: 5.5rem; padding: .3rem .4rem; font: inherit; }
+.pf-grid .pf-chk { flex-direction: row; align-items: center; gap: .35rem; }
+.pf-acts { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .4rem; }
+.pf-mini { margin-top: .5rem; font-size: .84rem; }
+.pf-mini summary { cursor: pointer; }

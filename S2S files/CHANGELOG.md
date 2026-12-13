@@ -3,6 +3,59 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.40 — Your playoff, whatever size it is
+
+- **The paper knows your playoff's size.** S2S reads your league's playoff from your save (the All in One mod's settings): how many teams, the byes, the rounds, the auto-bids. The projected bracket, the drawn bracket, the CFP and playoff stories, the previews and the title-game "what if" pieces all use it. A 24-team league gets 9 v 24 through 16 v 17 and eight byes; 16 and 64 get no byes; no playoff means bowls only. Before, everything assumed the game's 12.
+- **Five-round and six-round playoffs are read as played.** S2S follows the bracket by who won and by any game the save names a playoff game, so a league with two weeks of first-round games gets First Round, Second Round, Quarterfinals, Semifinals and the National Championship, with every bye and the champion. If the games say a different size than the settings, the games win.
+- **S2S says when it isn't sure, and you can fix it.** Rankings ▸ the bracket opens with "This league's playoff": the rules in a few lines, where they came from, and anything S2S can't confirm, like a double bye it hasn't seen played, auto-bids it can't match to a league yet, or a first round that doesn't match the settings. **Is this wrong? Fix it** sets the teams, byes and each league's auto-bids. The bracket and the stories follow your correction. If a conference's number matches only one of the save's unread rows, S2S learns which row is that league.
+- **Playoff odds for your league's playoff.** If your league isn't the game's 12-team playoff (or MyDynasty isn't on), your team page shows S2S's own odds: the rest of the season played out a thousand times and drawn as your league's field, with no bye odds when there are no byes. Your team page also lists the playoff's rules under the odds.
+- **Scores, picks and the bar name the right round.** A Second Round is called the Second Round (Rd 2), and "the winners go on to…" names the league's next round.
+- **The playoff probe has a playoff-only run** (`--playoff`), and keeps its results in Documents\S2S-probe so it can pick up where it left off from any folder.
+
+## 2.4.39 — Your game on the office line
+
+- **The bar is just the week again.** With the score in it, the bar ran off the screen and hid the Arc. "Week 14" stays in the bar (tap it for this week's game, last week's and the weeks to the lock), and your game moves to Your Office's title line: "W 17-16 at Liberty", "vs No. 5 Oregon" before kickoff, or "Bye week".
+
+## 2.4.38 — Your storyline slate, the week's game, and an honest game log
+
+- **No lead needed: your storylines are a slate.** Everything you add goes on this year's slate, and each storyline has a weight: **Every issue** (the lead, one at a time), **Often** (its turn every other issue), **Now and then** (about once a month) or **On hold** (the writers know it, but it doesn't run). One tap changes it. If you don't set one, S2S does: your team's often, another school's, a conference's and the Arc's now and then. A new storyline, or one you just edited, runs in the next issue.
+- **More than one storyline an issue.** Besides the lead, the paper now runs up to two storylines an issue, picked by weight and how long each has waited. It used to be one, once every four issues.
+- **Comments open on the story you commented on.** "From your comments" now asks what you want with that story: **Follow this story** puts it on your slate with your comment as its first note. If it's already there, **Add to it** or **A correction to it**. Adding a comment to a different storyline is still there, one tap further down.
+- **Story ideas: storyline or background, and Not interested.** Each idea says what it would be. A storyline has an ending the paper follows it to; background is a fact the writers know that never runs as news on its own. A setting you changed in the game comes as background; a move on the table, or what came after a storyline ended, as a storyline. **Not interested** hides an idea for good. **Hidden** brings them all back.
+- **Ended storylines fold away** under the slate, still there to edit or follow up.
+- **The bar says the week and your game.** "Week 14 · Close" is now "Week 14 · vs No. 5 Oregon", or "W 31-24 vs Oregon" once it's played, or "Bye week". Tap it for this week's game, last week's result, the weeks to the lock, and the one rule that's real: no calls before week 2. Nurture, Negotiate and Close are gone: they didn't change anything (anyone at 80 can sit down in any week).
+- **Your staff show their work.** A sponsorship's worth on a lead says whose range it is ("Rob's range"), and Game Day's numbers say whose guess they are ("Lena's guess"). Your staff says where to find each. A better hire is a range you can see get tighter.
+- **The game log shows each game once.** A game the save kept through the offseason was copied into every issue written in between, so a Super Bowl could show up five times (as "Wk 23") and count five times in the record. Each game now shows once, in the season it was played, and an NFL playoff game says its round (Wild Card Round to Super Bowl).
+- **Rankings are as of kickoff.** On the game log and the college schedule, "No. 5 Giants" now means they were No. 5 when you played them, not where they are now.
+
+## 2.4.37 — The Arc in numbers, and more on Storylines
+
+- **Postseason payouts are one list, in dollars.** On the Arc, Postseason payouts opens every game at once: the conference title game, each bowl tier with its bowls listed under it, and each playoff round. Each one is a dollar amount ($200,000, not "0.2"). One Save files whatever moved. The reason is optional now: write one and the paper writes it up.
+- **The payouts follow your bracket.** S2S reads your playoff's size from your save and lists the rounds it plays. 12 teams is first round, quarterfinal, semifinal and title. 24 adds a second round, which now has its own payout instead of paying as a first-round game.
+- **Your playoff, in full.** The Arc shows your save's Dynasty playoff settings row by row: format, teams, rounds, byes, bracket, minimum Power 4 and Group of 6 bids, ACC auto-bids.
+- **The transfer portal is three numbers.** Max transfers a team (0–30), the CPU's chance and yours (0–100%), the same as the game's menus. S2S writes them into your save at Send. The Arc's steps (Tight to Wide open) are quick presets.
+- **Superconferences top out at 20.** The size setting runs 16 to 20, since the game won't go past 20. A 22 or 24 set before is read as 20.
+- **Storylines: an ended one can be edited and followed up.** It shows its words and how it ended, with Edit and Follow it up. What the paper already printed stays printed.
+- **Story ideas.** Storylines suggests what S2S already knows could be a story: a setting changed in the game, a move on the table, what came after one that ended. Write it up opens the composer filled in. Ask Claude for more hands Claude your whole league, and its answer comes back as storylines.
+
+## 2.4.36 — Place a lead blind, and your sponsors on Game Day
+
+- **A lead can go on a sponsorship without a scout.** Under New leads, an unscouted lead now lists the sponsorships it fits, with Place, or Replace when that sponsorship is full. Placing is free. You see nothing of them, not even a number, until your first call: their bar is a ? on the board. Scouting still costs 2 hours and still shows you everything first. A lead has to be scouted before it can go to the rolodex.
+- **Current moved to Game Day.** Your sponsors this year are now in Game Day's Promotion tab, under the nights, so a sponsor's night and their account are in one place. Each row still opens their account, their night (pick a home game for it) and their place in your game. The Marketplace's tabs are The board and Next year. A signed deal's "their account" link opens it there.
+- **Promotion on road weeks too.** On a road week or a bye, Game Day has Saturday and Promotion, so you can still give a sponsor a night at a home game ahead.
+- **Last home game is on the left, This week on the right.** A home week still opens on This week.
+
+## 2.4.35 — Reads, not numbers, and your grades
+
+- **Cards hint at what they're good for. They don't tell you what they'll land.** At the table, a card says things like "If it lands: they warm, and the money goes up", "Sure, but it costs you money" or "A strong answer warms them and moves the money up". No dollar amounts, no "they come up 2 to 4", no "lands about 7 times in 10". You still see exactly what happened after you play it.
+- **Every card carries Theo's read: likely, either way, or long shot.** It's his guess, and it's right about 7 times in 10. With the decision-maker, or someone on your side, across the table, he reads the room better, about 9 in 10. A card you pay for (price the gap, meet them, a second year, a seat) reads "sure". Settling the money works the same way.
+- **The same goes for the board.** Lunch says it always warms them a little. Theo's push says the warmer they are, the better it goes. Persuade says it works more often the more your contact is on your side. None of them gives odds.
+- **Your grade instead of Strong / Some / Weak.** Each want shows how much it matters to them (Their #1, #2, #3) and your grade at it: the letter (Atmosphere B−) or the fact (your record 7–2, ranked #12, a local company). It's still colored green, amber or red, and it's marked **Match** where you're strong at one of their top two.
+
+## 2.4.34 — NFL coach mode, back in the workshop
+
+- **NFL coach mode is off in the public download and the beta** while it's redesigned. Nothing in your league changes: it's only hidden, and AD mode and the college side work as before.
+
 ## 2.4.33 — Coach mode: the Office, and Madden's own to-dos
 
 - **NFL coach mode opens on an Office now**, like AD mode's. At the top are your week, your record and your next game. Below that is **This week**, with tiles for the Locker room, Roster & trades, the Game plan, the Press and Send.
