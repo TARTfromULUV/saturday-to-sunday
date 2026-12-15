@@ -9,11 +9,11 @@ complete lists), `conferenceChampionshipGame` (the name of its league's title
 game), and `remaining`: every game left, with the opponent and that
 opponent's ranking when it has one. `weeksRemaining` tells you how much is
 left. `committeePoll` is the committee's list and `mediaPollTop10` the
-media's. `projectedField` is the twelve-team bracket as it would be drawn
-today under the format's rules — the five highest-ranked conference
-champions in, the field seeded straight by rank, byes to the top four seeds;
-`projected: true` means each "champion" is whoever leads its league right
-now.
+media's. `projectedField` is the bracket as it would be drawn today under
+this league's own format (`playoffFormat`: its size, its byes, its
+auto-bids), seeded straight by rank; `projected: true` means each
+"champion" is whoever leads its league right now. Never assume the
+twelve-team format.
 
 800 to 1,200 words.
 
@@ -54,10 +54,10 @@ now.
   gets in by winning out and who needs a result elsewhere — with each
   contender's `remaining` walked game by game, and the projected field only
   at the end.
-- The bye race: the piece is about the four byes in `projectedField`. Who
-  holds one today, who takes it from them with what result, and which
-  conference title game decides two of them. The rest of the field gets a
-  paragraph.
+- The bye race (only when the format has byes): the piece is about the byes
+  in `projectedField`. Who holds one today, who takes it from them with what
+  result, and which conference title game decides them. The rest of the field
+  gets a paragraph. With no byes, write about the cut line instead.
 
 ## Championship Saturday
 
@@ -68,7 +68,8 @@ pulls ahead".
 
 `championshipSaturday.games` has every title game: its `name` (say it: "the
 SEC Championship"), the `favourite` and the `underdog` (by this week's
-committee rank), and what each result does to the twelve-team field:
+committee rank), and what each result does to the field (the league's own
+size, `playoffFormat`):
 `ifFavouriteWins` and `ifUnderdogWins` give each side's `seed` (with `bye`
 and `champion`) or `out: true`. Under `ifUnderdogWins`, `bumpedOut` lists
 teams that would lose their place to an upset champion (the bid thief),
@@ -77,8 +78,8 @@ teams that would lose their place to an upset champion (the bid thief),
 
 Structure for this week instead of the sections above:
 
-- **Open on the field if the favourites hold**, from `baseline`: the four byes,
-  the first-round pairings (5 v 12, 6 v 11, 7 v 10, 8 v 9).
+- **Open on the field if the favourites hold**, from `baseline`: the byes, if
+  any, and the first-round pairings, best remaining seed against worst.
 - **One `##` section per title game**, the biggest stakes first. Name the game,
   the two teams, and say exactly what is on the line both ways: "Win, and
   Georgia is the SEC champion and the 2 seed with a bye. Lose, and Georgia is
