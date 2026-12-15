@@ -10,10 +10,11 @@ poll's top ten, for the comparison), `bubble` (committee ranks 9 through 20),
 standing, `losses` and `rankedWins` — the complete lists — and `remaining`,
 the games left, each with the opponent and its rank when ranked), and
 `weeksRemaining`, the weeks of football left before the bracket is drawn.
-`projectedField` is the twelve-team field as it would be drawn today under the
-format's rules (five conference champions in, straight seeding, top four
-seeds with byes; `projected` means the champions are whoever leads each
-league right now).
+`projectedField` is the field as it would be drawn today under this league's
+own format (`playoffFormat`: its size, byes and auto-bids; straight seeding;
+`projected` means the champions are whoever leads each league right now).
+Never assume the twelve-team format: the number of teams and byes is
+whatever `playoffFormat` says.
 
 350 to 500 words. Lead on the gap between the two polls if one exists,
 otherwise on the bubble. Name specific teams and specific ranks, and the
