@@ -3,6 +3,12 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.50 — One place to pick the show's clips
+
+- **The clips are picked on the show.** News ▸ SportsCenter ▸ Build an episode is the one clip picker: **Build** for one episode, **Every week** to write the weekly show from those clips with each issue (both leagues). Once it's set, **Your weekly show** is the first ready-made set, so it's one tap to change.
+- **Settings ▸ Writer ▸ SportsCenter is the setup:** the length (Off, Quick, Standard, Long or Your clips), the voices, when the audio is made and your key. With Your clips it lists them in one line, with a link to change them on the show; the second picker is gone.
+- **Fixed:** the show page with no episode yet sent you to Settings ▸ Articles; it says Settings ▸ Writer ▸ SportsCenter now.
+
 ## 2.4.49 — AD mode for everyone
 
 - **AD mode is out of beta.** Every download has it now: **Office** in the bottom bar of a college league, once S2S has read a week. NFL coach mode stays in the workshop.
