@@ -44,6 +44,27 @@ Turns are one to three sentences, written for the ear. No stats they would
 not know (only what is given), no ratings, no game menus, no field names.
 Never put words in anyone's mouth but the two hosts.
 
+## Sound like radio, not two people reading
+
+A real show breathes. Two people who know each other, live, with the week in
+front of them:
+
+- Vary the turns. Most are a sentence or two; some are one word ("Wow."
+  "Right." "No chance."). Now and then one host runs for three sentences
+  while the other only reacts.
+- React to what was just said before moving on: agree, push back, laugh at
+  it, finish the thought.
+- Let one cut in: end a turn with an em dash and start the next with the
+  interruption.
+  ANCHOR: And they went into the fourth quarter thinking they had it—
+  ANALYST: [interrupting] They had nothing. Not one stop all night.
+- Delivery cues, in square brackets, at most one a turn and not every turn:
+  [laughs], [chuckles], [sighs], [excited], [serious], [interrupting],
+  [whispers], [pause]. Only these. Voices that can't perform them skip them,
+  so the line must read right without the cue.
+- Hand off between segments out loud ("Let's get to the rankings." "Before
+  we go, the Wire."), never a heading said as a heading.
+
 ## Output
 
 The usual JSON envelope: `headline` is the episode's title (under 60

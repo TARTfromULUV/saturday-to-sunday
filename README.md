@@ -39,7 +39,7 @@ Generate only files the week; from your next advance on, every Generate
 writes the issue ([SETUP.md](S2S%20files/SETUP.md) section 6 explains why: it's what keeps
 the app from spoiling scores the game is still hiding).
 
-S2S reads your saves. The one exception is AD mode (in beta), which writes
+S2S reads your saves. The one exception is AD mode, which writes
 only what its Send says it will, after a backup, and checks each change. Your leagues live in your user
 folder, apart from the app, so updates never touch them. **Updates:** when a
 new version is out, a red dot shows on the Settings gear; tap **Install update**
@@ -57,9 +57,9 @@ Sunday.
 (your program's money and the Donor Wire). Each is in Settings ▸ your league ▸
 Add-ons. **Settings ▸ About** has the why and the roadmap.
 
-## AD mode (beta)
+## AD mode
 
-In a beta download, **Office** sits in the bottom bar. It opens once S2S has read a college week. College only.
+**Office** sits in the bottom bar. It opens once S2S has read a college week. College only.
 
 **Run the business side of your program.** You're the athletic director. The coaching (game plans, recruiting, the
 depth chart) still happens in the game; AD mode reads it and doesn't run it. You spend what you raised last year, and
@@ -81,7 +81,7 @@ you raise next year's.
 - **Zip's mods.** AD mode runs with or without the All in One mod. On a league that runs it, Academic and Campus are
   the mod's and are left alone.
 
-Testing it? [BETA-TESTERS.md](S2S%20files/BETA-TESTERS.md) says what to try, and **Settings ▸ Support ▸ Report a problem** copies what JJ needs to fix it.
+Found a bug? **Settings ▸ Support ▸ Report a problem** copies what JJ needs to fix it.
 
 **On your phone:** [PHONE-SETUP.md](S2S%20files/PHONE-SETUP.md), step by step.
 

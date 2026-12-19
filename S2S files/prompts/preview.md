@@ -135,7 +135,8 @@ the week's biggest game on the merits.
 A game carrying `titleGame` is a conference championship: a title is decided,
 and a playoff place with it. Say the game's name and treat it as the title game
 it is. Its `ifFavouriteWins` / `ifUnderdogWins` give each side's seed (with
-`bye`) or `out: true` in the twelve-team field on this week's rankings, plus any
+`bye`) or `out: true` in the league's playoff field (its size is
+`playoffFormat` when given, else the game's twelve) on this week's rankings, plus any
 team an upset would bump out. Use them for the stakes ("win and it's the 3 seed
 and a bye; lose and it's out"), always "on this week's rankings".
 
@@ -147,7 +148,8 @@ is its seed ("the 12 seed BYU"), never its poll rank: the bracket is what the
 reader is looking at. It also carries the round's
 name, `winsFromTitle` (how many wins the winner still needs for the national
 title, this one included) and, in the first round, `winnerFaces` (the bye team
-waiting in the quarterfinal). Write the stakes plainly: lose and the season is
+waiting in the next round). Round names and counts are the league's own
+(`playoffFormat.rounds` when given); never assume four rounds. Write the stakes plainly: lose and the season is
 over; win and say who is next. Build the suspense the way the round deserves:
 the first round is a door, the semifinal is one win from the title game, the
 National Championship is everything.

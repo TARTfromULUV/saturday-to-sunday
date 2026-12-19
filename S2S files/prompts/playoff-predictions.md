@@ -30,7 +30,8 @@ schedules are your evidence. Predictions are yours to make; evidence is not.
   the piece should say what has already been proven wrong.
 - `champion` is `required` on the preseason edition: whatever the treatment,
   the piece names the staff's national champion, in the headline or the
-  first paragraph, and names the full twelve-team field somewhere in it.
+  first paragraph, and names the full field somewhere in it, at the league's
+  own size (`playoffFormat.teams`; never assume twelve).
   That call is the one readers will hold the desk to in January.
 
 ## Rules
@@ -49,9 +50,9 @@ schedules are your evidence. Predictions are yours to make; evidence is not.
 
 ## Treatments
 
-- The field, called now: the staff's twelve, named outright — champions and
-  at-larges under the format's rules (conference champions take the
-  automatic bids; use `conferenceFrontRunners`). One line of reasoning per
+- The field, called now: the staff's whole field (`playoffFormat.teams`
+  teams), named outright — champions and at-larges under this league's
+  rules (`playoffFormat.autoBids`; use `conferenceFrontRunners`). One line of reasoning per
   team is plenty; spend the prose on the two or three calls that would get
   this desk shouted at.
 - The champion case: three or four teams that can actually win the whole
