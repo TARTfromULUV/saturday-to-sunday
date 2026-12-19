@@ -79,6 +79,10 @@
   window.addEventListener('error', function (e) {
     if (e && e.target && e.target !== window && !e.message) {
       // A script or stylesheet that failed to LOAD (blocked, 404), not a thrown error.
+      // [madden] only the app's own scripts and stylesheets: a missing photo (an <img>) is the page's business, never
+      // the whole app's (December 19: one old photo took the app down)
+      var tag = String(e.target.tagName || '').toUpperCase();
+      if (tag !== 'SCRIPT' && tag !== 'LINK') return;
       var src = e.target.src || e.target.href || '';
       if (src) panel('Part of the app could not be loaded', ['<b>Blocked or missing:</b> ' + esc(src), '<b>Device:</b> ' + device(), 'A content blocker or privacy setting on this device is the usual cause. Try turning content blockers off for this site, then reload.']);
       return;

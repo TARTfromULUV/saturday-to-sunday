@@ -3,6 +3,24 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.53 — A missing photo can't stop the app
+
+- **Fixed:** one photo that went missing (moved, deleted, or left behind on another PC) put the whole app on a "Part of the app could not be loaded" screen. Now only a missing piece of the app itself does; a missing photo is just a missing photo.
+- **The public download leaves out** the owner's own dry runs, and its tests use invented names.
+
+## 2.4.52 — One place to pick the show's clips
+
+- **The clips are picked on the show.** News ▸ SportsCenter ▸ Build an episode is the one clip picker: **Build** for one episode, **Every week** to write the weekly show from those clips with each issue (both leagues). Once it's set, **Your weekly show** is the first ready-made set, so it's one tap to change.
+- **Settings ▸ Writer ▸ SportsCenter is the setup:** the length (Off, Quick, Standard, Long or Your clips), the voices, when the audio is made and your key. With Your clips it lists them in one line, with a link to change them on the show; the second picker is gone.
+- **Fixed:** the show page with no episode yet sent you to Settings ▸ Articles; it says Settings ▸ Writer ▸ SportsCenter now.
+
+## 2.4.51 — AD mode: the ledger, two kinds of sponsor, and their file
+
+- **Money has a ledger.** It opens first now. Every week on one line: what you sent, what came back after the game, and what else came in. It adds up to what you've raised.
+- **TV money comes in through the season.** Your conference's deal pays in weeks 4, 8 and 12, and the rest at the Recap. The year's total is the same as before.
+- **Two kinds of sponsor.** Game moments, radio and the field are turn and burn: they cool fast, warm fast, go up and down with your home games, and get courted more. The rest are a slow burn: no single game moves them, and a check-in warms them less, so it takes a season of keeping at it.
+- **Every company has a file.** Where you are with them as steps, then everything that has passed between you, week by week. Open it from your sponsors, your board, the company's page or the ledger.
+
 ## 2.4.49 — AD mode for everyone
 
 - **AD mode is out of beta.** Every download has it now: **Office** in the bottom bar of a college league, once S2S has read a week. NFL coach mode stays in the workshop.
