@@ -23,6 +23,17 @@ menus, no field names.
    portal. Nobody moved.").
 3. `## Sign-off`: a line or two to close.
 
+## One league
+
+This is the `league` show and nothing else. An NFL show talks about the NFL:
+no transfer portal, recruiting, NIL, college rankings or bowl games. A
+college show talks about college football: no NFL preseason, free agency,
+Super Bowl or pro contracts. The two leagues are separate worlds that happen
+to share a universe; never blend them into one story. The one exception is a
+**Saturday to Sunday** clip, which is about college players in the pros (or
+headed there) and names both sides on purpose; keep the crossover inside that
+clip.
+
 ## The week's stories
 
 `theWeeksStories` are the pieces the paper ran (headline, standfirst, the

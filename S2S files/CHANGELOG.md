@@ -3,6 +3,30 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.59 — Move your music around
+
+- **Grab and drop.** Hold the ⠿ on the left of a song in Settings ▸ SportsCenter ▸ Music and drag it up or down; the order saves when you let go. Works with a finger or a mouse.
+- **To the top, to the bottom.** Next to ↑, each song has **⇈** (play it first) and **⇊** (play it last).
+
+## 2.4.58 — One song through the episode, and the show starts itself
+
+- **Start it on its own.** Settings ▸ SportsCenter ▸ **Start it on its own** (off unless you turn it on): when Generate finishes and the new week's show is written, it starts playing. If you ticked Make the audio too, it waits for the audio. If the browser won't play without a tap, a **Play** button pops up instead. Something already playing isn't cut off.
+- **The music keeps going.** One song plays from the top of an episode to the end instead of changing every clip. If the song ends before the episode does, the next one in your order comes on. The next episode, Up next included, starts on the song after.
+- **Pick an episode's song.** The Episode tab has **♪ Music**: Next in line, or any of your songs for just that episode.
+- **Hear a song first.** Every song in Settings ▸ SportsCenter ▸ Music has a ▶: tap it to hear the song, tap again to stop. The episode's own song has one too. The show pauses while you listen.
+- **Still want a new song each clip?** Settings ▸ SportsCenter ▸ Music ▸ **Change the song: Each clip**.
+
+## 2.4.57 — SportsCenter: higher on Home, and one league at a time
+
+- **SportsCenter is right under the lead on Home**, above your team, bigger, with the league on it.
+- **Each league its own colour.** College is red, the NFL blue: the Home card, the episode, Up next and the player at the bottom all say which show is on. When Up next plays from one league into the other, the player flips over to the other colour, so it reads as one run with a clear change of channel.
+- **No more bleed between leagues.** The NFL show isn't handed the college stories (the portal, recruiting, signing day, the rankings, the Playoff) or the college era, and the college show isn't handed the NFL's (Super Bowl, free agency, camp); the NFL draft stays in the college show. The writer is told to keep to its own league. The one place they meet is the Saturday to Sunday clip, your college players in the pros.
+
+## 2.4.56 — SportsCenter: one setup, and your own music
+
+- **One setup for the show.** The SportsCenter tab has a **Setup** tab, and it *is* Settings ▸ SportsCenter: the same clips, voices, key, music and usage, saved once. Add ElevenLabs on the show and it's there in Settings, and the other way round. The show's 🎙 Voices button and Edit clips open it. Your weekly show's clips are picked only there now (Build an episode is for one-offs).
+- **Your own music under the show.** Settings ▸ SportsCenter ▸ **Music**: add MP3s (or M4A, OGG, WAV) from the phone or the PC, or drop them in S2S's `music` folder (its path is shown). One song plays under each clip, in your order; with more clips than songs it starts over at the first. A volume slider sets how loud it sits under the hosts. It plays in S2S's player; the episode's download stays the voices alone. S2S ships no music, so use songs you're allowed to.
+
 ## 2.4.55 — SportsCenter: your clips, your voices, one place
 
 - **SportsCenter has its own page in Settings** (it's out of Writer, which is now just your ChatGPT account and Usage). The show's **🎙 Voices** button and **Edit clips** open the same page, so it's filled in once.

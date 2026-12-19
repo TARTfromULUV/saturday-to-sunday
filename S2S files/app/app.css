@@ -8367,3 +8367,42 @@ html[data-bare] main.bare:has(.s5) { max-width: none; width: 100%; margin: 0; pa
 .sc-head > div { min-width: 0; }
 .vu-meter .linkish { background: none; border: 0; padding: 0; margin-top: .25rem; color: var(--shell-link, #0b5cd5); text-decoration: underline; font: inherit; font-size: .78rem; cursor: pointer; }
 .wk-add .chip small { margin-left: .3rem; font-size: .62rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--shell-soft); }
+/* [madden] the show's Setup tab and your music (December 19) */
+.sc-setup > .hint { margin: 0 0 .6rem; font-size: .82rem; color: var(--shell-soft); }
+.sc-setup .gs-pg { padding: 0; }
+.mu-pick { cursor: pointer; }
+.mu-vol { display: flex; align-items: center; gap: .6rem; }
+.mu-vol input[type=range] { flex: 1; }
+.mu-where code { word-break: break-all; font-size: .72rem; }
+/* [madden] Each league its own colour on air (December 19): college red, NFL blue. */
+.sc-lgtag { display: inline-block; font: 800 .58rem var(--ui); font-style: normal; letter-spacing: .08em; text-transform: uppercase; padding: .08rem .38rem; border-radius: 4px; margin-right: .3rem; vertical-align: .12em; color: #fff; background: #c8102e; }
+.lg-nfl .sc-lgtag { background: #1f5fbf; }
+.sc-ep.lg-cfb { background: #7d0b1c; }
+.sc-ep.lg-cfb .sc-k { color: #ffb3bd; }
+.sc-ep.lg-cfb .sc-pp.sc-big { background: #fff; color: #7d0b1c; }
+.sc-ep.lg-nfl { background: #0b2a5b; }
+.sc-ep .sc-lgtag { background: rgba(255, 255, 255, .18); }
+.sc-listen.lg-cfb { --lg: #c8102e; }
+.sc-listen.lg-nfl { --lg: #1f5fbf; }
+.sc-big-home { padding: .85rem .9rem; border-left-width: 6px; }
+.sc-big-home .sc-lt b { font-size: 1rem; }
+.sc-up.lg-cfb { border-left: 4px solid #c8102e; }
+.sc-up.lg-nfl { border-left: 4px solid #1f5fbf; }
+.mini-player.lg-cfb { box-shadow: inset 4px 0 0 #c8102e; }
+.mini-player.lg-nfl { box-shadow: inset 4px 0 0 #1f5fbf; }
+.mini-player.lg-nfl .mp-bar i { background: #1f5fbf; }
+.mini-player.flip { animation: sc-flip .6s ease; }
+@keyframes sc-flip { 0% { transform: rotateX(0); } 50% { transform: rotateX(90deg); } 100% { transform: rotateX(0); } }
+@media (prefers-reduced-motion: reduce) { .mini-player.flip { animation: none; } }
+/* [madden] An episode's own song, on its Episode tab (December 19). */
+.sc-song { display: flex; align-items: center; gap: .5rem; margin: .5rem 0; }
+.sc-song small { font-weight: 700; white-space: nowrap; }
+.sc-song select { flex: 1; min-width: 0; font: inherit; font-size: .9rem; padding: .45rem .6rem; border: 1px solid var(--shell-rule, #ccd); border-radius: 10px; background: var(--shell-card, #fff); color: inherit; }
+/* [madden] Hear a song before you pick it (December 19). */
+.mu-list li { grid-template-columns: 1.1rem 1.5rem 2.2rem 1fr 1.4rem 1.4rem 1.4rem 1.4rem; gap: .3rem; }
+.mu-grip { cursor: grab; touch-action: none; user-select: none; color: var(--shell-soft); font-size: 1.1rem; line-height: 1; text-align: center; padding: .4rem 0; }
+.mu-list li.dragging { background: var(--shell-card, #fff); box-shadow: 0 6px 18px rgba(0, 0, 0, .18); border-radius: 10px; position: relative; z-index: 2; }
+.mu-list li.dragging .mu-grip { cursor: grabbing; color: #c8102e; }
+.mu-list .mu-mv { font-size: 1rem; }
+.mu-play { width: 2rem; height: 2rem; border-radius: 50%; border: 1px solid var(--shell-rule, #ccd); background: var(--shell-card, #fff); color: inherit; font-size: .72rem; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; padding: 0; flex: none; }
+.mu-play.on { background: #c8102e; border-color: #c8102e; color: #fff; }
