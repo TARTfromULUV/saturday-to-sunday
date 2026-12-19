@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>S2S · Saturday to Sunday · Showcase</title>
+<meta name="description" content="A sports paper written every week from a college football dynasty and an NFL franchise. Browse one, read-only.">
+<style>
+  html,body{margin:0;height:100%;background:#111214;color:#f1f2f4;font:16px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
+  main{min-height:100%;display:grid;place-items:center;text-align:center;padding:24px;box-sizing:border-box}
+  h1{font-size:22px;margin:14px 0 6px} p{margin:0;color:#b8bcc4;max-width:30ch} img{width:64px;height:64px;border-radius:14px}
+  .bar{width:140px;height:4px;border-radius:2px;background:#2a2d33;margin:20px auto 0;overflow:hidden}
+  .bar i{display:block;width:40%;height:100%;background:#d72631;animation:go 1.1s ease-in-out infinite}
+  @keyframes go{from{transform:translateX(-100%)}to{transform:translateX(260%)}}
+  @media (prefers-reduced-motion: reduce){.bar i{animation:none;width:100%}}
+</style>
+</head>
+<body>
+<main><div>
+  <img src="icon.png" alt="" onerror="this.remove()">
+  <h1>Saturday to Sunday</h1>
+  <p id="msg">Opening the showcase: a real league’s paper, read-only.</p>
+  <div class="bar" aria-hidden="true"><i></i></div>
+</div></main>
+<script>
+  const msg = document.getElementById('msg');
+  if (!('serviceWorker' in navigator)) {
+    msg.textContent = 'This browser can’t open the showcase. Try Chrome, Safari or Edge.';
+  } else if (navigator.serviceWorker.controller && !sessionStorage.getItem('s2s-sc-tried')) {
+    sessionStorage.setItem('s2s-sc-tried', '1'); location.reload(); // the worker is here: it serves the app on this reload
+  } else {
+    navigator.serviceWorker.register('showcase-sw.js', { scope: './' }).then(() => navigator.serviceWorker.ready).then(() => {
+      if (navigator.serviceWorker.controller) { if (!sessionStorage.getItem('s2s-sc-tried')) { sessionStorage.setItem('s2s-sc-tried', '1'); location.reload(); } else msg.textContent = 'The showcase didn’t start. Reload the page to try again.'; }
+      else navigator.serviceWorker.addEventListener('controllerchange', () => location.reload());
+    }).catch(() => { msg.textContent = 'The showcase couldn’t start in this browser (private mode blocks it). Try a normal window.'; });
+  }
+</script>
+</body>
+</html>

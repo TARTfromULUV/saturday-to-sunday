@@ -3,6 +3,19 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.54 — A tidier SportsCenter; ElevenLabs says what's really wrong
+
+- **SportsCenter is one page you can read at a glance:** the episode, Make the audio, Up next, Build an episode, and **Past episodes**, folded until you open it. The rundown and the transcript are gone (the script still downloads).
+- **The ⋯ on the episode** has the downloads (the audio, the script, the script with cues), Make the audio again, and **Voices and settings**.
+- **Voices not set up?** The show has a button for it (Set up the voices, or Finish setting up ElevenLabs) that opens Settings ▸ Writer, instead of telling you where to go.
+- **Fixed: "out of credits" with credits left.** Any refusal from ElevenLabs on a free plan read "out of credits". The usual one is a Voice Library voice: ElevenLabs keeps those for paid plans when they're used through the API. Now the app says that, and passes on ElevenLabs' own message for every refusal: credits really used up (with ElevenLabs' numbers), a key with its own credit limit, a key missing a permission.
+- **Default voices are marked.** Settings ▸ Writer ▸ SportsCenter ▸ Load my voices marks ElevenLabs' own voices **default**: they work on the free plan. How to set up the voices says to use two of them on the free plan.
+
+## 2.4.53 — A missing photo can't stop the app
+
+- **Fixed:** one photo that went missing (moved, deleted, or left behind on another PC) put the whole app on a "Part of the app could not be loaded" screen. Now only a missing piece of the app itself does; a missing photo is just a missing photo.
+- **The public download leaves out** the owner's own dry runs, and its tests use invented names.
+
 ## 2.4.52 — One place to pick the show's clips
 
 - **The clips are picked on the show.** News ▸ SportsCenter ▸ Build an episode is the one clip picker: **Build** for one episode, **Every week** to write the weekly show from those clips with each issue (both leagues). Once it's set, **Your weekly show** is the first ready-made set, so it's one tap to change.

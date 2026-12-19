@@ -8283,3 +8283,18 @@ html[data-bare] main.bare:has(.s5) { max-width: none; width: 100%; margin: 0; pa
 .gv-more[open] > summary::after { content: ' ‹'; }
 /* the league page: its settings need no "Settings" label */
 .gs-pg .gv-set2 > .gl-t:first-child { display: none; }
+/* [madden] The show page, one spot (December 19): the card's ⋯ menu (downloads, voices) and the past episodes folded */
+.sc-ep { position: relative; }
+.sc-menu { position: absolute; top: .5rem; right: .5rem; }
+.sc-menu summary { color: rgba(255,255,255,.85); }
+.sc-menu[open] summary { background: rgba(255,255,255,.15); }
+.sc-menu a { display: block; padding: .6rem .7rem; color: var(--shell-ink); font: 600 .9rem var(--ui); text-decoration: none; border-radius: 5px; }
+.sc-menu a:hover { background: var(--shell-hair); }
+.sc-ep .sc-k { padding-right: 2.2rem; }
+.sc-arch { border: 1px solid var(--shell-rule); border-radius: 10px; margin: 0 0 1rem; }
+.sc-arch summary { display: flex; align-items: center; justify-content: space-between; gap: .5rem; padding: .7rem .85rem; cursor: pointer; list-style: none; }
+.sc-arch summary::-webkit-details-marker { display: none; }
+.sc-arch summary::after { content: '▾'; color: var(--shell-soft); transition: transform .15s; }
+.sc-arch[open] summary::after { transform: rotate(180deg); }
+.sc-arch summary small { margin-left: auto; color: var(--shell-soft); font-size: .78rem; }
+.sc-arch .ps-list { padding: 0 .5rem .5rem; }
