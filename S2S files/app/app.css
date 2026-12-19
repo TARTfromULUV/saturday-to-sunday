@@ -8259,10 +8259,8 @@ html[data-bare] main.bare:has(.s5) { max-width: none; width: 100%; margin: 0; pa
 .scb-order .linkish, .scb-go .linkish { background: none; border: 0; padding: 0 .3rem; color: var(--accent, #0b5cd5); cursor: pointer; font: inherit; }
 .scb-go { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: .7rem 0 .4rem; }
 .scb .sc-mk { margin-top: .7rem; }
-.wk-row { flex-direction: column; align-items: stretch; }
 .scb-clips { align-items: start; }
 .scb-clip { align-content: center; height: auto; min-height: 0; }
-.wk-row .scb-clips { width: 100%; }
 /* [madden] About ▸ Roadmap: out now (the launch, December 19) */
 .ab-stage.live { background: #dff5e7; color: #17733f; }
 /* [madden] Settings as a list (December 19): a league is one row on Settings' home, its page opens on a tap */
