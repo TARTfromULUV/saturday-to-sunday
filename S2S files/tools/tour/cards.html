@@ -111,12 +111,12 @@
     <div class="snip" style="right:24px;top:110px;transform:rotate(4deg)"><span class="lbl">Game day</span>${crop('img/office-gameday.jpg', 30, 345, 525, 300, 380)}</div>
     <div class="snip" style="right:40px;top:480px;transform:rotate(-3deg)"><span class="lbl">Your staff</span>${crop('img/office-staff.jpg', 30, 645, 525, 300, 380)}</div>`;
   const CARDS = [
-    { kick: 'In your pocket', h: 'Your dynasty.<br><em>In your pocket.</em>', p: '12:13 on a Tuesday. Set the recruiting board, answer the AD’s calls, read what your league is saying. Tonight, it’s all in your save.', screen: LOCK },
+    { kick: 'In your pocket', h: 'Your dynasty.<br><em>In your pocket.</em>', p: '12:13 on a Tuesday. Read the paper, answer the AD’s calls, queue up the show for the drive home. Tonight, it’s all in your save.', screen: LOCK },
     { kick: 'Set up in minutes', h: 'Three steps.<br><em>That’s it.</em>', p: 'Connect your free ChatGPT and scan a code with your phone. S2S finds the rest: your dynasty, your franchise, MyDynasty, Zip’s economy.', screen: SETUP },
-    { kick: 'The paper', h: 'Your league.<br><em>A paper</em> every week.', p: 'Play a week. S2S reads your save and writes the issue: the column, the scores, the polls, your team.', img: ['../../docs/site/img/cfb-front.jpg'] },
+    { kick: 'The paper', h: 'Your league.<br><em>A paper</em> every week.', p: 'Play a week. S2S reads your save and writes the issue: the column, the scores, the polls, your team. Then SportsCenter says it out loud.', img: ['../../docs/site/img/cfb-front.jpg'] },
     { kick: 'One universe', h: 'Saturday’s recruit.<br><em>Sunday’s</em> rookie.', p: 'Add your dynasty and your franchise. They link up, and your players follow you to the NFL.', img: ['../../docs/site/img/cfb-draft.jpg', '../../docs/site/img/nfl-front.jpg'], tag: 'Saturday · Sunday' },
-    { kick: 'AD mode', beta: true, h: 'Run the<br><em>business</em> side.', p: 'Sell the sponsorships, sit down and shake on it, price game day, answer the press. Four stops a week, on your phone.', img: ['img/office.jpg'], around: AD, cls: 'ad' },
-    { kick: 'Into your save', beta: true, h: 'Send it<br><em>into</em> the game.', p: 'Send says what goes into your dynasty file before you tap it. A backup first, every change read back. Most weeks, nothing is written.', img: ['img/office-call.jpg', 'img/office-program.jpg'] },
+    { kick: 'AD mode', h: 'Run the<br><em>business</em> side.', p: 'Sell the sponsorships, sit down and shake on it, price game day, answer the press. Four stops a week, on your phone.', img: ['img/office.jpg'], around: AD, cls: 'ad' },
+    { kick: 'Into your save', h: 'Send it<br><em>into</em> the game.', p: 'Send says what goes into your dynasty file before you tap it. A backup first, every change read back. Most weeks, nothing is written.', img: ['img/office-call.jpg', 'img/office-program.jpg'] },
     { kick: 'The point', h: 'All while<br>doom-scrolling<br><em>on your lunch break.</em>', p: '', fan: ['../../docs/site/img/cfb-front.jpg', 'img/office.jpg', 'img/office-call.jpg'], cls: 'close',
       fine: '*S2S runs on your gaming PC, so leave it on. Your phone reaches it from anywhere with Tailscale (free). Recruiting in a meeting is between you and your boss.' },
     { kick: 'Coming soon', h: 'What’s<br><em>next.</em>', p: '', soon: [

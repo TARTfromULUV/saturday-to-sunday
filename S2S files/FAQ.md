@@ -30,15 +30,15 @@ It's all free: **ChatGPT Free** does the writing. One full season uses about
 
 ---
 
-## AD mode (beta)
+## AD mode
 
 ### What is AD mode?
 
-In a beta download: **Office** in the bottom bar. You run your school's
+**Office** in the bottom bar. You run your school's
 athletic department. A week is four stops (Marketplace, Game Day, Coach, Send):
 you sell sponsorships, set game day, answer the paper's writers and raise next
 year's budget, and the paper covers what you decide. The coaching still happens
-in the game. College only. [BETA-TESTERS.md](BETA-TESTERS.md) is the tour.
+in the game. College only.
 
 ### Does S2S write to my save?
 

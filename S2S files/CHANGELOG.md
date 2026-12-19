@@ -3,6 +3,139 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.49 — AD mode for everyone
+
+- **AD mode is out of beta.** Every download has it now: **Office** in the bottom bar of a college league, once S2S has read a week. NFL coach mode stays in the workshop.
+- **Features, Support and About describe AD mode as it is:** the week (Marketplace, Game day, Coach, Send), the business (Theo, partners and renewals, boosters, Discover) and the year (the board and the Recap, bowl weeks, the Winter Meetings, your storyline, the Arc).
+- **Settings is a short list now.** Your leagues, then Writer, Devices, Look and AD mode, one row each with where it stands; tap one for its own page (‹ Settings goes back). A league's page puts Read the save again on top and folds the last import's details under one link.
+- **Settings ▸ Devices ▸ Version** shows the version number.
+- **Fixed:** Support opened from Settings kept the search from a "Phone can't connect" link.
+
+## 2.4.48 — Your weekly show, your clips
+
+- **Pick what's in the weekly show.** Settings ▸ Writer ▸ SportsCenter: set the length to **Your clips** and tap the segments you want every week, in order (up to six, up to 3 minutes each, shorter when there's less to say). It starts as the week, your team, best teams and the story so far. One list for both leagues: a clip a league doesn't have (the portal in the NFL, injuries in college) is skipped there.
+- **The week's stories go in.** As with a built episode, any piece the paper ran that fits a clip is recapped in it.
+- **Written right after the issue.** The show is written a minute after the issue comes out; the show page says so while it's writing. The audio is still made when you ask, unless Settings says every issue.
+- **Fixed: the show's length in Settings.** It always showed Standard, whatever you'd picked, and changing any other setting set every league back to Standard. It shows and keeps what you picked now.
+
+## 2.4.47 — Build your own show
+
+- **Build an episode.** News ▸ SportsCenter ▸ **Build an episode**: tap the segments you want (the week, your team, best teams, top recruits, the draft, Saturday to Sunday, the carousel and hot seat, the portal, the awards race, dynasty history, the story so far, injuries in the NFL), put them in order, and Build. Up to six, up to 3 minutes each, and shorter when there isn't much to say: a briefer, not a half-hour show.
+- **Ready-made sets.** One tap for an Offseason recap, Draft night, Signing day, Title week, Dynasty history or The briefer. Save your own set to use again.
+- **The week's stories go in.** The writer reads the pieces the paper ran this week and last, and any story that fits a segment is recapped in it: a recruiting piece in Top recruits, a coaching piece in the carousel.
+- **Same show, same hosts.** A built episode files beside the weekly show, with the same two hosts: Make the audio, the downloads and Up next work the same way. The show still opens on the weekly episode.
+
+## 2.4.46 — How to set up the show's voices
+
+- **Step by step, in Settings.** Settings ▸ Writer ▸ SportsCenter ▸ **How to set up the voices** walks through ElevenLabs (an account, two voices from the Voice Library, a key, Load my voices, Test) and OpenAI (a key at platform.openai.com, credit under Billing, Test), then Make the audio on an episode.
+
+## 2.4.45 — SportsCenter on your own voices
+
+- **ElevenLabs on your own key.** Settings ▸ Writer ▸ SportsCenter ▸ Voices has ElevenLabs and OpenAI beside This PC and the phone. Paste your key, load your ElevenLabs voices, pick one for the anchor and one for the analyst, and Test them. The key stays on your PC and only goes to that company; the app only shows that one is saved.
+- **It sounds like a show.** With ElevenLabs each segment is voiced as one conversation, not line by line, so the hosts react, laugh and cut each other off. The script is written for the ear now: short and long turns, reactions, interruptions, handoffs between segments.
+- **The audio is made when you ask.** The script still comes with every issue. On the episode, **Make the audio** voices it (it says what it costs your plan first). Settings can make it after every issue instead.
+- **Take it with you.** Every episode downloads: the audio, for the car, and the script, to read or to put into another voice app.
+- **Up next: Saturday into Sunday.** With a college league and an NFL league linked, when one show ends the other league's newest show plays next, with a handoff between ("That's Saturday. Don't go anywhere: Sunday's up next"), in your voices, or the phone's. It works either way round, once: the second show doesn't hand back. Turn it off on the show with **Plays next**.
+
+## 2.4.44 — Rewind takes AD mode back
+
+- **Rewind takes AD mode back with the paper.** Rewinding a league to an earlier week now puts AD mode back at that week too: Theo's energy, your hours, your sends. Before, AD mode stayed where it was and asked you to catch up. This works for weeks S2S reads from now on; weeks read before this update can't take AD mode back.
+- **"Your save went back" points to Rewind.** When your save is behind AD mode, the card says how to replay from the save's week (Newsroom ▸ your league ▸ Save ▸ Rewind) or to advance the game to catch up.
+- **The Next year board opens.** Tapping Next year in AD mode broke with "Can't find variable: GM". It opens again, with each sponsor's place in next year's game.
+## 2.4.43 — The bracket, drawn again
+
+- **Your playoff as a bracket, whatever its size.** Once the playoff starts, a league that isn't the game's 12 teams (the All in One's 24, say) gets a real bracket again: a column a round, swiped left to right, each game with the seeds and the score, the loser dimmed. Rounds not drawn yet wait for the round before, with the bye teams in the round they join.
+- **Still alive shows the games.** Instead of a list of names, it's the games the teams still in it play next, with the seeds and the bowl.
+- **No Knocked out list.** The bracket already shows who lost.
+- **This league's playoff is rolled up.** The rules sit on one line above the bracket; tap to open them, and the fix if S2S read something wrong. It opens on its own only when S2S needs an answer from you.
+- **Trending followers moved to Discover.** The "who gained the most followers" card is a Discover post now, not a card in the paper's News feed.
+- **One Week 6 against the Giants.** The Saints' schedule showed the Giants twice in Week 6: last season's game sat in the same week slot and got through. Only this season's games count now, and a game already played is never listed as still to play.
+- **Team stands out on the bottom bar.** Your team's mark sits on a white tile at the far left.
+- **Coach is locked for now** on the NFL side while it's rebuilt: the tile stays, greyed with a lock.
+- **Lead with up to three storylines.** Office ▸ Arc ▸ Storylines now leads the paper with up to three at once, each every issue. A fourth takes the lead off the oldest.
+- **An Archive, in place of Ended and Hidden.** Storylines you put away, ones that ended, last season's, and story ideas you passed on all sit in one folded Archive. A storyline from an earlier season leaves the slate and the writers on its own. Bring back puts one on this year's slate, open again.
+- **Filter the slate.** Chips for Storylines, Background and Penalties, and for what each one is about.
+- **How long does it run?** A new storyline can run until S2S decides (by what it's about), for a few weeks (2, 4, 8 or 12), to the title game, the Recap or the Winter Meetings, or with no end. Any storyline can be ended early, or just archived.
+- **Who you are, shorter.** One compact row with Edit, and a shorter card on the office.
+
+## 2.4.42 — Universe at a glance, and a quieter week
+
+- **The Universe is back in the paper.** It's a tab in the strip again, with the masthead, not a page inside Discover.
+- **A new bottom bar, the same on both sides.** Your team on the far left, then Discover, the Office in the middle (the S2S logo with the gold ring), the Paper, and the league switch on the right. On the NFL side Coach takes the Office's spot and wears the same ring.
+- **Discover leads into the Universe.** Alongside the week's posts, Discover now posts what the Universe knows: a program with two or more of the last five titles ("Is this a dynasty?"), your best start in years against your own seasons, an unbeaten team against the last five champions ("the greatest team in five years?"), the biggest career that just ended, the newest Hall of Fame class, and a year ago. Tap one and it opens that year's page, Compare with that season picked, Recruit to Pro or the halls.
+- **The All in One's playoff games, from your save.** The mod plays each playoff game in a table of its own, not the game's schedule. S2S now reads those games: the scores, the winners and the seeds on the round-by-round bracket, and the writers report them. (2.4.41 said the results weren't saved; they are, just somewhere else.)
+- **The right round, every week.** The playoff's first round is the week of the first bowls, so a league whose bowls start the week after the conference title games no longer calls the quarterfinals Bowl Week 4. The semifinals aren't labeled or written as the title game.
+- **The Universe opens on a season, not a list.** The year chips run across the top, newest first, and the newest finished season is open. A gold dot marks a season still being played. Under them, the year in a written line: "Merrow Bay won it all. Haldane State won the Mid-South title."
+- **Your season up top.** One card has your record, your final rank, any title, your postseason and your best win. Tap it for your season game by game.
+- **A tile a chapter.** National champion, Best game, Top class, First pick, the Heisman (or the MVP) and Biggest upset. Each tile gives the answer in a line, your team's part in gold ("Haldane State: 41st"), and how much is behind it ("All 134 classes ›"). Business, Records, Superlatives and the rest are chips under **More from 2029**, with the year's stories.
+- **Preseason revisited is on the front.** The preseason top five against where each team finished: Won it all, Beat it, Held up, Fell short or Fell out. The other five fold away under it.
+- **A chapter is a page of its own.** A chapter opens with its headline and opener, its numbers, your line in gold, then the full list (sort by any column, filter it), with everyone's rows and yours lit. The buttons at the bottom go to the previous or next chapter. "‹ 2029" goes back.
+- **All years: searches across every season.** The last year chip opens Across the years: upsets of a top-5 team, unranked over ranked, your games against ranked teams, your bowls and playoff games, blowouts of 35+, overtime games, and first-rounders from your school or every school. Each is a table you can sort and filter, with poll ranks at kickoff.
+- **Records and Legacy are tables too.** Champions, Awards, your program's records, the Hall of Fame and Saturday to Sunday sort and filter the same way.
+- **Writing a week stays out of your way.** Tap Write or Sync and nothing pops up: the top bar's button turns into the run, with its percentage. Tap it to see the progress (the steps and a bar), and Hide to fold it back. When the paper's out you get one banner, "Week 5 is out · tap to read". The check before a write is just the button spinning, not a sheet.
+- **No more press animation.** The stamping logo, the flying pages and the copy desk's jokes are gone from the run.
+- **A better intro.** While the app opens, the S2S badge drops in under a gold ring, "Saturday to Sunday" comes up over faint yard lines, and a bar sweeps across: "Taking the field".
+
+## 2.4.41 — The All in One's bracket, from your save
+
+- **The bracket is the mod's own.** When bowl season opens, the All in One throws out the game's 12-team bracket and seeds its own field. S2S now reads that field from your save (the mod's rows), so Rankings ▸ the bracket shows the real seeds, the byes, every first-round game and who each bye team meets next ("2 Georgia · Winner: 15 Kennesaw St. / 18 App St."). Previews and playoff stories use the same field.
+- **No made-up playoff results.** The All in One saves its field but not its playoff games: no scores and no winners, in any table. S2S says so on the bracket and in the playoff rules, and the writers are told never to report a playoff score, a winner or an elimination. Something we're working on.
+- **In the field means still in it.** A team in the mod's playoff has no game on the save's schedule, so S2S used to treat its season as over. It now reads "In the playoff as the 15 seed", and the end-of-season calls wait.
+- **No stale 12-team bracket before bowl season.** Before the mod seeds its field, the save still has the game's 12-team bracket. S2S no longer draws a custom-size playoff from those rows. It projects one instead.
+
+## 2.4.40 — Your playoff, whatever size it is
+
+- **The paper knows your playoff's size.** S2S reads your league's playoff from your save (the All in One mod's settings): how many teams, the byes, the rounds, the auto-bids. The projected bracket, the drawn bracket, the CFP and playoff stories, the previews and the title-game "what if" pieces all use it. A 24-team league gets 9 v 24 through 16 v 17 and eight byes; 16 and 64 get no byes; no playoff means bowls only. Before, everything assumed the game's 12.
+- **Five-round and six-round playoffs are read as played.** S2S follows the bracket by who won and by any game the save names a playoff game, so a league with two weeks of first-round games gets First Round, Second Round, Quarterfinals, Semifinals and the National Championship, with every bye and the champion. If the games say a different size than the settings, the games win.
+- **S2S says when it isn't sure, and you can fix it.** Rankings ▸ the bracket opens with "This league's playoff": the rules in a few lines, where they came from, and anything S2S can't confirm, like a double bye it hasn't seen played, auto-bids it can't match to a league yet, or a first round that doesn't match the settings. **Is this wrong? Fix it** sets the teams, byes and each league's auto-bids. The bracket and the stories follow your correction. If a conference's number matches only one of the save's unread rows, S2S learns which row is that league.
+- **Playoff odds for your league's playoff.** If your league isn't the game's 12-team playoff (or MyDynasty isn't on), your team page shows S2S's own odds: the rest of the season played out a thousand times and drawn as your league's field, with no bye odds when there are no byes. Your team page also lists the playoff's rules under the odds.
+- **Scores, picks and the bar name the right round.** A Second Round is called the Second Round (Rd 2), and "the winners go on to…" names the league's next round.
+- **The playoff probe has a playoff-only run** (`--playoff`), and keeps its results in Documents\S2S-probe so it can pick up where it left off from any folder.
+
+## 2.4.39 — Your game on the office line
+
+- **The bar is just the week again.** With the score in it, the bar ran off the screen and hid the Arc. "Week 14" stays in the bar (tap it for this week's game, last week's and the weeks to the lock), and your game moves to Your Office's title line: "W 17-16 at Liberty", "vs No. 5 Oregon" before kickoff, or "Bye week".
+
+## 2.4.38 — Your storyline slate, the week's game, and an honest game log
+
+- **No lead needed: your storylines are a slate.** Everything you add goes on this year's slate, and each storyline has a weight: **Every issue** (the lead, one at a time), **Often** (its turn every other issue), **Now and then** (about once a month) or **On hold** (the writers know it, but it doesn't run). One tap changes it. If you don't set one, S2S does: your team's often, another school's, a conference's and the Arc's now and then. A new storyline, or one you just edited, runs in the next issue.
+- **More than one storyline an issue.** Besides the lead, the paper now runs up to two storylines an issue, picked by weight and how long each has waited. It used to be one, once every four issues.
+- **Comments open on the story you commented on.** "From your comments" now asks what you want with that story: **Follow this story** puts it on your slate with your comment as its first note. If it's already there, **Add to it** or **A correction to it**. Adding a comment to a different storyline is still there, one tap further down.
+- **Story ideas: storyline or background, and Not interested.** Each idea says what it would be. A storyline has an ending the paper follows it to; background is a fact the writers know that never runs as news on its own. A setting you changed in the game comes as background; a move on the table, or what came after a storyline ended, as a storyline. **Not interested** hides an idea for good. **Hidden** brings them all back.
+- **Ended storylines fold away** under the slate, still there to edit or follow up.
+- **The bar says the week and your game.** "Week 14 · Close" is now "Week 14 · vs No. 5 Oregon", or "W 31-24 vs Oregon" once it's played, or "Bye week". Tap it for this week's game, last week's result, the weeks to the lock, and the one rule that's real: no calls before week 2. Nurture, Negotiate and Close are gone: they didn't change anything (anyone at 80 can sit down in any week).
+- **Your staff show their work.** A sponsorship's worth on a lead says whose range it is ("Rob's range"), and Game Day's numbers say whose guess they are ("Lena's guess"). Your staff says where to find each. A better hire is a range you can see get tighter.
+- **The game log shows each game once.** A game the save kept through the offseason was copied into every issue written in between, so a Super Bowl could show up five times (as "Wk 23") and count five times in the record. Each game now shows once, in the season it was played, and an NFL playoff game says its round (Wild Card Round to Super Bowl).
+- **Rankings are as of kickoff.** On the game log and the college schedule, "No. 5 Giants" now means they were No. 5 when you played them, not where they are now.
+
+## 2.4.37 — The Arc in numbers, and more on Storylines
+
+- **Postseason payouts are one list, in dollars.** On the Arc, Postseason payouts opens every game at once: the conference title game, each bowl tier with its bowls listed under it, and each playoff round. Each one is a dollar amount ($200,000, not "0.2"). One Save files whatever moved. The reason is optional now: write one and the paper writes it up.
+- **The payouts follow your bracket.** S2S reads your playoff's size from your save and lists the rounds it plays. 12 teams is first round, quarterfinal, semifinal and title. 24 adds a second round, which now has its own payout instead of paying as a first-round game.
+- **Your playoff, in full.** The Arc shows your save's Dynasty playoff settings row by row: format, teams, rounds, byes, bracket, minimum Power 4 and Group of 6 bids, ACC auto-bids.
+- **The transfer portal is three numbers.** Max transfers a team (0–30), the CPU's chance and yours (0–100%), the same as the game's menus. S2S writes them into your save at Send. The Arc's steps (Tight to Wide open) are quick presets.
+- **Superconferences top out at 20.** The size setting runs 16 to 20, since the game won't go past 20. A 22 or 24 set before is read as 20.
+- **Storylines: an ended one can be edited and followed up.** It shows its words and how it ended, with Edit and Follow it up. What the paper already printed stays printed.
+- **Story ideas.** Storylines suggests what S2S already knows could be a story: a setting changed in the game, a move on the table, what came after one that ended. Write it up opens the composer filled in. Ask Claude for more hands Claude your whole league, and its answer comes back as storylines.
+
+## 2.4.36 — Place a lead blind, and your sponsors on Game Day
+
+- **A lead can go on a sponsorship without a scout.** Under New leads, an unscouted lead now lists the sponsorships it fits, with Place, or Replace when that sponsorship is full. Placing is free. You see nothing of them, not even a number, until your first call: their bar is a ? on the board. Scouting still costs 2 hours and still shows you everything first. A lead has to be scouted before it can go to the rolodex.
+- **Current moved to Game Day.** Your sponsors this year are now in Game Day's Promotion tab, under the nights, so a sponsor's night and their account are in one place. Each row still opens their account, their night (pick a home game for it) and their place in your game. The Marketplace's tabs are The board and Next year. A signed deal's "their account" link opens it there.
+- **Promotion on road weeks too.** On a road week or a bye, Game Day has Saturday and Promotion, so you can still give a sponsor a night at a home game ahead.
+- **Last home game is on the left, This week on the right.** A home week still opens on This week.
+
+## 2.4.35 — Reads, not numbers, and your grades
+
+- **Cards hint at what they're good for. They don't tell you what they'll land.** At the table, a card says things like "If it lands: they warm, and the money goes up", "Sure, but it costs you money" or "A strong answer warms them and moves the money up". No dollar amounts, no "they come up 2 to 4", no "lands about 7 times in 10". You still see exactly what happened after you play it.
+- **Every card carries Theo's read: likely, either way, or long shot.** It's his guess, and it's right about 7 times in 10. With the decision-maker, or someone on your side, across the table, he reads the room better, about 9 in 10. A card you pay for (price the gap, meet them, a second year, a seat) reads "sure". Settling the money works the same way.
+- **The same goes for the board.** Lunch says it always warms them a little. Theo's push says the warmer they are, the better it goes. Persuade says it works more often the more your contact is on your side. None of them gives odds.
+- **Your grade instead of Strong / Some / Weak.** Each want shows how much it matters to them (Their #1, #2, #3) and your grade at it: the letter (Atmosphere B−) or the fact (your record 7–2, ranked #12, a local company). It's still colored green, amber or red, and it's marked **Match** where you're strong at one of their top two.
+
+## 2.4.34 — NFL coach mode, back in the workshop
+
+- **NFL coach mode is off in the public download and the beta** while it's redesigned. Nothing in your league changes: it's only hidden, and AD mode and the college side work as before.
+
 ## 2.4.33 — Coach mode: the Office, and Madden's own to-dos
 
 - **NFL coach mode opens on an Office now**, like AD mode's. At the top are your week, your record and your next game. Below that is **This week**, with tiles for the Locker room, Roster & trades, the Game plan, the Press and Send.
