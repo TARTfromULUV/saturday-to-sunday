@@ -3,6 +3,30 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.64 — SportsCenter: its own tab, Make and Listen, and the audio accounted for
+
+- **SportsCenter is its own tab.** It sits in the strip after Scores, the same from either league, like Draft. It opens on your two shows side by side, College and NFL. Each tile says where its newest episode stands: audio ready, script only, or being made. Tap one for that league's show. An old News ▸ SportsCenter link still lands there.
+- **Two tabs: Make and Listen.**
+  - **Make** is everything that goes into an episode: the lineup, the music, one button, then the set-up in folds underneath (Each week, Voices, Music, Usage and log). There is no separate Setup tab.
+  - **Listen** is the player, the transcript and past episodes.
+- **Make, cut down.**
+  - One header: "Make a college football episode · Week 4".
+  - One button, **Make the episode**. It writes the script and then makes the audio.
+  - "Make this my weekly show" is gone. The lineup you make is kept for next week.
+- **Each week is one choice**, not three switches: **Off**, **Make it**, or **Make it and play it**.
+- **The player.**
+  - ▶ just plays. The clips, the song and Up next are under the card's own ⌄; it no longer opens by itself.
+  - **‹ ›** next to the song's name change the music under the show while it plays.
+  - The ⋯ menu is gone. The downloads and Make the audio again are in the drop-down; the voices are in Make.
+  - Up next is always on, with no switch: when one league's show ends, it flips to the other's. Pause stops it.
+- **One strip says where the episode is.** Script, then Audio: done, being made, or what's in the way, with the one button that moves it on. It's the same on Make and Listen, and it goes away when both are done.
+- **The audio, audited.** Four things could leave you without audio and without a reason. All four are fixed.
+  - The show opened on the weekly episode even after you wrote your own, so the one you'd just made looked like it never happened. It opens on the newest episode now.
+  - The weekly show's audio failed silently. It now goes through the same door as Make the audio and Write it now, shows "Making the audio" on Listen, and says why if it fails.
+  - A writer or voice call that never came back left "working" up until S2S was restarted, with Write it now greyed out behind it. A script job now gives up after 12 minutes and an audio job after 45, says so, and the button works again.
+  - After you made an episode, the page only moved on if you stayed on Make. It follows the episode from either tab now.
+- **The log has scripts too.** Usage and log lists every script written and every audio made on this PC, with the reason next to any that failed.
+
 ## 2.4.63 — SportsCenter: Make first, folds everywhere
 
 - **Make · Listen · Setup.** Make comes first. If the show isn't made every week, SportsCenter opens on Make, because that's where you make it. If it is made every week, SportsCenter opens on Listen.

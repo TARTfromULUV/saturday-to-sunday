@@ -8504,3 +8504,40 @@ html[data-bare] main.bare:has(.s5) { max-width: none; width: 100%; margin: 0; pa
 .sc-mvol small { width: 2.6rem; text-align: right; font-variant-numeric: tabular-nums; }
 .sm-sug .sm-tag { margin-left: .35rem; vertical-align: middle; }
 .sm-sug.s2s { background: color-mix(in srgb, var(--scb-lg) 8%, transparent); }
+
+/* [madden] SPORTSCENTER, ITS OWN TAB (December 20): the two leagues' shows side by side; one strip for where an episode stands. */
+.sc-hub { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; margin: 1rem 0; }
+.sc-tile { --tl: #b3262b; display: flex; flex-direction: column; gap: .3rem; min-height: 11.5rem; padding: .9rem .9rem .8rem; border-radius: 14px; background: linear-gradient(160deg, var(--tl), #111 140%); color: #fff; text-decoration: none; cursor: pointer; }
+.sc-tile.lg-nfl { --tl: #1f5fbf; }
+.sc-tile-k { font: 700 .72rem var(--ui); opacity: .9; }
+.sc-tile .sc-lgtag { background: rgba(255, 255, 255, .2); color: #fff; }
+.sc-tile b { font: 800 1.02rem/1.2 var(--ui); margin-top: .25rem; }
+.sc-tile small { font-size: .74rem; opacity: .8; min-height: 1em; }
+.sc-tile-st { margin-top: auto; align-self: flex-start; font: 700 .7rem var(--ui); padding: .16rem .5rem; border-radius: 99px; background: rgba(255, 255, 255, .16); }
+.sc-tile-st.ok { background: #fff; color: #14602f; }
+.sc-tile-st.bad { background: #fff; color: #b3261e; }
+.sc-tile-st.now::before { content: '● '; animation: sc-blink 1.2s infinite; }
+.sc-tile-go { font: 700 .78rem var(--ui); opacity: .95; }
+@keyframes sc-blink { 50% { opacity: .25; } }
+.sc-head h1 .sc-lgtag { font-size: .62rem; vertical-align: .35em; background: #b3262b; color: #fff; }
+.sc-head h1 .sc-lgtag.lg-nfl { background: #1f5fbf; }
+.sc-steps { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .6rem; margin: 0 0 .9rem; padding: .7rem .8rem; border-radius: 12px; background: var(--shell-card, #fff); border: 1px solid var(--shell-hair); }
+.sc-steps.working { border-color: var(--accent, #0b5cd5); }
+.sc-steps .sc-st { display: flex; gap: .35rem; flex-basis: 100%; }
+.sc-steps .st { font: 700 .68rem var(--ui); padding: .14rem .5rem; border-radius: 99px; background: var(--shell-hair); color: var(--shell-soft); }
+.sc-steps .st.ok { background: #e3f4e8; color: #14602f; }
+.sc-steps .st.bad { background: #fde7e5; color: #b3261e; }
+.sc-steps .st.now { background: var(--accent, #0b5cd5); color: #fff; }
+.sc-steps > b { font-size: .9rem; flex-basis: 100%; }
+.sc-steps > small { color: var(--shell-soft); font-size: .78rem; flex-basis: 100%; }
+.sc-steps .warn { color: #b3261e; }
+.sm-setup-k { margin: 1.4rem 0 .5rem; }
+@media (max-width: 360px) { .sc-hub { grid-template-columns: 1fr; } }
+
+/* [madden] the player: play just plays; its drop-down holds the clips, the song (‹ ›) and Up next */
+.sc-ep .sc-drop { display: block; width: 100%; margin: .35rem 0 -.5rem; padding: .1rem 0 .2rem; border: 0; background: none; color: inherit; opacity: .75; font-size: 1.05rem; line-height: 1; cursor: pointer; }
+.sc-mvol .sc-sk { width: 2rem; height: 2rem; border: 0; border-radius: 99px; background: rgba(255, 255, 255, .16); color: inherit; font-size: 1.1rem; line-height: 1; cursor: pointer; flex: none; }
+.sc-mvol .sc-sn { flex: 1 1 6rem; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 700 .78rem var(--ui); }
+.sc-mvol input[type=range] { flex: 1 1 5rem; min-width: 4rem; }
+.sc-ep .sc-dl { display: flex; flex-wrap: wrap; gap: .3rem 1rem; margin-top: .8rem; padding-top: .6rem; border-top: 1px solid rgba(255, 255, 255, .18); }
+.sc-ep .sc-dl a { color: rgba(255, 255, 255, .88); font: 600 .76rem var(--ui); text-decoration: none; cursor: pointer; }
