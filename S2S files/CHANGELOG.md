@@ -3,6 +3,43 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.63 — SportsCenter: Make first, folds everywhere
+
+- **Make · Listen · Setup.** Make comes first. If the show isn't made every week, SportsCenter opens on Make, because that's where you make it. If it is made every week, SportsCenter opens on Listen.
+- **Listen is folded up.** You get the player, Make the audio when the episode needs it, then **Transcript** and **Past episodes**, each folded. The song pick is gone from Listen.
+- **Music volume on the player.** Once it's playing, a ♪ slider sits under the clips. You hear the change as you slide, and it's the same setting as Setup ▸ Music.
+- **Make, simpler.**
+  - Every clip you can add is one row with ＋ Add. S2S's picks come first, marked S2S, with why. Then the rest, with what each one is.
+  - The sets are gone, and so is Save as a set. **Make this my weekly show** is the one way to keep a lineup.
+  - With S2S decides on, you look over its lineup, move it around, and tap **Approve · write it now**.
+  - Music tells you the next song in your order by name, with ▶ to hear it.
+- **Setup in folds.** Setup has four folds: **Each week**, **Voices**, **Music** and **Usage**.
+  - **Each week** holds Make it every week, Start it on its own, and Make the audio every week, which says what it does.
+  - The extra "Your weekly show" row is gone.
+- **Start it on its own** now also plays when you open S2S and there's a new episode you haven't heard. If the browser wants a tap first, you get a Play button.
+
+## 2.4.62 — SportsCenter: fewer buttons
+
+- **Three tabs: Listen · Make · Setup.** The transcript is now a fold on Listen, under the player. Tap **Transcript** to read along.
+- **A smaller player.** When it's closed, the box is just ▶, the episode's title and length, and the progress bar. When you press play it opens up to show the clips (tap one to jump there), the times, and Up next.
+- **Write it now makes the audio too.** With your voices set up, the audio starts as soon as the script is written, and Listen shows it being made. You don't need to tap Make the audio.
+- **No Voices button next to the SportsCenter title.** The voices are in Setup.
+
+## 2.4.61 — SportsCenter: one place to make an episode
+
+- **Make.** The show has four tabs now: **Listen · Make · Transcript · Setup**. **Make** is the only place you pick clips. It opens on this week's lineup, your weekly show, with **Write it now** and **Make this my weekly show**. The ready-made sets are folded under **Start from a set instead**. The old weekly-show card and the second builder are gone.
+- **The season.** Make says where the season is: a regular week, rivalry and title weeks, the playoff, Season in review, Signing Day, the portal, the draft, the preseason.
+- **S2S suggests.** Clips outside your lineup that have something this week are listed with the reason, like the paper's headline or "Big this time of year", and **＋ Add** puts one in. A clip with too little to say that week (no games in the offseason, nothing new on file) isn't added. It's listed as **Left out**, with why, and the weekly show skips it too.
+- **S2S decides.** Turn it on in Make and S2S builds the weekly show each week. The moment's clips go first (the class on Signing Day, the draft on draft night, the rankings in title weeks), then your every-week clips, then what the week had, up to seven clips. Change the lineup and it's just this week, unless you tap **Make these my every-week clips**.
+- **Music in Make.** **One song all episode** or **New song each clip** sits next to the lineup, along with the song for the episode you're writing (or Next in your order) and its ▶. Setup keeps the song library and its order, which is the order the weeks take.
+- **Listen** is the player, with Up next inside it, then this episode's song and your past episodes. Settings ▸ SportsCenter shows your weekly show with **Edit in Make**.
+
+## 2.4.60 — SportsCenter, presented by your radio partner
+
+- **The college show is sponsored.** It opens "This is SportsCenter on college football, presented by …" with the company on your radio broadcast in AD mode (the Marketplace's radio deal). No radio partner yet: "This is SportsCenter on college football." The Madden show opens "This is SportsCenter."
+- **No names for the hosts.** The voices are whoever you cast, so the hosts never say a name, and the card and the transcript call them Anchor and Analyst.
+- **Each league its own builder.** Build an episode says which league you're building for (College in red, NFL in blue, with your team) and each ready-made set shows the clips in it.
+
 ## 2.4.59 — Move your music around
 
 - **Grab and drop.** Hold the ⠿ on the left of a song in Settings ▸ SportsCenter ▸ Music and drag it up or down; the order saves when you let go. Works with a finger or a mouse.

@@ -1,8 +1,10 @@
 # SportsCenter: an episode you built
 
 The listener picked the segments for this episode, in this order: `clips`.
-Write them as one two-voice radio show. `ANCHOR` (named above) runs it;
-`ANALYST` brings the take. They talk to each other, not at the listener.
+Write them as one two-voice radio show. `ANCHOR` runs it; `ANALYST` brings
+the take. They talk to each other, not at the listener. **No names**: the
+hosts never say their own names or each other's ("Good to be here," not
+"Thanks, Dana").
 
 Everything on air comes from `WHAT YOU KNOW`. Never add a score, a stat, a
 quote, a pick or a result that is not there. No player ratings, no game
@@ -10,8 +12,9 @@ menus, no field names.
 
 ## The rundown
 
-1. `## Cold open`: two or three lines. Welcome the listener and say what's
-   on tonight, in the order it's coming.
+1. `## Cold open`: two or three lines. The very first line is ANCHOR
+   saying `opening`, word for word (the show's name, and on the college
+   show its sponsor); then say what's on tonight, in the order it's coming.
 2. One segment for each entry in `clips`, in order, each opening with a
    `## ` heading (the clip's name, or a sharper one of your own). Each is up
    to its `upToWords` (about three minutes) and no longer. **Shorter is right
