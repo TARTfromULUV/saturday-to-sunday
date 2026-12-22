@@ -21,7 +21,7 @@ self.addEventListener('fetch', (e) => {
     if (!key) {
       const q = new URLSearchParams(u.search); q.delete('k'); q.sort();
       const s = q.toString(); const exact = u.pathname + (s ? `?${s}` : '');
-      key = m[exact] ? exact : m[u.pathname] ? u.pathname : Object.keys(m).find((k) => k.split('?')[0] === u.pathname) ?? null;
+      key = m[exact] ? exact : m[u.pathname] ? u.pathname : m[`/${rel}`] ? `/${rel}` : Object.keys(m).find((k) => k.split('?')[0] === u.pathname) ?? null; // /rel: a file the app names without a leading slash (about/jj.jpg)
     }
     if (!key || !m[key]) return json(404, { error: 'Not in this showcase. It’s in the live app.' });
     const [file, type] = m[key];

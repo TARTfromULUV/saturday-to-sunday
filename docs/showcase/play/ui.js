@@ -84,7 +84,7 @@
     if (st.week === CFG.first) return `<span class="sc-k">Yours to play</span><h3>You’re the athletic director</h3><p>Sell sponsorships, set game day, answer the press, then Send. Everything works, and it’s kept in this browser.</p>`;
     return '';
   }
-  const homeCard = () => `<span class="sc-k">AD mode · playable here</span><h3>Run the athletic department</h3><p>Work the sponsors, set game day, send your week, then see how it plays out.</p><button class="sc-go" data-sc="open">Play a week</button>`;
+  const homeCard = () => `<span class="sc-k">AD mode · playable here</span><h3>Want to run the school, too?</h3><p>Work the sponsors, set game day, send your week, then see how it plays out.</p><button class="sc-go" data-sc="open">Try one AD week</button>`;
 
   function put(id, where, html) { // drawn once per state: the app redraws its page whole, so it's put back when it's gone
     let el = document.getElementById(id);
@@ -105,7 +105,7 @@
     if (miss?.act) { if (!pop) { pop = document.createElement('div'); pop.id = 'sc-pop'; pop.className = 'sc-card'; pop.setAttribute('role', 'status'); document.body.appendChild(pop); } const h = missCard(); if (pop.__h !== h) { pop.innerHTML = h; pop.__h = h; } } else pop?.remove();
     const mm = miss && !miss.act ? document.querySelector('#root main') : null, top1 = [...(mm?.children ?? [])].find((c) => c.id !== 'sc-miss');
     put('sc-miss', top1 ?? null, top1 ? missCard() : '');
-    const m = home() && !onAd() && !document.querySelector('.bar2-nfl') ? document.querySelector('#root main') : null, first = [...(m?.children ?? [])].find((c) => c.id !== 'sc-home');
+    const m = home() && !onAd() && !document.querySelector('.bar2-nfl') ? document.querySelector('#root main') : null, first = [...(m?.querySelector('.front-main')?.children ?? [])].filter((c) => c.id !== 'sc-home')[1]; // below the lead: the paper comes first
     put('sc-home', first ?? null, first ? homeCard() : '');
   }
   // Lines in the app about the PC it runs on, which a visitor doesn't have: what is left out says so.

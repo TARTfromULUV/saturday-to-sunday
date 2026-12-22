@@ -7953,7 +7953,6 @@ html[data-bare] main.bare:has(.s5) { max-width: none; width: 100%; margin: 0; pa
 .nflo { display: grid; gap: 1.4rem; padding-top: .9rem; } .nflo h2 { margin: 0 0 .4rem; font-size: 1.15rem; } .nflo p { margin: 0; max-width: 60ch; }
 .nflo .ab-road > div > div { font-size: .9rem; } .nflo .hint { margin-top: .6rem; }
 .nflo-now { display: grid; } .nflo-now a { display: grid; gap: .1rem; min-height: 44px; padding: .6rem 0; border-top: 1px solid var(--shell-rule); color: inherit; text-decoration: none; } .nflo-now small { color: var(--shell-soft); }
-.tile-lock { position: absolute; top: -4px; right: calc(50% - 26px); font-size: 13px; font-style: normal; line-height: 1; }
 
 /* [madden] BUSINESS IN THREE VIEWS (the owner, November 30): the Money board's rows, a bar to the leader */
 .biz-sw, .car-sw { margin: 4px 0 12px; }
