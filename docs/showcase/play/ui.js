@@ -32,7 +32,7 @@
   const QUIET = /^\/api\/(active|client|device|health|pulse|update|seen|catchup|yearbook-catchup|portrait)/;
   let tapped = 0, miss = null;
   document.addEventListener('click', (e) => { if (!e.target.closest?.('[data-sc]')) tapped = Date.now(); }, true);
-  const missed = (path, act) => { const d = DOES.find(([r]) => r.test(path)); miss = { at: location.hash, act, h: act ? d?.[1] ?? 'That works in the live app' : 'This page is in the live app', p: d?.[2] ?? 'It fills in from your own league, every week you play.' }; setTimeout(draw, 0); };
+  const missed = (path, act) => { if (/^\/api\/show-handoff\//.test(path)) return; /* no recorded voice: the visitor's device reads the handoff */ const d = DOES.find(([r]) => r.test(path)); miss = { at: location.hash, act, h: act ? d?.[1] ?? 'That works in the live app' : 'This page is in the live app', p: d?.[2] ?? 'It fills in from your own league, every week you play.' }; setTimeout(draw, 0); };
   window.fetch = async (input, init = {}) => {
     const u = new URL(typeof input === 'string' ? input : input.url ?? input, location.href);
     if (u.origin !== location.origin || u.pathname !== `/api/ad/${CFG.id}`) {
