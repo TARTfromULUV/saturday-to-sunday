@@ -16,16 +16,39 @@
   }
   const call = async (method, path) => { const r = await ask({ method, path }); const j = JSON.parse(r.text); if (r.status !== 200) throw new Error(j.error); return j; };
   const real = window.fetch.bind(window);
+  // WHAT A TAP WOULD DO (the owner, December 21: «add a few explainers if something were to be clicked and not expand that in
+  // real version it would»): a page or a button the showcase hasn't got says what it is in the live app, where you tapped.
+  const DOES = [
+    [/generate|pair|write/, 'Write the week', 'S2S reads your save, then writes the week’s paper. It shows up here when it’s done.'],
+    [/show-build/, 'Make the episode', 'S2S writes this week’s SportsCenter from your league and reads it out loud.'],
+    [/show-voice/, 'Make the audio', 'The voices you picked read the script, and the episode is ready to play.'],
+    [/general|config|settings|account|voice|weekly/, 'Change a setting', 'Your pick is saved on your PC, and your phone follows it.'],
+    [/story|storyline/, 'Write a story', 'You tell S2S what happened, and the paper covers it.'],
+    [/yearbook/, 'The yearbook', 'S2S binds a season into a book, one chapter at a time.'],
+    [/player|recruit/, 'The player’s page', 'Every player has one: his seasons, his ratings and what the paper wrote about him.'],
+    [/team|program|coach/, 'The team’s page', 'Every team has one: its record, its roster and what the paper wrote about it.'],
+    [/issues?\//, 'An older issue', 'Every week you write is kept, and you can open it any time.'],
+  ];
+  const QUIET = /^\/api\/(active|client|device|health|pulse|update|seen|catchup|yearbook-catchup|portrait)/;
+  let tapped = 0, miss = null;
+  document.addEventListener('click', (e) => { if (!e.target.closest?.('[data-sc]')) tapped = Date.now(); }, true);
+  const missed = (path, act) => { const d = DOES.find(([r]) => r.test(path)); miss = { at: location.hash, act, h: act ? d?.[1] ?? 'That works in the live app' : 'This page is in the live app', p: d?.[2] ?? 'It fills in from your own league, every week you play.' }; setTimeout(draw, 0); };
   window.fetch = async (input, init = {}) => {
     const u = new URL(typeof input === 'string' ? input : input.url ?? input, location.href);
-    if (u.origin !== location.origin || u.pathname !== `/api/ad/${CFG.id}`) return real(input, init);
+    if (u.origin !== location.origin || u.pathname !== `/api/ad/${CFG.id}`) {
+      const act = !/^(GET|HEAD)$/i.test(init.method ?? 'GET');
+      if (act && u.pathname === '/api/active') return new Response('{}', { status: 200, headers: { 'content-type': 'application/json' } }); // the league switch: kept in the page
+      const r = await real(input, init);
+      if ((r.status === 404 || r.status === 403) && u.pathname.startsWith('/api/') && !QUIET.test(u.pathname) && (!act || Date.now() - tapped < 2500)) missed(u.pathname, act);
+      return r;
+    }
     const r = await ask({ method: init.method ?? 'GET', path: u.pathname, query: Object.fromEntries(u.searchParams), body: init.body ? JSON.parse(init.body) : undefined });
     if (r.status === 200) { const v = JSON.parse(r.text); if (v.started) { st = { ...(st ?? {}), week: v.week, sent: !!v.send?.sent, over: v.week >= CFG.last, team: v.team }; setTimeout(draw, 0); } }
     return new Response(r.text, { status: r.status, headers: { 'content-type': 'application/json' } });
   };
 
   const css = document.createElement('style');
-  css.textContent = `.up-pill,.masthead .sect-go{display:none!important}
+  css.textContent = `.up-pill,.masthead .sect-go,.yb-ready{display:none!important}
 .sc-tag{display:inline-flex;flex-direction:column;align-items:flex-end;justify-content:center;gap:1px;min-height:44px;font:600 10.5px/1.2 Inter,system-ui,sans-serif;color:#b8bcc4;text-decoration:none;white-space:nowrap}
 .sc-tag b{font-weight:700;color:#fff;text-decoration:underline;text-underline-offset:2px}
 .sc-card{display:grid;gap:10px;margin:0 0 14px;padding:16px;border-radius:16px;border:1px solid rgba(253,187,48,.55);background:linear-gradient(155deg,#2a2110,#141416 70%);color:#f1f2f4;font:500 14px/1.45 Inter,system-ui,sans-serif;text-align:left}
@@ -38,10 +61,12 @@
 .sc-card ul{margin:0;padding:0;list-style:none;display:grid}.sc-card li{padding:8px 0;border-top:1px solid #33353b;display:flex;justify-content:space-between;gap:12px}.sc-card li b{text-align:right;color:#fff}
 .sc-card li.h{display:block}.sc-row{display:grid;grid-template-columns:1fr auto;gap:8px}
 .sc-foot{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;margin:14px 0 0;font:500 13px/1.4 Inter,system-ui,sans-serif;color:#b8bcc4}.sc-foot button{min-height:44px;padding:0;border:0;background:none;color:#e6e8ec;font:600 13px Inter,system-ui,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#sc-pop{position:fixed;z-index:9999;left:12px;right:12px;bottom:calc(100px + env(safe-area-inset-bottom,0px));max-width:420px;margin:0 auto;box-shadow:0 12px 40px rgba(0,0,0,.5)}
 .sc-wrap{max-width:720px;margin-left:auto;margin-right:auto}`;
   document.head.appendChild(css);
 
   const tag = () => `<a class="sc-tag" href="${esc(CFG.site)}"><span>Showcase</span><b>Get S2S</b></a>`;
+  const missCard = () => `<h3>${esc(miss.h)}</h3><p>${esc(miss.p)}</p><div class="sc-row"><a class="sc-go" href="${esc(CFG.site)}">Get S2S</a><button class="sc-alt" data-sc="miss">Close</button></div>`;
   const onAd = () => /^#(ad|office)\b/.test(location.hash), home = () => /^#?\/?$/.test(location.hash);
   const GR = { academic: 'Academic', brand: 'Brand', campus: 'Campus', conference: 'Conference', tradition: 'Tradition', atmosphere: 'Atmosphere' };
   const rk = (r) => (r && r <= 25 ? `No. ${r}` : 'Unranked');
@@ -75,7 +100,12 @@
     put('sc-ad', week ? title.nextElementSibling ?? title : null, week ? adCard() : '');
     put('sc-foot', week ? title.parentNode : null, week ? foot() : '');
     words();
-    const m = home() && !onAd() ? document.querySelector('#root main') : null, first = [...(m?.children ?? [])].find((c) => c.id !== 'sc-home');
+    if (miss && miss.at !== location.hash) miss = null;
+    let pop = document.getElementById('sc-pop');
+    if (miss?.act) { if (!pop) { pop = document.createElement('div'); pop.id = 'sc-pop'; pop.className = 'sc-card'; pop.setAttribute('role', 'status'); document.body.appendChild(pop); } const h = missCard(); if (pop.__h !== h) { pop.innerHTML = h; pop.__h = h; } } else pop?.remove();
+    const mm = miss && !miss.act ? document.querySelector('#root main') : null, top1 = [...(mm?.children ?? [])].find((c) => c.id !== 'sc-miss');
+    put('sc-miss', top1 ?? null, top1 ? missCard() : '');
+    const m = home() && !onAd() && !document.querySelector('.bar2-nfl') ? document.querySelector('#root main') : null, first = [...(m?.children ?? [])].find((c) => c.id !== 'sc-home');
     put('sc-home', first ?? null, first ? homeCard() : '');
   }
   // Lines in the app about the PC it runs on, which a visitor doesn't have: what is left out says so.
@@ -95,7 +125,7 @@
     e.preventDefault(); e.stopPropagation();
     const k = b.dataset.sc;
     if (k === 'open') { location.hash = '#ad'; top(); return; }
-    if (k === 'ask') confirm = true; if (k === 'keep') confirm = false; if (k === 'close') show = null;
+    if (k === 'ask') confirm = true; if (k === 'keep') confirm = false; if (k === 'close') show = null; if (k === 'miss') miss = null;
     if (k === 'advance' || k === 'reset') {
       if (busy) return; busy = true; draw();
       try { const r = await call('POST', `/play/${k}`); st = r; show = r.result ?? null; confirm = false; refresh(); }
