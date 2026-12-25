@@ -1,0 +1,11 @@
+[preview] SportsCenter, built
+Preview mode — generated without a model so the app can be checked end to end.
+
+## What happened
+Ray Halloran: Placeholder text for SportsCenter, built. The slice was composed and the figures are real; no model was called.
+
+## Who did it
+Ray Halloran: No named players in this slice.
+
+## What it means
+Ray Halloran: Run this week again with the agent-sdk or api-key adapter to replace this with the written piece. Everything else on the page is already final.
