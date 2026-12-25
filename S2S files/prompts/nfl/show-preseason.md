@@ -39,13 +39,13 @@ from `THIS SITE'S WRITERS`, 120 to 180 words each. Use the set for `focus`:
 - **favorites**: Who is the team to beat? Who is ranked too high? Who is the
   sleeper outside the top ten? Which conference is deeper?
 - **new-faces**: Which club's offseason moves change it most? The best move of
-  the offseason. The move that will not work. What changed for the reader's
-  club. From `moves`; without it, argue from the rankings and say less.
+  the offseason. The move that will not work. Which club changed the most and
+  got no better. From `moves`; without it, argue from the rankings and say less.
 - **divisions**: The best division, the worst, the closest race, and the one
   the rankings get wrong. Pick divisions the recent columns did not argue.
-- **your-team**: The reader's club (`userTeam`): where it is ranked and
-  whether that is right, what its division asks of it, the rookie or move that
-  matters (`yourDraftClass`, `moves`), and what a good season looks like.
+The reader's club (`userTeam`) is one of thirty-two. It gets a few lines in the
+one answer where it fits, and leads the headline or the open only when it has
+the league's biggest story.
 
 Never invent a player, a signing or a coaching change.
 

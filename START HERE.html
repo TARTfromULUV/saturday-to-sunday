@@ -125,8 +125,8 @@ footer { font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--lin
   <main class="stage">
     <section class="pitch">
       <span class="eyebrow">Start here</span>
-      <h1>Your dynasty gets its own paper. Five steps.</h1>
-      <p class="lede">Tap through the phone. Each step ticks itself the moment S2S sees it done, so you always know where you are. <b>About ten minutes</b>, most of it the first install.</p>
+      <h1>Stop scrolling menus. Read the paper.</h1>
+      <p class="lede">Start with step 1 on the phone. Each step ticks itself when S2S sees it done.</p>
       <ol class="list" id="list"></ol>
       <p class="small">Stuck? Every step has a fix on its screen. Still stuck: <a href="https://discord.com/channels/1479669373244407929/1562241150407151727" target="_blank" rel="noopener">post in the S2S thread on Discord</a>, and paste Settings ▸ Support ▸ Copy diagnostics.</p>
       <p class="small">Rather have Claude do it? <a href="https://claude.ai/artifact/4vVuuA7xvhePyAzawgriRN" target="_blank" rel="noopener">The online setup guide</a> has a prompt for Claude Code that does the PC part for you, and an Ask Claude box for when you're stuck.</p>
@@ -157,7 +157,7 @@ footer { font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--lin
     { id: 'phone', name: 'Your phone', short: 'Put it on your phone', bg: 'linear-gradient(160deg,#8fb3ff,#2a4bd1)', fg: '#fff', svg: '<svg viewBox="0 0 24 24" ' + W + '><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></svg>' },
     { id: 'program', name: 'AD mode', short: 'Run the program (AD mode)', bg: 'linear-gradient(160deg,#3a3f4b,#1a1d24)', fg: '#ffd23f', svg: '<svg viewBox="0 0 24 24" ' + W + '><path d="M3 20h18M5 20V10l7-5 7 5v10M9 20v-5h6v5"/></svg>' }
   ];
-  var ui = { screen: 'lock', copied: false };
+  var ui = { screen: 'home', copied: false };
   var live = { up: false, setup: {}, version: null };
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -190,7 +190,7 @@ footer { font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--lin
     },
     home: function () {
       var n = nDone(), nx = next();
-      return '<div class="view home fade"><div class="homelogo"><i>S2S</i><b>Saturday to Sunday</b></div><div class="widget"><div class="wh"><b>Setup</b><span>' + n + ' of 5 done</span></div><div class="meter">' + STEPS.map(function (s) { return '<i class="' + (done(s.id) ? 'on' : '') + '"></i>'; }).join('') + '</div><p>' + (nx ? 'Next: <b>' + esc(nx.short) + '</b>' : 'All done. Open S2S and play your week.') + '</p></div>' +
+      return '<div class="view home fade"><div class="homelogo"><i>S2S</i><b>Saturday to Sunday</b></div><div class="widget"><div class="wh"><b>Setup</b><span>' + n + ' of 5 done</span></div><div class="meter">' + STEPS.map(function (s) { return '<i class="' + (done(s.id) ? 'on' : '') + '"></i>'; }).join('') + '</div><p>' + (nx ? 'Next: <b>' + esc(nx.short) + '</b>' : 'All done. Advance a week and save. When Write appears, tap it.') + '</p></div>' +
         '<div class="grid">' + STEPS.map(icon).join('') + '</div><div class="spacer"></div>' +
         '<div class="dock"><button class="app" ' + (live.up && nx && nx.id !== 'start' ? 'data-open="#setup"' : 'data-go="' + (nx ? nx.id : 'done') + '"') + ' aria-label="Continue"><span class="ico" style="background:linear-gradient(160deg,#ffe27a,#ffd23f);color:#111"><svg viewBox="0 0 24 24" ' + W + '><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span>Continue</span></button>' +
         '<button class="app" data-open="" aria-label="Open S2S"><span class="ico" style="background:linear-gradient(135deg,#c8102e 50%,#1b2a6b 50%);color:#fff;font:700 14px var(--display)">S2S</span><span>Open S2S</span></button>' +
@@ -200,9 +200,8 @@ footer { font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--lin
       var dir = folder();
       var cmd = isMac ? 'cd "' + dir + '" && ./S2S.command' : 'cd "' + dir + '"; .\\S2S.bat';
       return '<div class="view appv fade">' + head('Start S2S', 'S2S runs on this PC. Your phone reads it.', 1) + '<div class="body">' + pill('start', 'S2S is running' + (live.version ? ' · v' + live.version : ''), 'Waiting for S2S…') +
-        '<div class="card"><span class="k">Do this</span><ol><li>Double-click <b>' + (isMac ? 'S2S.command' : 'S2S') + '</b>. It\'s the file next to this one.</li><li>First time only: it asks to install Node.js. Press <b>Y</b>. It then sets itself up for about a minute.</li><li>A black S2S window stays open. <b>Leave it open.</b> S2S runs while it\'s open.</li></ol></div>' +
-        '<div class="card"><span class="k">Or paste it</span><span>Open ' + (isMac ? 'Terminal' : 'PowerShell') + ', paste this, press Enter.</span><div class="code"><code id="cmd">' + esc(cmd) + '</code><button data-copy="cmd">' + (ui.copied ? 'Copied' : 'Copy') + '</button></div></div>' +
-        '<div class="card"><span class="k">If it doesn\'t start</span><ul><li>Windows says "protected your PC": tap <b>More info ▸ Run anyway</b>.</li><li>It asked for Node and closed: double-click S2S again.</li><li>A firewall prompt: tick both boxes, <b>Allow</b>. That\'s how your phone reaches it.</li></ul></div>' +
+        '<div class="card"><span class="k">Do this</span><ol><li>Double-click <b>' + (isMac ? 'S2S.command' : 'S2S') + '</b>. It\'s the file next to this one.</li><li>First time only: if it asks to install Node.js, press <b>Y</b>. If S2S closes after that, open it again.</li><li>A black S2S window stays open. <b>Leave it open.</b> S2S runs while it\'s open.</li></ol></div>' +
+        '<details class="card"' + (ui.wont ? ' open' : '') + '><summary class="k">Won\'t start?</summary><ul><li>Windows says "protected your PC": S2S isn\'t signed, so Windows doesn\'t know it. If your ZIP came from the S2S GitHub page, choose <b>More info ▸ Run anyway</b>.</li><li>A firewall prompt: allow it on <b>private networks</b>. That\'s how your phone reaches it at home. If your phone still can\'t, check that Windows has your home Wi-Fi set to Private.</li></ul><span>Or open ' + (isMac ? 'Terminal' : 'PowerShell') + ', paste this, press Enter.</span><div class="code"><code id="cmd">' + esc(cmd) + '</code><button data-copy="cmd">' + (ui.copied ? 'Copied' : 'Copy') + '</button></div></details>' +
         (live.up ? '<button class="cta" data-open="#setup">Continue setup in S2S ›</button><p class="as" style="padding:0">S2S opens its own setup phone: it picks your save, connects ChatGPT and shows your phone\'s code for real.</p>' : nextBtn('start')) + '</div></div>';
     },
     save: function () {
@@ -224,15 +223,16 @@ footer { font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--lin
         openBtn('Show my phone code', '#setup') + nextBtn('phone') + '</div></div>';
     },
     program: function () {
-      return '<div class="view appv fade">' + head('AD mode', 'Run the program between games. Optional.', 5) + '<div class="body">' + pill('program', 'Your choice is in', 'Not chosen yet') +
-        '<div class="card"><span class="k">How a week goes</span><ol><li><b>Marketplace:</b> sell your sponsorships. Reach out, call, sit down.</li><li><b>Game Day</b> and <b>Coach:</b> set Saturday, answer the paper.</li><li>Tap <b>Send</b>, then play your game.</li></ol></div>' +
+      return '<div class="view appv fade">' + head('AD mode', 'College only, and optional: run your school between games.', 5) + '<div class="body">' + pill('program', 'Your choice is in', 'Not chosen yet') +
+        '<div class="card"><span class="k">How a week goes</span><ol><li><b>Marketplace:</b> sell your sponsorships. Reach out, call, sit down.</li><li><b>Game Day</b> and <b>Coach</b> (Beta): set Saturday, answer the press.</li><li>Tap <b>Send</b>, then play your game.</li></ol></div>' +
         '<div class="card"><span class="k">What Send does</span><ul><li><b>Send</b> closes the week and says what goes into your save. Most weeks, nothing.</li><li>Once a year it writes <b>program points</b>: the part of last year\'s raise you put into the game.</li><li>A backup first, every change read back.</li></ul></div>' +
         openBtn('Turn on AD mode in S2S', '#setup') + nextBtn('program') + '</div></div>';
     },
     done: function () {
       var all = nDone() === 5;
       return '<div class="view appv fade">' + head(all ? 'You\'re in' : 'After setup', all ? 'S2S is set up. Here\'s your week from now on.' : 'What happens once the five steps are done.', null) + '<div class="body">' +
-        '<div class="card"><span class="k">Every week</span><ol><li>Play your week in the game and save.</li><li>On your phone: <b>Up to date</b> reads it and writes the paper.</li><li>AD mode: work your week, then <b>Send</b> before you play the next game.</li></ol></div>' +
+        '<div class="card"><span class="k">Your first issue</span><ol><li>Add your save. S2S records this week.</li><li>Advance a week and save.</li><li>When <b>Write</b> appears, tap it.</li></ol><span>Every week after that: advance, save, <b>Write</b>. In AD mode, <b>Send</b> before you play the next game.</span></div>' +
+        '<div class="card"><span class="k">Still says Up to date?</span><span>Check that your game saved and S2S has the right file.</span></div>' +
         '<div class="card"><span class="k">Where it lives</span><ul><li>An <b>S2S</b> icon on your desktop opens it.</li><li>Settings ▸ <b>Start with Windows</b> keeps it running for your phone.</li><li>S2S updates itself. A red dot on Settings means a new version: tap <b>Update now</b>.</li></ul></div>' +
         openBtn('Open S2S', '') + '</div></div>';
     }
@@ -262,6 +262,7 @@ footer { font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--lin
   }
 
   document.addEventListener('click', function (ev) {
+    var sm = ev.target.closest('summary'); if (sm) { ui.wont = !sm.parentNode.open; return; } // kept open when the page draws again
     var t = ev.target.closest('[data-go],[data-copy],[data-open]'); if (!t) return;
     if (t.dataset.copy) {
       var el = document.getElementById(t.dataset.copy), txt = el ? el.textContent : '';
