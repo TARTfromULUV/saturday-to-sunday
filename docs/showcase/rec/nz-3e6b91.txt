@@ -1,0 +1,12 @@
+[preview] SportsCenter, built
+Preview mode — generated without a model so the app can be checked end to end.
+
+## What happened
+ANCHOR: This is SportsCenter on college football, presented by Nike.
+ANCHOR: Placeholder text for SportsCenter, built. The slice was composed and the figures are real; no model was called.
+
+## Who did it
+ANCHOR: No named players in this slice.
+
+## What it means
+ANCHOR: Run this week again with the agent-sdk or api-key adapter to replace this with the written piece. Everything else on the page is already final.
