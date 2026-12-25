@@ -3,6 +3,322 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.92 — The download is on
+
+- **The download page is live.** "Get it on GitHub" is the button now.
+- **AD mode is marked beta** on the web page: it works, and ideas for it are welcome.
+- **The download page says which mods S2S works with**, and asks for help naming new fields as they update.
+- **Credits name everyone S2S builds on**, the same way, in About and on the web page.
+
+## 2.4.91 — League news is one blend, and the anchor keeps the score
+
+- **What you tick is what League news talks about.** A ticked topic (the draft, the awards race, the carousel) no longer gets a part of its own, where it repeated League news. It gets a line or two inside League news, once, and League news grows to fit.
+- **Nothing is said twice.** A coaching change, an injury or a ranking is told in one place. The writer is told so, and its own last check looks for repeats.
+- **Still nothing dropped quietly.** After writing, S2S checks each ticked topic was talked about and sends the script back once if one is missing. The episode says what was left out.
+- **Radio calls are short again.** Four to six lines. The anchor gives the score and the clock, then hands off; the booth does the down and distance, the formation, who's where, the snap and the touchdown, and doesn't repeat the score or the time.
+- **The Make list says it.** "In League news this week", with the time each topic adds.
+
+## 2.4.90 — What you tick is in the show, one place for accounts, and a faster app
+
+- **A ticked part is in the show.** Each extra you tick gets its own named part, right after League news, and the open says it's coming. It used to be squeezed into League news, or dropped without a word.
+- **The show makes room.** When it's full, League news gives up an item, then the later top games go. Up to four extras fit now, where one did.
+- **The list says so first.** A part that still won't fit is marked before you make the show, and the times on the list are the ones the show is written to.
+- **S2S checks the script.** If the writer leaves out a part you ticked, the script goes back once. If it's still missing, the episode says which part.
+- **The game of the week gets a way in.** Before the first play, the host says who is at whom, why it's the one, and where: "Number two Georgia at number three Oklahoma. Let's go to Norman." In the NFL it uses records, not ranks: "Ten and four Kansas City at eleven and three Philadelphia."
+- **Calls paint the field.** The booth sets it up like radio: third and three, ball on the forty-two, trips right, the quarterback under center, the snap. A forty-two yard score is snapped from the forty-two. A Full show is a little longer for it.
+- **Your team stays in Your team.** In a week with no games, the Your team part is told there, not as an extra.
+- **One place for accounts and voices.** Settings ▸ Writer and voices has your accounts, who reads the show, and now the voices: the host, the call, the clips, your coach and the test. "Set up the voices" opens it from anywhere.
+- **Hear a voice before you pick it.** Tap any ElevenLabs voice for its sample. It uses no credits.
+- **Every voice says where it's from.** American, British, Australian: it's on each voice and in every picker, and American voices are listed first.
+- **A key goes in one place.** The show's own setup no longer asks for it. It keeps Each week, Music and Usage.
+- **Faster, and it stays fast.** Nearly every screen asked the PC to read every issue you've ever written, so the app got slower each week. Each issue is now read once, until it changes. On a 45-issue test league that work went from 30 ms to 2 ms a screen.
+- **Smaller downloads.** The app's first call is sent compressed: 266 KB became 31 KB on the same league. A phone on Wi-Fi feels this most.
+
+## 2.4.89 — Update finishes the job
+
+- **Install no longer gets stuck.** If the new version was already in the folder, S2S called itself up to date and kept running the old one. Now it restarts into the new one.
+- **`update.bat` closes the old S2S first.** It stops the copy running from its own folder, checks that it's gone, then starts the new one.
+
+## 2.4.88 — One list for SportsCenter
+
+- **One list, not two modes.** "S2S leads" and "build your own" are gone. Each week shows what S2S wants to add, already ticked. Untick what you don't want, or tick something else.
+- **What you set is what gets made.** Change the list and S2S makes exactly that, with nothing added after the week is written. A part the week has nothing for is left out and named.
+- **It sticks.** Your list is saved for that week as you tap. A refresh, another device, or writing the week again all use it. The next week starts fresh with S2S's picks.
+- **Light says so.** A Light show has no room for extra parts, so the list offers a switch to Full instead of dropping what you picked.
+
+## 2.4.87 — A real sign-off
+
+- **Your radio sponsor closes the show.** After the cliffhanger, the host signs off with whoever holds your radio deal: "brought to you by" them.
+- **The music plays you out.** It comes up when the host is done, then fades, instead of stopping dead. With no songs added, S2S plays its own closing notes.
+- **Into the other league.** "Stay tuned for what happened on Sunday in the NFL", over the end of the song, then the next show opens with its own sting.
+- **Credits left, even when ElevenLabs won't say.** S2S still shows ElevenLabs' own number when your key allows it. When it doesn't, type what you have left once and S2S counts down from there. It's marked as a guess.
+
+## 2.4.86 — Your team in one place, and calls that land
+
+- **Your team gets its own segment.** Your game, your coach, then your injuries, signings, coaching news and who's next. After that the show is the rest of the league's.
+- **Bigger radio calls.** Each one builds: what's riding on it, the snap, the roar, and what it just did, like taking the lead late in the fourth. The crowd comes up after it.
+- **More voices from around the league.** Your coach is heard once. The others are a player and another coach, from other teams.
+- **Light uses a little more** with the longer calls: about 1,800 credits.
+
+## 2.4.85 — Set up the show before you write the week
+
+- **A league with a new week opens now.** Tapping its SportsCenter bar, or the arrow, used to only tick it on or off. The box ticks. The rest of the bar opens the voices, Full or Light, the style and the lineup.
+- **What you set is what gets made.** The bar says Full or Light, and the big button writes the week, then the show the way you set it.
+
+## 2.4.84 — A Light show, and what a show costs
+
+- **Full or Light.** Light is about a minute and a half: the best game, yours, one line of league news, and the cliffhanger. Each league keeps its own choice.
+- **The cost, where you choose.** With ElevenLabs picked, Full and Light each say about how many credits they use. The ⓘ shows how many shows that is on your credits, on Starter and on Creator, and for both leagues.
+- **The preview of a week not written yet** matches the show as it runs now.
+
+## 2.4.83 — SportsCenter, front half and back half
+
+- **Up front, what happened.** The best game of the week, then yours, told start to finish with the stats, the score and one radio call each. Then a few more that mattered. It doesn't read you every score.
+- **In the back, what it means.** Injuries and league news, your coach after the game, and one story to carry the week.
+- **It ends on a cliffhanger.** A real question from your league that next week answers.
+- **Fewer sound bites.** Four or five in a show instead of ten, and the coaches and players are all in the back half.
+- **The radio call is a big moment.** Not an early field goal.
+- **About three and a half minutes.**
+
+## 2.4.82 — One SportsCenter for both leagues
+
+- **One page, both shows.** College and the NFL together, each with its logo, colour and week, then past episodes from both. Flipping leagues changes nothing on it, and never stops what's playing.
+- **Play one, or play both.** College, a short handoff, then the NFL. An episode you've already played isn't played again on its own.
+- **One music player.** ‹ and › pick the song an episode starts on before you press play, and change it while it plays. The drop-down is gone.
+- **It says what's new.** When only one league has a new episode, it tells you, and the other's latest is still there.
+- **The front page card is the same in either league,** with both shows on it.
+- **Only the show that's on has a pause button.** The other league's used to show one too. The player at the bottom sits clear of the dock.
+- **Handoffs that change every week.** They mention a game from the show that's coming, and name its week. If your leagues are a season apart, they say so.
+- **Real links between the leagues, or none.** A former college player's big NFL week, a prospect on the board near your pick, a coach who left for the NFL. One a show at most, only when it's in your saves.
+- **A coach isn't out until he's out.** The save marks some coaches as "pending NFL" who then stay. The show no longer reports them as leaving.
+- **One league, or leagues that aren't linked?** You get that league's show, nothing missing. With more than one universe, you see the one you're in.
+
+## 2.4.81 — The whole league's paper, and a shorter show
+
+- **The paper covers the whole league.** Your team gets one piece of its own in an issue of up to six, two past that. It leads when it has the biggest story, and other teams lead when they do. The NFL's offseason column is about the league now, not your club every week.
+- **SportsCenter is about 3 minutes.** It opens on the best game of the week, whoever played it. Then yours, about four more top games, league news, a look ahead, and out. No more reading every score.
+- **A radio call in every game,** and coaches after the call, from different teams.
+- **League news has people in it.** Injuries around the league, trades, coaches and the wire, with a player heard on one. What he feels is made up. What happened to him never is.
+- **More life in the script.** Shorter lines, one number a game, big swings and pauses. It's written to work in every voice, not only the ones that act.
+- **An offseason show never retells an old game.**
+- **Touchdown distances are real.** A long one could be a player's yards since his last score. When the play's own distance isn't known, nobody says one.
+- **Fewer ElevenLabs credits.** A show with no added parts runs about 2,300 to 2,600 characters. There's room for up to three added parts in most weeks.
+
+## 2.4.80 — SportsCenter knows which league it's for
+
+- **A bar for each league.** College SportsCenter and NFL SportsCenter each have a tick to make the show and an arrow that rolls down its own voices, style and lineup. Pick one voice for college and another for the NFL. Your keys, cast and music are still set once, for both.
+- **The league with a new week is ticked for you,** in its colour: red for college, blue for the NFL. The Write button is both when both are new. With nothing to write, tick both shows and make both.
+- **It says what's new and what's on file.** A new import names the week and the newest one you have. Nothing new, and you can write the week on file again. Each league shows where it stands.
+- **Every voice has an ⓘ.** Tap it for what that voice is, what it costs and where to see usage. The phone's own voice is always one of the choices now. Any voice, any week, either league.
+- **Your universe is on top.** The Newsroom and Settings open with one banner: each league's logo, your team's logo and where it stands. Tap a league for its last import and settings. Sync is in the banner. More than one universe? Tap its logos to flip.
+- **S2S leads, and you add to it.** Add a part or skip one, for that week only. If the week has nothing for it, it's left out and S2S tells you. S2S leads is on by default for new installs.
+- **Pick the song first.** Choose it on the SportsCenter player, hear a bit, then press play.
+
+- **About thanks the makers of MyFranchise by name:** Sinthros and WiiMaster. The README names everyone whose mods S2S builds on.
+
+## 2.4.79 — Your first issue, said the same way everywhere
+
+- **One line for your first issue.** Add your save and S2S records this week. Advance a week and save. When Write appears, tap it. Setup, the start guide, the help and the PDFs all say that now, and the button is called Write everywhere.
+- **Still says Up to date?** Setup tells you what to check: that your game saved, and that S2S has the right file.
+- **Setup says what Coach mode does today.** It's in beta: answer the press and set your profile. Recruiting stays in the game for now.
+- **The NFL Office tile says Preview,** and the page leads with what you can open now.
+- **Planned means planned.** Settings ▸ About marks what isn't in the app yet, and the sponsor logo clip plays only when you tap it.
+- **The two real companies say they pay a bonus.** U-LUV Foods and CPG Playbook are JJ's, and their offers in AD mode run above the usual price.
+
+## 2.4.78 — About: what's coming, and who makes this
+
+- **Building stadiums is on the roadmap.** It isn't open in the download yet. Settings ▸ About says what's planned for it, and for putting your sponsors' logos in the game.
+- **From JJ is up top on About,** and open. The CPG Playbook links go straight to its phone, and U-LUV Foods has its shop.
+- **The two real companies say so.** U-LUV Foods and CPG Playbook in AD mode are JJ's own. Their row on your board and their own page now say that, with a link.
+
+## 2.4.77 — A jersey patch deal has nothing to fix
+
+- **A signed jersey patch or field sponsor no longer says S2S couldn't find your stadium kit.** That step isn't in the download yet, so there was nothing you could do about it. The deal and its money always counted. The row now says so, and that their logo isn't in the game yet.
+- **The Look again button is gone.** It searched your PC for a folder the download doesn't come with.
+- **The brochure and quick start are up to date.** They say what AD mode can write to your save, and show the app as it looks now.
+
+## 2.4.76 — The episode is for the week you're on
+
+- **Build the episode plans the right week.** With week 3 in your save, it shows week 3's episode, not week 2's again. The games and scores fill in once the week is written.
+- **Nothing new yet? It says what's next.** You see the week ahead, and the episode you already have, ready to play.
+- **Remake is its own choice.** Tap Remake to make the newest week's episode again. The one you have is kept.
+- **One bottom bar on both sides.** Team, Discover, Office, Paper and the league switch sit in the same place in college, the NFL and AD mode. Only the page you're on lights up.
+- **The NFL has an Office.** It isn't open yet: tap it to see what's planned, and what works on the NFL side today.
+- **Coach is marked Beta** in AD mode, with what works now and what's planned.
+
+## 2.4.75 — Bring your own accounts, and Claude can write
+
+- **One page for your accounts.** Settings ▸ Writer and voices asks two things: who writes it, and who reads SportsCenter. Pick one for each and mix them any way you like. Under that are your accounts, each marked Free, Free to try or Paid key, with the steps to connect it.
+- **Claude writes, on your own key.** It needs a paid Anthropic key; a Claude plan doesn't cover apps like S2S. ChatGPT is still free and still the default.
+- **A key is checked before it's saved.** If the service won't take it, S2S says so then, not halfway through your week.
+- **Logos on the voices.** Build the episode shows each voice by its logo and name.
+- **The same writer everywhere.** The pick is kept on the PC, so your phone and your PC always agree.
+
+## 2.4.74 — SportsCenter: the laughs are back
+
+- **The laughs, the shouts and the sighs.** The writer was leaving the delivery cues out of nearly every script. It's now told about them last, so ElevenLabs has something to perform.
+
+## 2.4.72 — SportsCenter: one host, the call from the stadium, a word from the coach
+
+- **One host.** The highlights show drops the second host. One voice carries the whole show and cuts to two others: the broadcast call of the play, and a coach or player after the game. A game with a call gets the call and its coach; a game without one can get a player and the coach.
+- **The cut-in voices take turns.** With ElevenLabs you can cast up to three call voices and two clip voices, and they rotate game to game. Only the host is needed: with nothing else cast, the host reads those lines. OpenAI uses a second and third voice of its own.
+- **The order of a recap.** A quick opener, the games, what they mean (the standings, the rankings, a number that moved), injuries and moves, the talk of the week left on an open question, next week, and out. Injuries, trades and signings, and next week's games come from your save: yours first, the new ones after. The Newsroom's rundown shows each part and its time.
+- **The host calls one himself.** Once an episode the host calls a big play as if he is watching it, building to the score, instead of throwing to the booth.
+- **Your coach, and a rotating list.** With ElevenLabs, pick one voice for your own team's head coach and it is his every week. Your own voice works: record it at ElevenLabs and pick it. Then tick up to 20 of your ElevenLabs voices as the rotating list: they take turns as the call, the players and the other coaches, and a game's call and its clip are never the same voice.
+- **It sounds like where it is.** A crowd swells behind the call, and cameras click under the postgame clip. S2S makes both sounds itself and ships no recordings. Put your own `crowd.wav` and `press.wav` in the `sfx` folder beside your S2S data and they play instead. One switch turns the sound off. Test the voices now plays the host, a call and a clip with the sound.
+- **Postgame lines stay plain.** Nobody's words are on file, so a coach or player only says what happened in that game: no opinions, no predictions, nothing off the field.
+- **Setup is at the bottom of Build the episode.** Each week, voices and keys, the cast, music, usage and the log are one fold there. Settings ▸ SportsCenter is a row that opens it.
+- **Last week locks.** Once a newer episode exists, older ones are kept to play and download, marked Locked, and nothing makes them again.
+- **The episode in the corner.** Pressing Make closes the Newsroom. The Up to date button shows how far the episode is, from any page, and a card says when it is ready. The screen no longer redraws while it works.
+
+## 2.4.71 — SportsCenter: one place to build it, 3 to 5 minutes, told from the paper
+
+- **Build the episode is the one place.** The Newsroom's fold now holds the voices (ElevenLabs, OpenAI, This PC), what the episode will use of your plan, its length, and the week's rundown. Flip the voices there and that is your choice from then on. Keys, the cast, your songs and the logs stay in Settings.
+- **Listen only listens.** The SportsCenter page has no make or make-again buttons. One link, Change or remake in the Newsroom, opens Build the episode. If the voices changed since an episode was made, the Newsroom offers to read the same script again.
+- **3 to 5 minutes.** The highlights show is held to 450 to 750 spoken words. A bar shows where this week lands. Your game, two big games, twelve scores, the news and the story; added parts share the room that is left, and ones that don't fit are left out.
+- **Told from the paper.** The show now gets the week's articles themselves. A game the paper covered is retold from its article, for the ear, with the box score filling in the score going in, the clock and the player's season. Each part of the rundown says whether it comes from the paper or the box score.
+- **Mock draft weeks.** With S2S leads on, weeks 4, 8 and 12 add a draft check-in, and the rundown says why each added part is there.
+- **Character.** The anchor and the radio call get sounds and punchlines of their own, in the show's own words.
+
+## 2.4.70 — SportsCenter: the big games with the radio call
+
+- **Highlights is now the show.** A fixed rundown every week: the cold open, the games, around the league, in other news, the story we're following, the sign-off. Two hosts is still there in Build the episode ▸ Style.
+- **The games.** Your team's game always, then the week's three biggest: the ones the paper wrote about first. Each is told with the players in it: where the game stood, who threw it and who caught it, from how far, and what it means for him, with his line that day and his season so far.
+- **The radio call.** For the play that decided a featured game, the anchor throws to that team's radio network and a third voice calls it live, then it's back to the desk. The call is built around what the box score recorded: who, how far, when and the score. How the play looked is told for effect.
+- **A voice for the call.** With ElevenLabs, Settings ▸ SportsCenter ▸ Voices has a third pick, **The radio call**, and that voice is given a radio sound. Other voices read the same script plainly.
+- **Around the league.** Every other game gets a line.
+
+## 2.4.69 — SportsCenter: the highlights run
+
+- **A second style: Highlights.** Build the episode has a style switch. **Two hosts** is the show as it was. **Highlights** is a highlight show: the anchor calls the week game by game, in the present tense, building to each final score, and the analyst comes in with the context, why it happened and what it means. Then quick hits from your other clips. Every episode keeps that same shape.
+- **Written from the games themselves.** The highlights run reads the box scores S2S keeps with each issue: the scoring plays with the running score, the quarters, and the top stat lines. Your team's game goes first. A game with no plays on file is called from its score.
+- **Read with more life.** With ElevenLabs, a highlights episode asks for its most expressive delivery; with OpenAI it asks for a fast, punchy read.
+
+## 2.4.68 — SportsCenter: two ticks and one button in the Newsroom
+
+- **Write the week ✓ SportsCenter ✓.** The Newsroom has two ticks under its one button. Tick both and the button writes the week and its show. Untick Write the week, or have nothing new to write, and the button makes only the episode.
+- **Build the episode.** With SportsCenter ticked, a fold opens under the ticks: **S2S leads** picks the lineup for you, or turn it off and build your own. With two leagues, College and NFL switch which show you're building. The separate lineup page is gone.
+- **Simpler.** Make the audio too is no longer a tick: the audio is made whenever the voices are set up. One song or a new song each clip moved to Settings ▸ SportsCenter ▸ Music.
+
+## 2.4.67 — SportsCenter: a real script, and a button that fills
+
+- **Placeholder scripts.** An episode you made yourself could come out as "Placeholder text ... no model was called". The paper was written with the writer picked on your device, but the show read a separate saved setting, which could be Preview. The show now uses the same writer as the paper, and a saved Preview setting never writes it. The lineup page says which writer it will use, and warns when none is connected.
+- **The button fills while it works.** After you tap Make the episode, the button turns into a bar: step 1 the script, step 2 the audio. The writer and the voices don't report a percentage, so the bar runs on the usual time and holds near the end until the step is done.
+
+## 2.4.66 — SportsCenter: episodes are made in the Newsroom
+
+- **Made in the Newsroom.** The Newsroom, where you write the week, now lists each league's show under the big button. Tap one for its lineup page: **Make the episode** is at the top, and the lineup, S2S's suggestions and the music are under it, to change only when you want to. You can make an episode there with or without writing a new week.
+- **The SportsCenter tab is for listening.** Make and Listen are no longer two tabs. Each league's page is the player, the transcript and past episodes. **Make an episode** at the top opens the Newsroom at that league's lineup, and **Listen** there brings you back.
+- **Voices, your songs and Each week** stay in Settings ▸ SportsCenter, one tap from the foot of the lineup page.
+
+## 2.4.65 — SportsCenter: OpenAI's voices keep trying, and say what's wrong
+
+- **OpenAI audio that never showed up.** Each line of the show is one request to OpenAI. One rate limit or one dropped connection used to throw away the whole episode's audio. A line now gets up to five tries, waiting as long as OpenAI asks, and a request that hangs is cut off at 90 seconds.
+- **The reason, in words.** When OpenAI refuses, the strip on Listen and the log now say why: no API credit on the key (a ChatGPT plan doesn't cover the API), a key it won't take, or a key that isn't allowed to use the speech model.
+
+## 2.4.64 — SportsCenter: its own tab, Make and Listen, and the audio accounted for
+
+- **SportsCenter is its own tab.** It sits in the strip after Scores, the same from either league, like Draft. It opens on your two shows side by side, College and NFL. Each tile says where its newest episode stands: audio ready, script only, or being made. Tap one for that league's show. An old News ▸ SportsCenter link still lands there.
+- **Two tabs: Make and Listen.**
+  - **Make** is everything that goes into an episode: the lineup, the music, one button, then the set-up in folds underneath (Each week, Voices, Music, Usage and log). There is no separate Setup tab.
+  - **Listen** is the player, the transcript and past episodes.
+- **Make, cut down.**
+  - One header: "Make a college football episode · Week 4".
+  - One button, **Make the episode**. It writes the script and then makes the audio.
+  - "Make this my weekly show" is gone. The lineup you make is kept for next week.
+- **Each week is one choice**, not three switches: **Off**, **Make it**, or **Make it and play it**.
+- **The player.**
+  - ▶ just plays. The clips, the song and Up next are under the card's own ⌄; it no longer opens by itself.
+  - **‹ ›** next to the song's name change the music under the show while it plays.
+  - The ⋯ menu is gone. The downloads and Make the audio again are in the drop-down; the voices are in Make.
+  - Up next is always on, with no switch: when one league's show ends, it flips to the other's. Pause stops it.
+- **One strip says where the episode is.** Script, then Audio: done, being made, or what's in the way, with the one button that moves it on. It's the same on Make and Listen, and it goes away when both are done.
+- **The audio, audited.** Four things could leave you without audio and without a reason. All four are fixed.
+  - The show opened on the weekly episode even after you wrote your own, so the one you'd just made looked like it never happened. It opens on the newest episode now.
+  - The weekly show's audio failed silently. It now goes through the same door as Make the audio and Write it now, shows "Making the audio" on Listen, and says why if it fails.
+  - A writer or voice call that never came back left "working" up until S2S was restarted, with Write it now greyed out behind it. A script job now gives up after 12 minutes and an audio job after 45, says so, and the button works again.
+  - After you made an episode, the page only moved on if you stayed on Make. It follows the episode from either tab now.
+- **The log has scripts too.** Usage and log lists every script written and every audio made on this PC, with the reason next to any that failed.
+
+## 2.4.63 — SportsCenter: Make first, folds everywhere
+
+- **Make · Listen · Setup.** Make comes first. If the show isn't made every week, SportsCenter opens on Make, because that's where you make it. If it is made every week, SportsCenter opens on Listen.
+- **Listen is folded up.** You get the player, Make the audio when the episode needs it, then **Transcript** and **Past episodes**, each folded. The song pick is gone from Listen.
+- **Music volume on the player.** Once it's playing, a ♪ slider sits under the clips. You hear the change as you slide, and it's the same setting as Setup ▸ Music.
+- **Make, simpler.**
+  - Every clip you can add is one row with ＋ Add. S2S's picks come first, marked S2S, with why. Then the rest, with what each one is.
+  - The sets are gone, and so is Save as a set. **Make this my weekly show** is the one way to keep a lineup.
+  - With S2S decides on, you look over its lineup, move it around, and tap **Approve · write it now**.
+  - Music tells you the next song in your order by name, with ▶ to hear it.
+- **Setup in folds.** Setup has four folds: **Each week**, **Voices**, **Music** and **Usage**.
+  - **Each week** holds Make it every week, Start it on its own, and Make the audio every week, which says what it does.
+  - The extra "Your weekly show" row is gone.
+- **Start it on its own** now also plays when you open S2S and there's a new episode you haven't heard. If the browser wants a tap first, you get a Play button.
+
+## 2.4.62 — SportsCenter: fewer buttons
+
+- **Three tabs: Listen · Make · Setup.** The transcript is now a fold on Listen, under the player. Tap **Transcript** to read along.
+- **A smaller player.** When it's closed, the box is just ▶, the episode's title and length, and the progress bar. When you press play it opens up to show the clips (tap one to jump there), the times, and Up next.
+- **Write it now makes the audio too.** With your voices set up, the audio starts as soon as the script is written, and Listen shows it being made. You don't need to tap Make the audio.
+- **No Voices button next to the SportsCenter title.** The voices are in Setup.
+
+## 2.4.61 — SportsCenter: one place to make an episode
+
+- **Make.** The show has four tabs now: **Listen · Make · Transcript · Setup**. **Make** is the only place you pick clips. It opens on this week's lineup, your weekly show, with **Write it now** and **Make this my weekly show**. The ready-made sets are folded under **Start from a set instead**. The old weekly-show card and the second builder are gone.
+- **The season.** Make says where the season is: a regular week, rivalry and title weeks, the playoff, Season in review, Signing Day, the portal, the draft, the preseason.
+- **S2S suggests.** Clips outside your lineup that have something this week are listed with the reason, like the paper's headline or "Big this time of year", and **＋ Add** puts one in. A clip with too little to say that week (no games in the offseason, nothing new on file) isn't added. It's listed as **Left out**, with why, and the weekly show skips it too.
+- **S2S decides.** Turn it on in Make and S2S builds the weekly show each week. The moment's clips go first (the class on Signing Day, the draft on draft night, the rankings in title weeks), then your every-week clips, then what the week had, up to seven clips. Change the lineup and it's just this week, unless you tap **Make these my every-week clips**.
+- **Music in Make.** **One song all episode** or **New song each clip** sits next to the lineup, along with the song for the episode you're writing (or Next in your order) and its ▶. Setup keeps the song library and its order, which is the order the weeks take.
+- **Listen** is the player, with Up next inside it, then this episode's song and your past episodes. Settings ▸ SportsCenter shows your weekly show with **Edit in Make**.
+
+## 2.4.60 — SportsCenter, presented by your radio partner
+
+- **The college show is sponsored.** It opens "This is SportsCenter on college football, presented by …" with the company on your radio broadcast in AD mode (the Marketplace's radio deal). No radio partner yet: "This is SportsCenter on college football." The Madden show opens "This is SportsCenter."
+- **No names for the hosts.** The voices are whoever you cast, so the hosts never say a name, and the card and the transcript call them Anchor and Analyst.
+- **Each league its own builder.** Build an episode says which league you're building for (College in red, NFL in blue, with your team) and each ready-made set shows the clips in it.
+
+## 2.4.59 — Move your music around
+
+- **Grab and drop.** Hold the ⠿ on the left of a song in Settings ▸ SportsCenter ▸ Music and drag it up or down; the order saves when you let go. Works with a finger or a mouse.
+- **To the top, to the bottom.** Next to ↑, each song has **⇈** (play it first) and **⇊** (play it last).
+
+## 2.4.58 — One song through the episode, and the show starts itself
+
+- **Start it on its own.** Settings ▸ SportsCenter ▸ **Start it on its own** (off unless you turn it on): when Generate finishes and the new week's show is written, it starts playing. If you ticked Make the audio too, it waits for the audio. If the browser won't play without a tap, a **Play** button pops up instead. Something already playing isn't cut off.
+- **The music keeps going.** One song plays from the top of an episode to the end instead of changing every clip. If the song ends before the episode does, the next one in your order comes on. The next episode, Up next included, starts on the song after.
+- **Pick an episode's song.** The Episode tab has **♪ Music**: Next in line, or any of your songs for just that episode.
+- **Hear a song first.** Every song in Settings ▸ SportsCenter ▸ Music has a ▶: tap it to hear the song, tap again to stop. The episode's own song has one too. The show pauses while you listen.
+- **Still want a new song each clip?** Settings ▸ SportsCenter ▸ Music ▸ **Change the song: Each clip**.
+
+## 2.4.57 — SportsCenter: higher on Home, and one league at a time
+
+- **SportsCenter is right under the lead on Home**, above your team, bigger, with the league on it.
+- **Each league its own colour.** College is red, the NFL blue: the Home card, the episode, Up next and the player at the bottom all say which show is on. When Up next plays from one league into the other, the player flips over to the other colour, so it reads as one run with a clear change of channel.
+- **No more bleed between leagues.** The NFL show isn't handed the college stories (the portal, recruiting, signing day, the rankings, the Playoff) or the college era, and the college show isn't handed the NFL's (Super Bowl, free agency, camp); the NFL draft stays in the college show. The writer is told to keep to its own league. The one place they meet is the Saturday to Sunday clip, your college players in the pros.
+
+## 2.4.56 — SportsCenter: one setup, and your own music
+
+- **One setup for the show.** The SportsCenter tab has a **Setup** tab, and it *is* Settings ▸ SportsCenter: the same clips, voices, key, music and usage, saved once. Add ElevenLabs on the show and it's there in Settings, and the other way round. The show's 🎙 Voices button and Edit clips open it. Your weekly show's clips are picked only there now (Build an episode is for one-offs).
+- **Your own music under the show.** Settings ▸ SportsCenter ▸ **Music**: add MP3s (or M4A, OGG, WAV) from the phone or the PC, or drop them in S2S's `music` folder (its path is shown). One song plays under each clip, in your order; with more clips than songs it starts over at the first. A volume slider sets how loud it sits under the hosts. It plays in S2S's player; the episode's download stays the voices alone. S2S ships no music, so use songs you're allowed to.
+
+## 2.4.55 — SportsCenter: your clips, your voices, one place
+
+- **SportsCenter has its own page in Settings** (it's out of Writer, which is now just your ChatGPT account and Usage). The show's **🎙 Voices** button and **Edit clips** open the same page, so it's filled in once.
+- **Clips only, no cap.** Quick, Standard and Long are gone: the weekly show is the clips you pick, in your order, each up to 3 minutes, as many as you like (every clip is about half an hour). It's **on by default**; a league that had Quick, Standard or Long gets about the same size in clips until you pick.
+- **Generate asks.** Under the big button: **Include SportsCenter** (ticked every time; untick it for a week without the show) and **Make the audio too** (remembered for next time).
+- **ElevenLabs credits, from ElevenLabs.** With your ElevenLabs key saved, Settings ▸ SportsCenter shows the credits left, what's used of the plan and when it resets, and the show's Voices button shows what's left. A **usage log** lists every episode and test voiced on this PC, with its characters. (The key needs **User: read** for the credits.)
+- **Default voices first.** Load my voices lists ElevenLabs' own default voices first; on the free plan the others can't be picked, since ElevenLabs refuses them through the API.
+- **The transcript is back, made to read:** each clip a numbered chapter with its start time (tap to play from there), each host's initials and colour, the delivery cues as small tags, the line being read lit up, and **Aa** for bigger text.
+- **The show page has three tabs:** Episode (the episode with its clips as chips, Make the audio, Up next, your weekly show, Build an episode), Transcript and Past.
+
+## 2.4.54 — A tidier SportsCenter; ElevenLabs says what's really wrong
+
+- **SportsCenter is one page you can read at a glance:** the episode, Make the audio, Up next, Build an episode, and **Past episodes**, folded until you open it. The rundown and the transcript are gone (the script still downloads).
+- **The ⋯ on the episode** has the downloads (the audio, the script, the script with cues), Make the audio again, and **Voices and settings**.
+- **Voices not set up?** The show has a button for it (Set up the voices, or Finish setting up ElevenLabs) that opens Settings ▸ Writer, instead of telling you where to go.
+- **Fixed: "out of credits" with credits left.** Any refusal from ElevenLabs on a free plan read "out of credits". The usual one is a Voice Library voice: ElevenLabs keeps those for paid plans when they're used through the API. Now the app says that, and passes on ElevenLabs' own message for every refusal: credits really used up (with ElevenLabs' numbers), a key with its own credit limit, a key missing a permission.
+- **Default voices are marked.** Settings ▸ Writer ▸ SportsCenter ▸ Load my voices marks ElevenLabs' own voices **default**: they work on the free plan. How to set up the voices says to use two of them on the free plan.
+
 ## 2.4.53 — A missing photo can't stop the app
 
 - **Fixed:** one photo that went missing (moved, deleted, or left behind on another PC) put the whole app on a "Part of the app could not be loaded" screen. Now only a missing piece of the app itself does; a missing photo is just a missing photo.
@@ -239,16 +555,6 @@ What changed in each version, newest first. The app shows this in
 - **The Wednesday presser.** One or two questions about what's going on. What you say goes in the paper.
 - **Steps you take in Madden get checked.** Bench him, sit him two games, re-sign him: S2S looks at your next read and the storyline goes the way you went.
 - **Nothing goes into your save yet.** Trade blocks and holdouts will come once we know the save takes them.
-
-## 2.4.23 — The Stadium Builder: no coins, one paste, and capacity that counts in Dynasty
-
-- **The Stadium Builder is its own screen.** Open it from the Arc's drop-down (or Orders). Pick the school, the opening season, the capacity phase, the field and the stadium's name, and tap **Write the order**. No coins, no deal, no Front Office.
-- **One paste starts the build.** **Copy the Claude prompt** gives you the stadium prompt with your order's path already in it. Paste it into a Claude session on your PC and it builds in the editor. The editor plugin is there too, under "Or run the editor plugin".
-- **Capacity counts in Dynasty, not only in Play Now.** The build patches AIO's own tuning file with the new capacity and carries it inside the stadium mod. The card tells you the load order in plain words: **the stadium mod sits below AIO**.
-- **Check it in the game.** Load your dynasty, open the stadium screen, and type what it reads on the order's card. It shows **Confirmed**, **Not yet confirmed**, or **Doesn't match** (with what to check).
-- **What a build doesn't change** is listed on the card: the facilities level, prestige, atmosphere and crowd fill live in your save, and the builder never writes the save.
-- **Your PC's rules ride in every prompt:** nothing goes in the game folder, MMC's anti-cheat files stay, no Repair in the EA app, the right Mod Manager, never as administrator.
-- **Each part of the build reads back** from the build's report: built, testing, failed, or waiting.
 
 ## 2.4.22 — Your sponsors' art goes to the editor; every signing is for next year
 

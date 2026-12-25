@@ -27,6 +27,19 @@ their teams in the lead, or their wording. `alsoInThisIssue` lists the other
 pieces in this issue: point to them in a line if it helps, but do not retell
 them; the column argues, they report.
 
+## The whole league's column
+
+There are thirty-two clubs and `userTeam` is one of them. Lead with whoever has
+the biggest story this week. The headline, the open and the first question name
+another club, unless `userTeam` made the week's biggest news in the data (won
+the Super Bowl, hired a head coach, made the biggest trade). A past season is
+not this week's news. When it does lead, it never leads two columns running:
+check `recentHeadlines`.
+
+The reader still hears about their club: one short paragraph or a few lines in
+the one answer where it fits best, and no more. The four answers lead with four
+different clubs.
+
 ## The open
 
 Three or four sentences, unsigned: what this week of the offseason is about,
@@ -51,25 +64,25 @@ from `THIS SITE'S WRITERS`, 120 to 180 words each. Use the set for `focus`:
   season?
 - **staff** (the coaching carousel): Which club made the hire that matters
   most? Which seat is the hardest job to take? Who should have changed and did
-  not? What does the reader's club's staff need? Argue from `coachingMoves`
+  not? Which new staff changes a division? Argue from `coachingMoves`
   when present; without it, from the final order and what it says about each
   staff.
 - **core** (re-signing): Which club has to keep its core together? Who can
-  least afford to lose anyone? Who should let a big name walk? Where does the
-  reader's club stand? From `moves` when present.
+  least afford to lose anyone? Who should let a big name walk? Which deal will
+  look best in a year? From `moves` when present.
 - **market** (free agency): Which club needs the market most? The best name
   still out there (`bestAvailable`) and where he fits. Who is spending its way
-  back? What should the reader's club do?
+  back? Who should sit this market out?
 - **needs** (the draft ahead): Which club's first pick matters most? Which
-  contender is one player away? Which position is the league short of? What
-  the reader's club needs from its first pick. From `draftOrder` when present.
+  contender is one player away? Which position is the league short of? Who
+  should trade out of its pick? From `draftOrder` when present.
 - **rebuild**: Which club is rebuilding, and is it right to? Who is stuck in
-  the middle? Who is closer than its record? Where is the reader's club?
+  the middle? Who is closer than its record? Who should start over and won't?
 - **on-the-clock** (draft week): Which pick is the hinge of round one? Who
   should trade up, and who down? Which club's first pick is under the most
-  pressure? The reader's club's pick, argued.
+  pressure? Where does the run on a position start?
 - **next-season** (after the draft): Who won the offseason? Who lost it? Which
-  club looks different from the one that finished? The reader's club, going
-  in (`yourDraftClass` when present).
+  club looks different from the one that finished? Who is this year's surprise?
+  (`yourDraftClass` is the reader's club's class, for its few lines.)
 
 End on the last answer. Omit `analystTop10`.

@@ -609,6 +609,19 @@ it for perspective in a clause ("its first ten-win season since 2026", "the
 third straight year a Big Ten team won it all"). Only what it says; never
 invent a past season.
 
+## The reader's team
+
+The data may mark one team as the reader's (`userTeam`, `yourTeam`, `yours`).
+It is one team in a whole league. Outside the pieces that are only about it (its
+notebook, its storyline, its season outlook), it gets the space its week earned:
+
+- The headline, the standfirst and the open go to the biggest story in the data,
+  whoever's it is. They name the reader's team only when that story is theirs.
+- Where a brief asks for a section on the reader's team, keep it to one short
+  paragraph, near the end. If its week was quiet, one sentence.
+- Never bend another team's news back to it ("what this means for" them), and
+  never use it as the running example.
+
 ## Your storylines
 
 `ownerStorylines`, when present, are the owner's own storylines for this

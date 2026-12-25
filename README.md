@@ -34,10 +34,10 @@ Claude Code that does the PC part for you (backs up your saves, downloads S2S,
 checks Node.js, starts it), every step with its fixes, and an Ask Claude box if
 you get stuck. No Claude account? The steps above are all you need.
 
-Then play. Sim a week and the paper is waiting on your phone. The first
-Generate only files the week; from your next advance on, every Generate
-writes the issue ([SETUP.md](S2S%20files/SETUP.md) section 6 explains why: it's what keeps
-the app from spoiling scores the game is still hiding).
+Then play. When you add your save, S2S records the week you're on. Advance a
+week and save. When **Write** appears, tap it for your first issue
+([SETUP.md](S2S%20files/SETUP.md) section 6 explains why: it's what keeps the app from
+spoiling scores the game is still hiding).
 
 S2S reads your saves. The one exception is AD mode, which writes
 only what its Send says it will, after a backup, and checks each change. Your leagues live in your user
@@ -108,6 +108,10 @@ other Wi-Fi, cellular and your other computers. [PHONE-SETUP.md](S2S%20files/PHO
 - **Built on Zip's work.** S2S starts from Zip's **Vintage ESPN App** and reads
   his **Economy Overhaul** for the Business desk. The foundation is his; go
   find his tools post and give it some love.
+- **And on the community's.** J.W. Dixon makes MyDynasty and the All in One
+  Dynasty Mod. aholbert32 makes the Community Stadium Experience Mod, where
+  many of the Marketplace's sponsors come from. Sinthros and WiiMaster make
+  MyFranchise. Thank you.
 - **Support.** S2S is a fan project shared as-is. Please don't take S2S
   questions to Zip's Discord: his tools are his, this one is mine. The ESPN
   app discussion thread is the place to talk about it, but there is no

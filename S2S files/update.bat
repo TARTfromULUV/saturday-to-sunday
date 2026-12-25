@@ -16,6 +16,8 @@ if errorlevel 1 (
 
 echo.
 echo   Pulling the latest S2S from main...
+REM One block: the pull can replace this file, and cmd has read the whole block by then.
+(
 git pull origin main
 if errorlevel 1 (
   echo.
@@ -26,9 +28,18 @@ if errorlevel 1 (
 )
 
 echo.
-echo   Closing the running S2S window (if any) and starting it again...
-taskkill /fi "WINDOWTITLE eq S2S" /t /f >nul 2>nul
+echo   Closing the running S2S and starting it again...
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0tools\stop-s2s.ps1" -Folder "%~dp0."
+if errorlevel 1 (
+  echo.
+  echo   The old S2S is still running. Close its window, then double-click S2S.bat.
+  echo.
+  pause
+  exit /b 1
+)
 start "" "%~dp0S2S.bat"
 echo.
 echo   Done. S2S is starting in its own window. Reload the page in your browser.
 timeout /t 4 >nul
+exit /b 0
+)

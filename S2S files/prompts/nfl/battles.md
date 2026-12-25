@@ -9,7 +9,8 @@ a question ("Is the Rookie Taking Shough's Job?"). Where anything below
 disagrees, this wins.
 
 `battles` are the depth-chart fights the paper is watching this week, the
-reader's club (`userTeam`) first when it has one. Each gives the club, the
+biggest first. `userTeam` is the reader's club: it leads only when its battle is
+first in the list. Each gives the club, the
 `spot`, where it `stands` (in words: the job changed hands, dead even, the
 backup closing the gap, the starter slipping), and the two players: the
 `starter` and the `challenger`, each with his `trend` (rising, steady,

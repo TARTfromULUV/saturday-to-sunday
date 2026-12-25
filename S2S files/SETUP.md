@@ -4,7 +4,7 @@ A weekly sports site about your CFB 27 dynasty and Madden 27 franchise,
 generated on your PC and read on your phone.
 
 The save file lives on your PC, so the generator runs there. Your phone is the
-reader, and the Generate button on it just tells the PC to go.
+reader, and the Write button on it just tells the PC to go.
 
 ---
 
@@ -104,7 +104,7 @@ phone as well. It starts in the folder where your saves were found. Files that
 are not dynasty saves are shown greyed out rather than hidden, so you can tell
 "my file isn't in this folder" apart from "the app is filtering it out".
 
-Whichever file you pick is re-read every time you tap Generate, so you set it
+Whichever file you pick is read every time the game saves it, so you set it
 once and then just keep saving over it in-game.
 
 ### Point it at the autosave — recommended
@@ -112,7 +112,7 @@ once and then just keep saving over it in-game.
 You do not have to save manually at all. CFB 27 writes an autosave the moment a
 sim finishes and the game lands on the next week, and that file is in the same
 folder and shows up in the same list. Pick it and the weekly routine becomes:
-**sim the week, pick up your phone, tap Generate.** No manual save, no
+**sim the week, pick up your phone, tap Write.** No manual save, no
 remembering to overwrite the right file.
 
 It is also the only way to get a proper story about **your own game** — see
@@ -128,7 +128,7 @@ whenever you like without splitting your issues in two.
 
 One caveat, and the app handles it: the autosave is around ten megabytes and
 the game rewrites the whole thing, so for a second or so after a sim the file
-is half-written. Generate waits for the file to stop changing before it reads,
+is half-written. S2S waits for the file to stop changing before it reads,
 so tapping the button the instant a sim ends is safe.
 
 What it does NOT do is generate on its own. Writing an issue costs model
@@ -265,9 +265,12 @@ The routine, if you are pointed at the autosave:
 
 1. Play your game. (The app quietly files it the moment it ends.)
 2. Advance the week.
-3. Tap **Generate**.
+3. When **Write** appears, tap it.
 
-That is it. Generating before you play works too — you get the same issue,
+**Up to date** means there's no new week to write. **Sync** reads your save and
+writes nothing (the preseason and quiet recruiting weeks).
+
+That is it. Writing before you play works too — you get the same issue,
 since it covers the week you already advanced past either way. The difference
 is that playing first means your own game from that week has been captured in
 full, so next week's issue can write about it properly.
@@ -282,7 +285,8 @@ usually does it — and that one visit is what lets the app capture the week's
 drive-by-drive detail before the advance erases it. Skip it and the week
 still publishes fine, just with box scores instead of drive charts.
 
-**The very first Generate publishes nothing.** It captures the week and says so.
+**The first read publishes nothing.** Adding your save records the week you're on.
+Advance a week and save. When Write appears, tap it for your first issue.
 
 That is not a bug, it is how the app avoids spoiling you. A save sitting on
 week 9 does not mean week 9 has happened: the game resolves every AI result the
@@ -290,7 +294,7 @@ moment you advance and leaves YOUR game pending, so the file holds this week's
 scores while the schedule screen still shows you kickoff times. So an issue
 covers the last week you actually finished, and it is written from the snapshot
 taken when that week was current — which the first run has no way to have. From
-the second Generate on, every run publishes.
+your next advance on, every week publishes.
 
 An issue always covers the week **before** the one your save is sitting on,
 because that is the last week the game has actually shown you. Playing your own
@@ -302,8 +306,8 @@ reports the week you just finished.
 **Weeks you can skip.** The last two offseason weeks, Training Results
 (week 28) and Encourage Transfers (week 29), come after National Signing Day
 (week 27) and have little new to write about: rosters settle and the classes
-are already signed. Skipping Generate on those two weeks saves the cost of
-two issues. Advance straight through to the new season and Generate as usual:
+are already signed. Skipping Write on those two weeks saves the cost of
+two issues. Advance straight through to the new season and tap Write as usual:
 the app picks the new year up without them, files it under the same dynasty,
 and the preseason issue comes out the same either way.
 

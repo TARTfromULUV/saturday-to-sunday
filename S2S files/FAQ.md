@@ -69,7 +69,7 @@ with your dynasty.
 
 ### I accidentally generated the same week twice. Is that a problem?
 
-No. Generating the same week again **replaces** that issue rather than adding a
+No. Writing the same week again **replaces** that issue rather than adding a
 second one. You won't get duplicate articles, your links keep working, and the
 photo that week already used stays the same one.
 
@@ -91,10 +91,10 @@ on its own when there's one of each (otherwise the front page offers **Link**),
 and they become one universe: the recruits you sign
 become the rookies you draft, and the paper follows them.
 
-### My first Generate didn't publish anything.
+### I added my save. Where's my first issue?
 
-That's expected: the first run files the week, and the first issue comes from
-the next advance. See [SETUP.md](SETUP.md), section 6.
+S2S records the week you're on first. Advance a week and save. When **Write**
+appears, tap it for your first issue. See [SETUP.md](SETUP.md), section 6.
 
 ### Why don't NFL-only players have a face?
 

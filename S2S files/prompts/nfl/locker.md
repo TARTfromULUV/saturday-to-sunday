@@ -8,8 +8,8 @@ strongest storyline, straight in. Headline: a question or a name and a verb
 ("Is Parsons Next to Ask Out?"). Where anything below disagrees, this wins.
 
 This is the league's talk, not its news. `storylines` are what the paper is
-hearing about how players are wired and what that could mean, the reader's
-club (`userTeam`) first when it has one. Each has a `kind`, the player, his
+hearing about how players are wired and what that could mean, the strongest
+first (`userTeam` is the reader's club). Each has a `kind`, the player, his
 club and position, `why` (the situation, in words), and `character` (how he
 is wired, in plain words):
 
