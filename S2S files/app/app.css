@@ -1667,6 +1667,23 @@ details.smore .fixline { display: block; margin: .3rem 0; }
 .pc-bar b { font: 700 .82rem ui-monospace, Menlo, Consolas, monospace; color: var(--shell-ink); text-align: right; }
 .pc-bar u { text-decoration: none; font: 700 .72rem var(--nar); text-align: right; }
 .pc-bar u.up { color: #1a9a6c; } .pc-bar u.dn { color: #d0552a; }
+/* [madden] The player card's Persona (app.js personaBlock; lib/nfl/persona.mjs). Its tones are the Office's own tokens. */
+.psn-card { display: grid; gap: .85rem; padding: .6rem 0 .6rem; }
+.psn-now { display: grid; gap: .1rem; padding: .6rem .75rem; border-radius: 8px; background: var(--of-ok-bg); color: var(--of-ok); }
+.psn-now.maybe { background: var(--of-maybe-bg); color: var(--of-maybe); } .psn-now.bad { background: var(--of-bad-bg); color: var(--of-bad); }
+.psn-now b { font: 800 1.12rem/1.15 var(--nar); } .psn-now span { font-size: .88rem; line-height: 1.4; }
+.psn-tiles { display: flex; gap: .45rem; }
+.psn-tiles div { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: center; gap: .2rem; padding: .55rem .35rem; border-radius: 8px; background: var(--shell-hair); text-align: center; }
+.psn-tiles b { font: 800 1.05rem/1.1 var(--nar); overflow-wrap: anywhere; }
+.psn-tiles span, .psn-dna h4 { font: 700 .7rem var(--nar); letter-spacing: .08em; text-transform: uppercase; color: var(--shell-soft); }
+.psn-dna { display: grid; gap: .5rem; } .psn-dna h4 { margin: 0; }
+.psn-traits { display: grid; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); gap: .4rem; }
+.psn-traits button { min-height: 2.75rem; padding: 0 .75rem; border: 1px solid var(--shell-rule); border-radius: 6px; background: var(--shell-card); color: var(--shell-ink); font: 700 .95rem var(--nar); text-align: left; cursor: pointer; }
+.psn-traits button[aria-pressed="true"] { background: var(--shell-ink); border-color: var(--shell-ink); color: var(--shell-card); }
+@media (max-width: 30rem) { .psn-traits { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.psn-means { margin: 0; min-height: 2.5rem; font-size: .88rem; line-height: 1.4; color: var(--shell-soft); } .psn-means b { color: var(--shell-ink); }
+.psn-wants { display: flex; flex-wrap: wrap; gap: .4rem; }
+.psn-wants span { padding: .35rem .6rem; border-radius: 6px; background: var(--of-you-bg); color: var(--of-you); font: 700 .88rem var(--nar); }
 .pc-draft { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; padding: .2rem 0 .3rem; }
 .pc-draft div { border-left: 3px solid var(--net); padding: .3rem .6rem; background: var(--shell-bg); min-width: 0; }
 .pc-draft b { display: block; font: 800 1.1rem var(--nar); overflow-wrap: anywhere; }
