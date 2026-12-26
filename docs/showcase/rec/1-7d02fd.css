@@ -3377,6 +3377,34 @@ a.pc-lg.pc-team:hover { background: rgba(0,0,0,.5); }
 .mini-player .mp-x { background: none; border: 0; color: #9aa4b2; font-size: 1rem; cursor: pointer; }
 @media (min-width: 62rem) { .mini-player { bottom: 0; } }
 main.has-mp { padding-bottom: 4rem; }
+/* [madden] WHAT'S LEFT IN THE OFFICE, ON THE PAPER (December 25): a strip under the top bar, a tap opens the Office */
+.of-rem { display: flex; align-items: stretch; margin: 0 0 .7rem; border: 1px solid #e6c874; border-radius: 12px; background: #fff4d1; color: #14161a; overflow: hidden; }
+.of-rem .of-rem-t { flex: 1; min-width: 0; display: flex; align-items: center; gap: .6rem; min-height: 2.75rem; padding: 0 .2rem 0 .8rem; color: inherit; text-decoration: none; cursor: pointer; font: 500 .84rem var(--ui); }
+.of-rem .of-rem-t i { flex: none; width: .6rem; height: .6rem; border-radius: 50%; background: #c8102e; }
+.of-rem .of-rem-t span { flex: 1; min-width: 0; }
+.of-rem .of-rem-t em { flex: none; font-style: normal; font-size: 1.1rem; color: #5b6472; }
+.of-rem .of-rem-x { flex: none; width: 2.75rem; border: 0; background: none; color: #5b6472; font-size: .9rem; cursor: pointer; }
+/* [madden] THE BAR IS ALWAYS THERE (December 25): a row for the show, and with ♪ on a second row for the song and its volume */
+.mini-player { flex-direction: column; align-items: stretch; gap: .35rem; }
+.mini-player .mp-row { display: flex; align-items: center; gap: .6rem; min-width: 0; }
+.mini-player .mp-mu { flex: none; width: 2.75rem; height: 2.75rem; display: grid; place-items: center; border: 1px solid #3a4558; border-radius: 12px; background: #1e2738; color: #fff; cursor: pointer; }
+.mini-player .mp-mu.on { background: #f5c518; border-color: #f5c518; color: #14161a; }
+.mini-player.idle .mp-b { width: 2.75rem; height: 2.75rem; font-size: .9rem; }
+.mini-player .mp-t .sc-new { margin-left: .4rem; }
+.mini-player .mp-mrow { display: flex; align-items: center; gap: .5rem; min-width: 0; }
+.mini-player .mp-mrow .sc-sk { flex: none; width: 2.75rem; height: 2.1rem; border: 0; border-radius: 8px; background: #1e2738; color: #fff; font-size: 1.1rem; line-height: 1; cursor: pointer; }
+.mini-player .mp-sn { flex: 1 1 6rem; min-width: 0; font: 600 .76rem var(--ui); color: #f5c518; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mini-player .mp-mrow input[type=range] { flex: 1 1 5rem; min-width: 3.5rem; accent-color: #f5c518; min-height: 2rem; }
+.mini-player .mp-mrow small { flex: none; color: #aab3c0; font-size: .7rem; }
+main.has-mp.has-mp2 { padding-bottom: 6.6rem; }
+/* [madden] THE BAR, PUT AWAY (December 26): ⌄ on the bar, and the play button beside search that brings it back */
+.mini-player .mp-away { flex: none; min-width: 2.2rem; min-height: 2.75rem; font-size: 1.2rem; }
+.mini-player { touch-action: pan-y; }
+.masthead .mast-play { order: 5; flex: none; position: relative; min-width: 44px; min-height: 44px; color: #fff; }
+.masthead .mast-play.on { color: #f5c518; }
+.mast-play-dot { position: absolute; top: 8px; right: 8px; width: 9px; height: 9px; border-radius: 50%; background: #ff3b30; box-shadow: 0 0 0 2px #0b0c0f; }
+.mini-player .mp-mrow .sc-sk.mp-stop { width: 2.1rem; font-size: .7rem; color: #f5c518; }
+html[data-bare]:has(.mini-player) main.bare::after { content: ''; display: block; height: 4.5rem; }
 
 /* [madden] Settings sections as accordions, rolled up by default: the title,
    then the section's state in one line, then a caret. */
@@ -8798,3 +8826,28 @@ html[data-bare] main.bare:has(.s5) { max-width: none; width: 100%; margin: 0; pa
 /* [madden] Hear a voice (2.4.90): a chip that plays ElevenLabs' sample, with where the voice is from under its name. */
 .vk-chip small { display: block; font-size: .68rem; font-weight: 500; opacity: .75; line-height: 1.2; }
 .vk-chip.vk-play { text-align: left; border-radius: .7rem; }
+
+/* [madden] THE SWAP (2.4.94, the owner, December 25, «C, two rows»): NCAA | NFL up top beside search, the week written out on its
+   own line under them, Up to date in the bottom bar's far-right slot. On a wide screen the top bar stays one row. */
+.lg-tog { flex: none; display: inline-flex; align-items: stretch; padding: 2px; border-radius: 999px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); font: 800 .7rem/1 var(--ui); letter-spacing: .04em; }
+.lg-tog > * { position: relative; display: inline-flex; align-items: center; gap: .25rem; min-height: 30px; padding: 0 .7rem; border: 0; border-radius: 999px; background: none; color: rgba(255,255,255,.72); font: inherit; cursor: pointer; }
+.lg-tog > .lg-on { background: #fff; color: #14161a; cursor: default; }
+.lg-tog-cfb > .lg-on { box-shadow: inset 0 -3px 0 #c8102e; } .lg-tog-nfl > .lg-on { box-shadow: inset 0 -3px 0 #1d4ed8; }
+.lg-tog b { background: #ffd23f; color: #1b1b1b; border-radius: 6px; padding: .12rem .24rem; font: 800 .56rem/1.2 var(--ui); letter-spacing: 0; white-space: nowrap; }
+.masthead.mast2 .lg-tog { order: 4; margin-left: auto; }
+.mast-week { display: none; }
+@media (max-width: 61.99rem) {
+  .masthead.mast2 { flex-wrap: wrap; row-gap: .3rem; }
+  .masthead.mast2 .mast-when { display: none; }
+  .masthead.mast2 .mark { margin-right: auto; }
+  .masthead.mast2 .lg-tog { margin-left: 0; }
+  .masthead.mast2 .mast-find { order: 5; min-width: 44px; min-height: 44px; }
+  .masthead.mast2 .mast-week { order: 20; flex: 0 0 100%; display: flex; align-items: baseline; gap: .5rem; min-width: 0; padding: .3rem 0 .05rem; border-top: 1px solid rgba(255,255,255,.14); color: #fff; font-family: var(--nar); text-transform: uppercase; letter-spacing: .08em; }
+  .mast-week b { font-size: .82rem; min-width: 0; overflow-wrap: anywhere; }
+  .mast-week i { flex: none; margin-left: auto; font-style: normal; font-size: .68rem; opacity: .75; }
+  .swap-wide { display: none; }
+}
+html[data-bare] .lg-tog { background: var(--panel2, rgba(255,255,255,.08)); }
+/* (the Office resets its buttons: the switch keeps its own shape there) */
+html .lg-tog.lg-tog > button, html .lg-tog.lg-tog > span { padding: 0 .7rem; min-height: 30px; border-radius: 999px; width: auto; }
+html .lg-tog.lg-tog > button { background: none; color: rgba(255,255,255,.72); }
