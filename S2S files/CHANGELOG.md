@@ -3,6 +3,12 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.101 — Who he is, on the player card
+
+- **NFL player cards have a Persona.** How he feels right now, what drives him, his role, his confidence, and what he wants in his next deal, all from your Madden save.
+- **His DNA is there too.** Tap a trait to see what it means.
+- **What drives him and what's on his mind fill in with your next week.** The rest shows right away.
+
 ## 2.4.100 — The download is on
 
 - **The download page is live.** "Get it on GitHub" is the button now.
