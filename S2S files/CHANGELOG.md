@@ -3,12 +3,60 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
-## 2.4.92 — The download is on
+## 2.4.100 — The download is on
 
 - **The download page is live.** "Get it on GitHub" is the button now.
 - **AD mode is marked beta** on the web page: it works, and ideas for it are welcome.
 - **The download page says which mods S2S works with**, and asks for help naming new fields as they update.
 - **Credits name everyone S2S builds on**, the same way, in About and on the web page.
+
+## 2.4.99 — The play button is in the Office too
+
+- **The Office's top bar has the SportsCenter play button.** It shows whenever the player bar isn't on screen there: tap it and the newest episode plays, with the bar back at the bottom.
+
+## 2.4.98 — Search keeps the keyboard
+
+- **The search box keeps the keyboard when you open search.** Since the player bar went on every page, the page redrew a moment after opening and the box lost its focus, so you had to tap it again.
+
+## 2.4.97 — The music row shows the song
+
+- **The volume label is gone from the music row** ("15% under the hosts"), so the song's name has room to show while an episode plays. The slider still sets the volume.
+
+## 2.4.96 — Swipe the SportsCenter bar away
+
+- **You can put the player bar away.** Swipe it sideways or down, or tap ⌄ on it. Whatever is playing keeps playing.
+- **A play button beside search brings it back.** Tap it and the bar returns at the bottom and the newest episode plays. A red dot on the button means there is a new episode; it turns gold while something is playing.
+- The bar stays away until you bring it back, on this device.
+
+## 2.4.95 — The note folds the music row, and the Office is first on the bar
+
+- **The note icon no longer stops your music.** With music on, tap ♪ to fold the song row away and tap it again to bring it back. The music keeps playing and the note stays gold.
+- **A stop button in the song row.** ■ at the left of the row stops the music.
+- **The bottom bar's order is Office, Team, Paper, Discover, Up to date**, on both the college and NFL sides.
+
+## 2.4.94 — The league switch is up top, Up to date is bottom right
+
+- **NCAA | NFL is in the top bar again**, beside search. Tap the other league to switch. The yellow badge (how far ahead one league is) sits on that league.
+- **The week is written out on its own line** under the top bar ("Conference Championship Week · 2028 season"), so it is never cut short.
+- **Up to date moved to the bottom bar's far-right tile.** It still fills with the percent while a week is being written, and a tap still opens it.
+- **The same in the Office.** The switch is in its top bar and Up to date is in the bottom bar. Inside the week's stops (Marketplace, Game Day, Coach, Send), Up to date stays up top, since that bar is the week's.
+- On a wide screen the top bar stays one row.
+
+## 2.4.93 — The Office tells you what's left
+
+- **What's left this week, at the top of the Office.** A card lists the week's stops and Send, each one done or not: hours you haven't spent, a promise waiting on your answer, and "Not sent". Tap a row to go there.
+- **A reminder on the paper.** While the week isn't sent, a strip under the top bar says so ("Office: Week 8 isn't sent yet · 3 left"). Tap it to open the Office. ✕ hides it until the next week.
+- **A count on the Office tile.** The bottom bar's Office tile shows how many things are left.
+- **Nothing when there's nothing to do.** No card, strip or count once the week is sent, before you start AD mode, or in the weeks with nothing to send.
+
+## 2.4.92 — The player bar is always there, and your music plays by itself
+
+- **SportsCenter is one tap away, on every page.** The bar above the bottom tiles no longer waits for you to start an episode. It shows the newest one, with a New tag if you haven't heard it. Tap ▶ to play it from anywhere.
+- **Your music, without the show.** Tap ♪ on the bar and your songs play by themselves. A second row shows the song, ‹ › to change it, and the volume.
+- **The two blend.** Start the show while your music is on and the same song drops under the hosts. Pause or finish the show and it comes back up.
+- **Two volumes.** Music by itself has its own volume (40% to start). Under the hosts it stays where you set it (15% to start). The bar's slider changes whichever one you're hearing.
+- **No songs yet?** ♪ opens Add music. With no episode and no songs, there is no bar.
+- **In the Office** the bar shows only while something is playing, so you can still change the song or stop it.
 
 ## 2.4.91 — League news is one blend, and the anchor keeps the score
 
