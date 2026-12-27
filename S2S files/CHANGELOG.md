@@ -3,6 +3,14 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.108 — Your setup
+
+- **See what runs each part of your league.** Up to date has a new Your setup card: what comes from All in One, MyDynasty and MyFranchise, and what S2S does itself.
+- **Change it in one place.** Tap a part to open it: the Arc's direction, donor stories, TV deals, who runs realignment, the draft and the coach carousel.
+- **The transfer portal takes your own numbers.** Max transfers per team from 0 to 30, and the user and CPU transfer chances from 0 to 100%, the same three settings the game has. S2S writes them when you Send your week in AD mode.
+- **MyDynasty is two choices now.** Draft stock and converter is one, Coach carousel is the other. Turn one off and the other stays. If you had MyDynasty off, both stay off until you change them.
+- **Storylines and your comments are there too**, under League news. Your full mod list is still in Settings ▸ Mods.
+
 ## 2.4.107 — Conferences, and an offer you can weigh
 
 - **The League page has every conference.** Ranked by TV money, with who might join and whose TV deal is ending. Tap **All conferences**.
