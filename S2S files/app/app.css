@@ -8008,7 +8008,8 @@ html[data-bare] main.bare:has(.s5) { max-width: none; width: 100%; margin: 0; pa
 /* [madden] BUSINESS IN THREE VIEWS (the owner, November 30): the Money board's rows, a bar to the leader */
 .biz-sw, .car-sw { margin: 4px 0 12px; }
 .biz-mlist { display: grid; }
-.biz-mrow { display: grid; grid-template-columns: 22px 28px minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 8px 0; border-top: 1px solid var(--rule, rgba(0,0,0,.08)); }
+.biz-mrow .ps-rk { width: auto; }
+.biz-mrow { display: grid; grid-template-columns: 28px 28px minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 8px 0; border-top: 1px solid var(--rule, rgba(0,0,0,.08)); }
 .biz-mrow:first-child { border-top: 0; }
 .biz-mrow.ours { background: color-mix(in srgb, var(--accent, #c8102e) 7%, transparent); border-radius: 8px; }
 .biz-mmain { display: grid; gap: 2px; min-width: 0; }
@@ -8865,9 +8866,13 @@ html[data-bare] main.bare:has(.s5) { max-width: none; width: 100%; margin: 0; pa
   .masthead.mast2 .mark { margin-right: auto; }
   .masthead.mast2 .lg-tog { margin-left: 0; }
   .masthead.mast2 .mast-find { order: 5; min-width: 44px; min-height: 44px; }
-  .masthead.mast2 .mast-week { order: 20; flex: 0 0 100%; display: flex; align-items: baseline; gap: .5rem; min-width: 0; padding: .3rem 0 .05rem; border-top: 1px solid rgba(255,255,255,.14); color: #fff; font-family: var(--nar); text-transform: uppercase; letter-spacing: .08em; }
-  .mast-week b { font-size: .82rem; min-width: 0; overflow-wrap: anywhere; }
-  .mast-week i { flex: none; margin-left: auto; font-style: normal; font-size: .68rem; opacity: .75; }
+  /* the week and the year under the marks, where the league's name was (the owner, December 27) */
+  .masthead.mast2 .mast-week { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; column-gap: .4rem; height: 1.15em; overflow: hidden; max-width: 100%; /* no room for both: the year gives way */ min-width: 0; color: #fff; font-family: var(--nar); font-size: calc(.7rem * var(--fit, 1)); line-height: 1.15; text-transform: uppercase; letter-spacing: .04em; white-space: nowrap; }
+  .mast-week b { font-weight: 700; } .mast-week i { font-style: normal; opacity: .8; }
+  .mast-week .mw-t { display: none; }
+  @media (max-width: 24rem) { .mast-week .mw-s { display: none; } .mast-week .mw-t { display: inline; }   .masthead.mast2 .mast-week { font-size: calc(.66rem * var(--fit, 1)); letter-spacing: .02em; } }
+  @media (max-width: 21rem) { .masthead.mast2 .mast-week { font-size: calc(.6rem * var(--fit, 1)); letter-spacing: 0; } }
+  .masthead.mast2 .mark:has(.mast-week) .mark-league { display: none; }
   .swap-wide { display: none; }
 }
 /* [madden] ONE ROW (2.4.102, the owner, December 26: «it does not need to be two»): the marks, the switch, play and search are
@@ -8953,7 +8958,7 @@ html .lg-tog.lg-tog > button { background: none; color: rgba(255,255,255,.72); }
 .mr-t.you { background: var(--of-you-bg); color: var(--of-you); }
 
 /* [madden] 2.4.104 The League page */
-.lgp { --lg-gold: #8a5f00; display: flex; flex-direction: column; gap: 2rem; padding-bottom: 1rem; }
+.lgp { --lg-gold: #8a5f00; display: flex; flex-direction: column; gap: 2rem; padding-top: .75rem; padding-bottom: 1rem; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .lgp { --lg-gold: #f0b429; } }
 :root[data-theme="dark"] .lgp { --lg-gold: #f0b429; }
 .lgp section:not(.lgp-hero) { display: flex; flex-direction: column; gap: .7rem; min-width: 0; }
@@ -8976,10 +8981,7 @@ html .lg-tog.lg-tog > button { background: none; color: rgba(255,255,255,.72); }
 .lgp-lk { display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0; border: 0; background: none; font: inherit; font-size: .88rem; font-weight: 600; color: var(--shell-link); cursor: pointer; text-align: left; }
 .lgp-f { flex: none; min-height: 2.75rem; padding: 0 1rem; border-radius: 99px; border: 1px solid var(--shell-faint); background: none; color: inherit; font: inherit; font-size: .88rem; font-weight: 600; cursor: pointer; }
 .lgp-f.on { background: var(--shell-ink); color: var(--shell-card); border-color: var(--shell-ink); } .lgp-f:disabled { opacity: .6; }
-.lgp-bar { display: grid; grid-template-columns: 5.4rem minmax(0, 1fr) 3.8rem; gap: .2rem .6rem; align-items: center; padding: .55rem 0; }
-.lgp-bar b { font: 700 1rem/1.2 var(--nar); overflow-wrap: break-word; min-width: 0; } .lgp-bar .n { text-align: right; font-variant-numeric: tabular-nums; }
-.lgp-b { height: .85rem; border-radius: 4px; background: var(--shell-hair); overflow: hidden; } .lgp-b i { display: block; height: 100%; border-radius: 4px; background: #6f8fc4; } .lgp-bar.you .lgp-b i { background: var(--lg-gold); }
-.lgp-bar small { grid-column: 2 / 4; font-size: .8rem; color: var(--shell-soft); } .lgp-bar small.up { color: var(--of-bad); font-weight: 600; }
+.lgp-go { display: flex; flex-direction: column; }
 .lgp-mv { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .1rem 1rem; padding: .65rem 0; border-top: 1px solid var(--shell-rule); font-size: .92rem; line-height: 1.4; } .lgp-mv > span { color: var(--shell-soft); } .lgp-mv > span b { color: var(--shell-ink); }
 .lgp-nx { display: grid; grid-template-columns: minmax(min-content, 5.6rem) minmax(0, 1fr); gap: .75rem; padding: .85rem 0; border-top: 1px solid var(--shell-rule); }
 .lgp-mv:first-child, .lgp-nx:first-child { border-top: 0; }
@@ -8993,7 +8995,6 @@ html .lg-tog.lg-tog > button { background: none; color: rgba(255,255,255,.72); }
 .cfp-list { padding: 0; overflow: hidden; }
 .cfp-row { display: flex; flex-direction: column; gap: .45rem; padding: .8rem 1rem; border-top: 1px solid var(--shell-rule); color: inherit; text-decoration: none; cursor: pointer; } .cfp-row:first-child { border-top: 0; } .cfp-row.you { background: var(--of-you-bg); }
 .cfp-row > span { display: flex; justify-content: space-between; align-items: baseline; gap: .2rem .8rem; flex-wrap: wrap; } .cfp-row > span > b { font: 700 1.2rem/1.2 var(--nar); }
-.cfp-row > i { display: block; height: .4rem; border-radius: 99px; background: var(--shell-hair); overflow: hidden; } .cfp-row u { display: block; height: 100%; border-radius: 99px; background: var(--shell-faint); } .cfp-row.you u { background: var(--of-you); }
 .cfp-row .s { font-size: .82rem; line-height: 1.4; color: var(--shell-soft); } .cfp-row em { font-style: normal; font-weight: 700; color: var(--of-bad); } .cfp-row em.you { color: var(--of-you); }
 .cfp-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; padding: 1rem; } .cfp-stats b { display: block; font: 700 1.55rem/1.1 var(--nar); } .cfp-stats span { font-size: .84rem; line-height: 1.35; color: var(--shell-soft); }
 .cfp-map { display: block; width: 100%; max-width: 34rem; margin: 0 auto; border-radius: 14px; background: #d6e2eb; font-family: var(--ui); } .cfp-map .land { fill: #f8f8f6; stroke: #bfc5cb; } .cfp-map .trip { stroke: #b31217; stroke-opacity: .45; } .cfp-map .dot { stroke: #fff; } .cfp-map .me { fill: #fdbb30; stroke: #16181b; } .cfp-map text { font-weight: 700; fill: #16181b; stroke: #fff; paint-order: stroke; stroke-linejoin: round; }
@@ -9005,3 +9006,17 @@ html .lg-tog.lg-tog > button { background: none; color: rgba(255,255,255,.72); }
 .cfp-say { padding: .3rem 1rem; } .cfp-say p { margin: .75rem 0; font-size: .94rem; line-height: 1.5; } .cfp-say b.up { color: var(--of-ok); } .cfp-say b.dn { color: var(--of-bad); }
 .cfp-mem { list-style: none; margin: 0; padding: 0; } .cfp-mem li { display: flex; align-items: center; gap: .65rem; min-height: 2.75rem; border-top: 1px solid var(--shell-rule); font-size: .92rem; } .cfp-mem li:first-child { border-top: 0; } .cfp-mem i { flex: none; width: .8rem; height: .8rem; border-radius: 50%; border: 1px solid var(--shell-rule); } .cfp-mem li > span { flex: 1; min-width: 0; } .cfp-mem em { font-style: normal; color: var(--shell-soft); font-variant-numeric: tabular-nums; } .cfp-mem .mi { min-width: 4rem; text-align: right; } .cfp-mem .you { font-weight: 700; }
 .cfp-act > p { margin: 0; line-height: 1.5; } .cfp-act .btn { width: 100%; margin: 0; min-height: 3rem; } .cfp-act > div { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: .6rem; }
+
+/* [madden] The tab strip's two groups: a line before Scores */
+.sect.sect-grp { position: relative; margin-left: .55rem; }
+.sect.sect-grp::before { content: ""; position: absolute; left: -.3rem; top: 28%; bottom: 28%; width: 1px; background: #3a4048; }
+/* [madden] Your setup's forms: a reason for the paper, the save's own values, the payouts, AD mode's forms in the row */
+:root { --su-gold: #8a5a00; --su-gold-ink: #fff; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --su-gold: #fdbb30; --su-gold-ink: #1a1300; } }
+:root[data-theme="dark"] { --su-gold: #fdbb30; --su-gold-ink: #1a1300; }
+.su-why summary { min-height: 32px; display: flex; align-items: center; cursor: pointer; font-size: .85rem; font-weight: 600; color: var(--shell-link); list-style: none; }
+.su-why summary::-webkit-details-marker { display: none; }
+.su-why textarea { width: 100%; box-sizing: border-box; padding: .6rem .7rem; border: 1px solid var(--shell-rule); border-radius: 10px; background: var(--shell-card); color: var(--shell-ink); font: 400 1rem/1.4 var(--ui); resize: vertical; }
+.su-facts { margin: 0; display: grid; gap: .3rem; font-size: .85rem; } .su-facts div { display: flex; justify-content: space-between; gap: 1rem; } .su-facts dt { color: var(--shell-soft); } .su-facts dd { margin: 0; text-align: right; font-weight: 600; }
+.su-nums label > i { font-style: normal; color: var(--shell-soft); margin-right: -.4rem; }
+.su-nums input.usd { width: 7.6rem; } .su-nums label small { line-height: 1.35; }
