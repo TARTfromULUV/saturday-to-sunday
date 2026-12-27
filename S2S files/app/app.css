@@ -8870,6 +8870,30 @@ html[data-bare] main.bare:has(.s5) { max-width: none; width: 100%; margin: 0; pa
   .mast-week i { flex: none; margin-left: auto; font-style: normal; font-size: .68rem; opacity: .75; }
   .swap-wide { display: none; }
 }
+/* [madden] ONE ROW (2.4.102, the owner, December 26: «it does not need to be two»): the marks, the switch, play and search are
+   one row that never wraps; the week line under it is the header's only other row. */
+.mast-row { display: contents; }
+@media (max-width: 61.99rem) {
+  .masthead.mast2 .mast-row { display: flex; flex: 0 0 100%; flex-wrap: nowrap; align-items: center; gap: .45rem; min-width: 0; }
+  .masthead.mast2 .mark { flex: 0 1 auto; min-width: 0; grid-template-columns: minmax(0, max-content); overflow: hidden; }
+  .masthead.mast2 .mark-row, .masthead.mast2 .mark-text { min-width: 0; }
+  .masthead.mast2 .mark-s2s { flex: none; }
+  /* the play button beside search: everything a little closer */
+  .masthead.mast2:has(.mast-play) .mast-row { gap: .25rem; }
+  .masthead.mast2:has(.mast-play) :is(.mast-play, .mast-find) { width: 36px; min-width: 36px; padding: 0; margin: 0; }
+  html .masthead.mast2:has(.mast-play) .lg-tog > :is(button, span) { padding: 0 .45rem; }
+}
+/* a small phone: the same squeeze always; then the league's name goes (the switch says it), then the network's mark (S2S stays) */
+@media (max-width: 23.75rem) {
+  .masthead.mast2 .mast-row { gap: .25rem; }
+  html .masthead.mast2 .lg-tog > :is(button, span) { padding: 0 .45rem; }
+  .masthead.mast2:has(.mast-play) .mark-league { display: none; }
+}
+@media (max-width: 21.5rem) {
+  .masthead.mast2 .mark-league { display: none; }
+  .masthead.mast2:has(.mast-play) :is(.mark-img, .mark-text) { display: none; }
+  .masthead.mast2:has(.mast-play) .mark-s2s { padding-left: 0; border-left: 0; }
+}
 html[data-bare] .lg-tog { background: var(--panel2, rgba(255,255,255,.08)); }
 /* (the Office resets its buttons: the switch keeps its own shape there) */
 html .lg-tog.lg-tog > button, html .lg-tog.lg-tog > span { padding: 0 .7rem; min-height: 30px; border-radius: 999px; width: auto; }
