@@ -3,6 +3,10 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.102 — The top bar is one row again
+
+- **Search stays beside the play button.** With the play button showing and one league a week ahead, search dropped to a row of its own on a phone. Everything on the bar now sits a little closer and stays on one row, with the week under it.
+
 ## 2.4.101 — Who he is, on the player card
 
 - **NFL player cards have a Persona.** How he feels right now, what drives him, his role, his confidence, and what he wants in his next deal, all from your Madden save.
