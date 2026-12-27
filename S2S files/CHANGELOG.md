@@ -3,6 +3,13 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.107 — Conferences, and an offer you can weigh
+
+- **The League page has every conference.** Ranked by TV money, with who might join and whose TV deal is ending. Tap **All conferences**.
+- **Tap one to see it on a map.** Your trip to every school, how far each one is, and that league side by side with yours.
+- **An invitation to your school has its own page.** The money, the trips, the crowds, who you'd leave and who you'd meet, then join or stay.
+- **Ask for more.** Once per offer, you can ask for a 10% bigger share of the TV money. A yes pays for your first three seasons there. A no leaves the offer as it was.
+
 ## 2.4.106 — Let a mod run realignment
 
 - **A realignment mod can move the schools, with the Arc still on.** If you play with Realignment Era, open the Arc ▸ Conferences ▸ Who runs realignment and pick the mod. S2S stops making its own moves and drops any it had waiting. It reads the mod's moves from your save, and the paper writes them.
