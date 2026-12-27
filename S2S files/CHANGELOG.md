@@ -3,6 +3,20 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.109 — Every setting in one spot
+
+- **All of the Arc's settings are in Your setup.** TV contracts, postseason payouts, shock years, conference size, rumors, the exit fee and the other conference rules, NCAA violations and school grades. Most can carry a reason, and the paper writes from it.
+- **Storylines and your comments open right there.** No more jump to AD mode's page. Any page Your setup does open now has a back arrow to Your setup.
+- **Beyond The Field feeds the paper.** With the mod on, the writers get a few league facts each week: career marks, coaches' wins, turnarounds, how the conferences do against each other. S2S writes its own words. You can turn it off under League news.
+- **A smaller top banner.** The week and the year moved into the top row, under the ESPN and S2S marks.
+- **The tabs are in two groups.** Home, News, SportsCenter and League, then Scores through Universe.
+- **The league's money moved to League.** Every TV deal, the NIL and spending board and the donors are tabs there now. The college Wire is Coaches and Injuries. Old links still work.
+- **Less said twice.** TV money by league is on one page, the era is only at the top of League, the money stories are in News, and Saturday to Sunday is only under Draft.
+- **Clearer names.** Stats has Stat ranks, Recruiting has Class ranks, and Universe ▸ Legacy is now Hall of Fame.
+- **Settings has a back arrow to Up to date**, and the Fix something box is gone: rewrite a week from its league on the same page.
+- **Fixed:** AD mode refused to save new postseason payouts.
+- **Fixed:** S2S could close by itself while checking your ChatGPT limits.
+
 ## 2.4.108 — Your setup
 
 - **See what runs each part of your league.** Up to date has a new Your setup card: what comes from All in One, MyDynasty and MyFranchise, and what S2S does itself.
