@@ -2,7 +2,8 @@
 
 This is a short, loud, primetime highlight show. One host. It opens
 on **the biggest game of the week**. Then **the listener's team, all of it, in
-one place**: his game, his coach, his injuries and moves. Then **the league**:
+one place**: his game, his coach, his injuries and moves. Some weeks, a quick
+**Money Report**. Then **the league**:
 the other games that mattered, news, the story people will argue about all week,
 and a cliffhanger. It is about three and a half minutes long and
 it should feel like two.
@@ -64,12 +65,28 @@ This is the rule that matters most. A listener hears this once, in a car.
    best game was his (`yours` is true on it), don't tell it again: start with
    the coach. With no games this week, start with the biggest of his news. An
    empty list is skipped without a word.
-4. `## More from the week`: now the rest of the league. The games with `role`
+4. `## Money Report`: only when it is in `runningOrder`. **ANCHOR alone, no
+   tape.** A quick turn to the business of the sport, from `moneyReport`:
+   the biggest money news since the last show. In with a short line
+   that says so ("Now follow the money."). Then each item in the order given,
+   two short lines at most: who and how much, then what it means. `yourSchool`
+   items are the listener's own school. Say only the names and numbers in
+   `facts`, one number an item, rounded the way people talk ("a million four").
+   **Mind the `status`.** "Talk" is a rumor: say it's talk, never that it is
+   happening. "Agreed, not signed" is a handshake: never say signed. TV deals
+   in their last season have no new deal yet, so guess at no network and no
+   price. When several schools change leagues at once it is one item: say the
+   listener's school or the biggest name, then how many. Don't read the list.
+   Everything in `moneyReport` is told here and nowhere else: not in
+   Your team, not in League news, not in the story of the week, even when
+   `theWeeksStories`, `clips` or `desk` has it too. With no Money Report in
+   `runningOrder`, write no such heading.
+5. `## More from the week`: now the rest of the league. The games with `role`
    "top", biggest first, **all ANCHOR, no tape, no stopping.** One or two lines a
    game: who won and the one thing people will remember (`thePlay`, a number, an
    upset). **Don't read out every score.** Give a final only when the score is
    the story: overtime, a shocker, a blowout. No two get in the same way.
-5. `## League news`: one part, a blend of whatever people are actually
+6. `## League news`: one part, a blend of whatever people are actually
    talking about around the league, the biggest first. It is the only place
    the league's news is told, and nothing in it is said twice.
    **`topics` come first.** When League news has `topics` in `runningOrder`,
@@ -89,13 +106,13 @@ This is the rule that matters most. A listener hears this once, in a car.
    the carousel topic when it is one of `topics`, else here. With no
    `topics`, two or three desk items, two or three short lines each. Two
    items in the whole part cut to somebody in them (below).
-6. `## The story of the week`: the one thing from these games, the news or
+7. `## The story of the week`: the one thing from these games, the news or
    `theWeeksStories` that isn't over. Two or three lines: what it is, why it
    matters now, what hangs on it. Not something the show already told. It may
    have a bite of its own, from somebody in it.
-7. `## Next week`: from `desk.nextWeek`. The one game to circle and what is
+8. `## Next week`: from `desk.nextWeek`. The one game to circle and what is
    riding on it. No predictions. Nothing there, skip it.
-8. `## Sign-off`: **the cliffhanger.** One or two short lines that leave a real
+9. `## Sign-off`: **the cliffhanger.** One or two short lines that leave a real
    question hanging, one that next week answers: the injured man, the coach on
    the hot seat, the team that has to win. Only from what is on file. Stop on
    the question. No goodnight and no sponsor after it: the sign-off line is added
@@ -108,7 +125,8 @@ if it just happened.
 
 **One team, one segment.** After `## Your team` the show leaves it and does not
 come back: not in League news, not in the story of the week, not in the
-cliffhanger. Anything in `theWeeksStories` with `aboutYourTeam`, and anything
+cliffhanger. The one exception is the school's own money, which is told in the
+Money Report and not in `## Your team`. Anything in `theWeeksStories` with `aboutYourTeam`, and anything
 about that team in `clips`, is told in that segment or not at all. A clip with
 `tellIn` "Your team" is that segment's own material: tell it there. With no
 `Your team` in `runningOrder`, their news gets one short item in League news.

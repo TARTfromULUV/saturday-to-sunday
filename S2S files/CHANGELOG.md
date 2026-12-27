@@ -3,6 +3,35 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.106 — Let a mod run realignment
+
+- **A realignment mod can move the schools, with the Arc still on.** If you play with Realignment Era, open the Arc ▸ Conferences ▸ Who runs realignment and pick the mod. S2S stops making its own moves and drops any it had waiting. It reads the mod's moves from your save, and the paper writes them.
+- **No questions about each move.** S2S takes the mod's moves as part of the Arc.
+- **Everything else on the Arc stays yours:** TV renewals, booster money, the portal, shock years and the eras. Picking a different Arc leaves the moves with the mod.
+- **S2S keeps its own TV money.** It can't see the mod's payouts, invites or game deals, so those numbers won't match.
+
+## 2.4.105 — This season's playoff, not last season's
+
+- **Fixed: S2S no longer uses last season's playoff field during this season.** The All in One keeps the old field in your save until bowl season opens, and S2S took it as this year's bracket. A story could say a team was in the field on last year's seed. Until bowl season, S2S now projects the field from this week's rankings.
+- **S2S reads which rounds are on campus** from the All in One's playoff settings, and the writers know it.
+
+## 2.4.104 — The Money Report and the League page
+
+- **SportsCenter has a Money Report.** On weeks when money moves, college's full Highlights show takes a quick turn to the business: your sponsors, booster gifts, schools changing leagues and TV deals. Your school comes first, and nothing airs twice. A week with no money news skips it, and the list says why.
+- **You pick when it airs.** In the Newsroom, under College SportsCenter: when money moves, only my school, or never.
+- **See the facts behind it.** The episode has a Money Report bar under the transcript. Each fact opens the page it came from.
+- **The paper has a League page.** A new tab on the college side: the era your league is in and who won each year, this season's stories and where each one stands, TV money league by league, who has moved, and what's next.
+- **Follow a story.** Tap Follow on the League page and the paper keeps coming back to that story through the season. Tap again to stop.
+- **Last year's storylines stay in last year.** SportsCenter could still bring up a storyline from a season that was over. It doesn't now.
+- **It follows your mods.** If a mod moves the schools, both read its moves from your save. A week with several moves is told as one story. If you turn donor stories off in Settings ▸ Mods, the Money Report leaves out booster gifts.
+
+## 2.4.103 — Your mods, and what S2S gets from them
+
+- **Settings has a Mods page.** It shows what S2S uses from All in One, MyDynasty and MyFranchise in each league, and every mod you have on in the Football Mod Manager.
+- **Switches, on by default.** Turn off the donor stories or MyDynasty and S2S uses its own version. The playoff format is always read, because it's how your league plays.
+- **A mod S2S hasn't seen is marked New.** Copy the post it writes and share it in the S2S thread on Discord. It's mod names and versions only, and S2S never posts it for you.
+- **Fixed: with MyDynasty off, the carousel and recruiting no longer wait for it.**
+
 ## 2.4.102 — The top bar is one row again
 
 - **Search stays beside the play button.** With the play button showing and one league a week ahead, search dropped to a row of its own on a phone. Everything on the bar now sits a little closer and stays on one row, with the week under it.
