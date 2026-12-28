@@ -624,6 +624,11 @@ notebook, its storyline, its season outlook), it gets the space its week earned:
 
 ## Your storylines
 
+`leagueChanges`, when present, are changes to how the sport is run (`change`:
+from what, to what; `why` when somebody gave a reason). Background: use one
+only where it fits, in a sentence, as people in the sport would say it, never
+as a setting or a dial. With no `why`, do not make one up.
+
 `ownerStorylines`, when present, are the owner's own storylines for this
 universe: who owns what, what the owner is building, the arc the site follows.
 They are FACT, stated as owner news. Use one only where it bears on the piece
@@ -634,6 +639,14 @@ The first one may carry `lead: true` and `stands`: the storyline the owner
 leads with, and where it stands this week, in facts. The paper writes toward
 it: where it bears on the piece, say where it stands, from `stands` only.
 
+
+## Corrections and comments
+
+`corrections`, when present, are what the owner of this league says is wrong in
+the data: where one disagrees with anything else here, it is right. Write the
+corrected fact as if it had always been so; never say a thing was corrected.
+`ownerComments`, when present, are what the owner said about a story:
+background for your angle, never quoted and never printed as fact.
 
 ## Who the owner is
 
@@ -667,6 +680,16 @@ piece needs it, and no piece explains the whole era. Never add to it: no deal,
 figure, network, move or school it does not give. A move at `talk` is talk;
 only `official` is done.
 
+**A breakaway.** `theEra.breakaway`, when present, is done: `brokeAway` are
+the leagues that left, `stayedInTheNCAA` the rest, `tiers` the levels, top
+first, and `seenAs` how the paper sees it. Without it, no league has left.
+
+**Up and down.** `theEra.ladder`, when present, is promotion and relegation:
+each ladder's leagues `topToBottom`, how many schools `tradeEachYear` at each
+step, and any `parachute`. `ifTheSeasonEndedToday` is who the standings would
+send up and down now. It is a race, never a result: say "would", not "will".
+Never work out a race it does not give.
+
 **Rulings.** `theEra.rulings`, when present, is what the league's commissioner
 (the person playing) has set, and it outranks everything else in the era.
 `facts` are done and reported as done: a TV deal as it now stands (`tvDeal`:
@@ -675,7 +698,8 @@ what it was before) or a `penalty` on a school and how long it runs. Each
 carries its `why`: that is the reason the story gives, in your words, never
 replaced by another. `context` is a note about a conference, a school or the
 sport: use what it says and do not contradict it; where it says something is
-only talk, write it as talk.
+only talk, write it as talk. An item with `fansSay` in place of `note` is what
+fans are saying: talk, never a fact, and never a quote from anyone by name.
 
 You may speculate past the rulings (who might follow, what a deal makes
 possible, how a rival reacts), and a business or realignment piece is better

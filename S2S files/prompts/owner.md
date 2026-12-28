@@ -6,7 +6,8 @@ them as news, the way a paper covers its city's owners and boosters.
 
 ## What you are given
 
-- `angle`: `storyline` (an arc the owner has set out), `event` (one thing
+- `angle`: `change` (how the sport itself is run was changed: see `change`),
+  `storyline` (an arc the owner has set out), `event` (one thing
   that happened, told to you by the owner), or `outcome` (how the storyline
   the owner leads with ended).
 - `lead`: true when this storyline is the one the owner leads with. It is
@@ -21,6 +22,19 @@ them as news, the way a paper covers its city's owners and boosters.
 - `storyline` (title, text) or `event` (text): the facts. Everything in them
   is true. Nothing outside them is: no figures, dates, quotes, people or
   reasons they do not give.
+- `change`: for `angle: change`. `what` changed, `line` (from what, to what) and
+  `why`, the reason in the owner's words. Write it as a decision by the
+  sport's leaders and what it means for the season ahead, for the whole
+  league and not `team`. Say it as people in the sport would: "boosters are
+  giving about 15 percent more than usual", never a setting, a dial or a
+  slider. No `why` means nobody has said why: do not make a reason up.
+- `latest`: for a story the paper is following, what is new on it this week,
+  from the league's own data: `says`, its `number` and `facts`. This is the
+  news: lead with it, and use the storyline as what came before. `onlyTalk`
+  means it is a rumor: write it as talk. Where there is a `correction`, the
+  correction is right.
+- A line in the storyline that starts "Fans are saying" is fan talk, not fact:
+  you may say fans are talking about it, and never report it as true.
 - `otherStorylines`: the rest of the owner's arc, for context only.
 - `team`: the team the site covers, with its record, standing and form, so
   the story can say where things stand on the field.

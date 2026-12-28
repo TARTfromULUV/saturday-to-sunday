@@ -11,6 +11,13 @@ them as news, the way a paper covers its city's owners and boosters.
 - `storyline` (title, text) or `event` (text): the facts. Everything in them
   is true. Nothing outside them is: no figures, dates, quotes, people or
   reasons they do not give.
+- `latest`: for a story the paper is following, what is new on it this week,
+  from the league's own data: `says`, its `number` and `facts`. This is the
+  news: lead with it, and use the storyline as what came before. `onlyTalk`
+  means it is a rumor: write it as talk. Where there is a `correction`, the
+  correction is right.
+- A line in the storyline that starts "Fans are saying" is fan talk, not fact:
+  you may say fans are talking about it, and never report it as true.
 - `otherStorylines`: the rest of the owner's arc, for context only.
 - `team`: the team the site covers, with its record, standing and form, so
   the story can say where things stand on the field.

@@ -59,7 +59,9 @@ This is the rule that matters most. A listener hears this once, in a car.
    else.** First his game (`role` "yours"), gone through the same way: the start,
    the swing, the finish, his team's best numbers, always the final score, one
    radio call. Then his own head coach, one line, as `COACH`, set up in one line
-   by what happened to him. Then quickly around the building, from
+   by what happened to him. When his game has `crowd`, one short line at most on
+   it while you tell the game, wherever it is told; keep "about" when it says
+   about, and give no reason for who came. Then quickly around the building, from
    `desk.yourTeam`: who's hurt, who signed, left or was traded, any coaching
    news, one short line each. Out on who he plays next (`nextGame`). When the
    best game was his (`yours` is true on it), don't tell it again: start with
@@ -104,7 +106,11 @@ This is the rule that matters most. A listener hears this once, in a car.
    `wire`) and `theWeeksStories`. Skip anything a topic above already told,
    and anything told earlier in the show. A coaching change is told once: under
    the carousel topic when it is one of `topics`, else here. With no
-   `topics`, two or three desk items, two or three short lines each. Two
+   `topics`, two or three desk items, two or three short lines each.
+   **`leagueExtra`, when it is there.** `change` is something that changed in
+   how the sport runs: tell it in one or two lines, with the `why` as the
+   reason. With no `why`, say what changed and give no reason. `fact` is one
+   league fact: one line, only what it says. Say neither twice. Two
    items in the whole part cut to somebody in them (below).
 7. `## The story of the week`: the one thing from these games, the news or
    `theWeeksStories` that isn't over. Two or three lines: what it is, why it
