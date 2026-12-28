@@ -11,6 +11,11 @@ year everyone is about to live through.
 - `newEra`: when set, the era beginning this season: `name`, `about` (what
   it means, in a sentence), `previous` (the era it replaces) and
   `previousYears`.
+- `breakaway`: when set, who left. `brokeAway` and `stayedInTheNCAA` are
+  the leagues on each side; `seenAs` is how the paper sees it; `tiers` are
+  its levels, top first; `tvMoney`, when set, is how they share it. Report
+  it as done, with exactly these leagues. Without it, name no league as
+  having left.
 - `shock`: when set, a shock year (`label`, `text`): a downturn (donors pull
   back) or a flat TV market (every renewal comes in flat).
 - `effects`: what it does to the money this year, in plain words

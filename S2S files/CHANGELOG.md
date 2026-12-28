@@ -3,6 +3,169 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.126 — Just your logo on Up to date
+
+- **The Team row shows your logo, not your name.** You know who you coach. It also ends names splitting in the middle of a word on a phone.
+- **Small phones get more room** in every row.
+
+## 2.4.125 — A real-sounding crowd, and tackles you can hear
+
+- **The crowd sounds like a stadium.** It used to be close to a hiss. Now it's deeper, it swells, there are voices in it, and it gets to its feet when the play lands.
+- **College and the NFL sound different.** A college crowd is a packed student section: louder between plays and steadier. An NFL crowd rises and falls more.
+- **Tackles land.** When the call says a sack, a stop at the line, a fumble or a run into the pile, you hear the hit just before he says it. A catch in the clear stays clean.
+- **You don't need ElevenLabs for it.** This PC's voices and OpenAI get the same sound. They read a play line by line, and the crowd used to start over on each line. Now it carries through the whole play.
+- **The voice is the radio, the stadium isn't.** The crowd plays at full range around the call.
+- S2S still makes every sound itself and ships no recordings. Put your own `hit.wav` in the `sfx` folder, beside `crowd.wav` and `press.wav`, to use yours. The same switch turns it all off. Episodes you already have don't change.
+
+## 2.4.124 — Up to date is a table
+
+- **One table for the week.** A column for each team, with rows for Write, Sports Center, Story lines and Setup. Tap an arrow and that one opens right under its row.
+- **Tick what you want.** Each league has its own Write tick and its own SportsCenter tick, and the big button says what it will make. Untick a league and it isn't written this time.
+- **SportsCenter, or build your own.** College's show menu has the weekly SportsCenter and Build your own: Money Talks (the business side), Who's In? (playoffs and rankings), Home Cooking (your team), Stirring the Pot (league drama), In the Living Room (recruits and the portal), Draft Stock, Hardware (the awards race) and Against the Number (picks for next week). Or start from scratch and pick up to 4 topics.
+- **Make one, then another.** Every show you make is kept under Made already, so you can listen to one and then make a different one for the same week. After each one, the choice goes back to SportsCenter.
+- **It works with a new week too.** Pick a show before you write the week and it's made in SportsCenter's place, that once.
+- **Story lines and Setup are links.** They open their place in Your setup, where they're edited.
+- **Less to read.** What's in a show is folded, and the repeated notes are gone.
+
+## 2.4.123 — The scores sit above the sections, and a slimmer SportsCenter bar
+
+- **In the Paper, the scores are right under the ESPN banner,** and Home, News, Scores and the rest come below them, on top of the page they change. All three stay in view as you scroll, on a PC too.
+- The banner still sits in the same place on the Office, the Paper and Discover.
+- **The SportsCenter bar is one slim line.** Play, ♪ and ⌄ are all still there. A new episode says New, and one you've heard shows its length. While it plays, the bar says the part you're on. The narrowest phones leave out the week.
+
+## 2.4.122 — The playoff shows look ahead, and Discover feeds the Paper
+
+- **The bracket show talks about the second round.** Which team with a bye waits for which first-round winner, and the one or two meetings to hope for: a rivalry, a rematch, a star on each side.
+- **Playoff week looks further ahead.** The next round's games get the line, the star on each side and who's hurt. Then who the winners would meet.
+- **It fits the size of your playoff.** With 24 teams or more, the first two rounds get a longer look, and those shows run up to about 25 seconds over 3 minutes. The look ahead shrinks as teams go out. After the semifinals are set, only the title game is left to name.
+- **Only what your bracket says.** A meeting that hangs on a game not played yet is always an "if". If the All in One mod might be reseeding each round, the show says "could draw". If your matchups are picked by hand, it leaves the later rounds out.
+- The NFL's playoff show is the same as before.
+- **Follow means more of this.** The Paper comes back to a post you follow when there's something new on it, not on a clock. Following your game follows the next one too. If you know more about it, add it on the post or on its storyline.
+- **Comment is you as a fan.** It shows under the post with a made-up fan's name and a "you" tag. It stays out of the Paper until you say what it is: a storyline, background or just a comment. Then the writers treat it as fan talk, never as fact. College comments wait on Storylines, NFL ones on Discover. Comments you already made still work.
+- **Fix this is still how you correct a fact.** Each button now says what it does.
+- **The Paper can pick up a Discover post.** At most one an issue, in place of the week's weakest story, so there are no extra articles. It skips your team, anything the Paper just covered, posts you stopped and mods you turned off. The post then opens its article.
+
+## 2.4.121 — Up to date wears your side
+
+- **Up to date is red on the college side and blue on the NFL side.** It was grey when nothing was new. Now it balances your team's white logo on the other end of the bottom bar, so Office, Paper and Discover stand out between them.
+- **A new week still shows.** It pulses with the yellow dot, in the color of the side that has it. Catch up is still orange.
+
+## 2.4.120 — One place for your league's settings
+
+- **Your setup has everything now.** Your team, staff, save file, Rewind and the link between your leagues are its first group, for college and the NFL. Before, they sat under the league on Up to date, and some were repeated on Your setup.
+- **The league on Up to date is one row.** Open it for what's new in your save, Read the save again, and Your setup.
+- **AD mode's Arc is gone.** Every setting it had was already on Your setup, so the Office has one row that opens it. When a move or a portal vote needs you, the row moves up and opens the right spot. Old links to the Arc open Your setup too.
+- **What the Arc only showed has moved.** What your conference pays you and where you've worked are in Money ▸ The goal. The Arc year by year, and whether a move pays off, are on Your setup's own rows.
+
+## 2.4.119 — The business show, and build your own
+
+- **College talk shows.** A new bar in the Newsroom, under the week's SportsCenter: two hosts, made only when you ask. It's kept beside the week's episode and never replaces or locks it.
+- **The business show.** Your week as athletic director: the money in and out, how you compare with the schools you play, which partners signed, wavered or left, the players who matter to the money, and what's next. It needs AD mode, and skips any part with nothing on file.
+- **Build your own.** Pick up to four topics: business, the playoff picture, a rankings debate, your team, league drama, recruiting and the portal, the draft, the awards race, picks against S2S's lines, and Beyond The Field's facts when that mod is on. A topic with nothing on file says why.
+- **Pick the tone.** The usual desk, or Loud: loose, big opinions, real arguments.
+- **Full or Light**, separate from the week's show. Your last picks are remembered.
+- The NFL's show is the same as before.
+
+## 2.4.118 — One banner for the Office, the Paper and Discover
+
+- **The same banner on all three.** ESPN and S2S, the week, the NCAA | NFL switch and search, in the same places, pinned at the top. On the Paper the sections come next and the scores sit right under them.
+- **The Office is college only,** so NFL is dimmed on the switch there. Discover and the Paper have both leagues.
+- **The Office's top is just your numbers.** The Week and Arc buttons are gone. The stage of the season is one line under your hours: tap it for your games and what's open. The Arc is a row on the Office, and it moves to the top when something needs you.
+- **Your week is listed once.** One list, in each app's color, with what's done and what's left. The row of apps shows only after you've finished or sent.
+- **One story on the Office.** Something an AD would want to know this week: a company a rival took, the gate, the board's pace, your TV money, or the Paper's newest business story. It opens right there with a small chart. Discover is one button inside it.
+- **Discover's tabs sit under the banner,** and hours, raised, Theo and promises stay in the Office.
+- **Team is on the far left of the bottom bar,** so Office, Paper and Discover sit side by side. The same on the NFL side.
+- **Storylines on Up to date.** A College storylines bar sits right under Write. Open it to see what the paper is following, set how often each one runs, or write a new one there. It's the same list as the Storylines page, and a button takes you there and back.
+- **Fixed:** the SportsCenter bar closes with one tap. It used to come straight back with the same episode, so you had to close it twice. The play button by search, or Play on any episode, brings it back.
+- **Fixed:** the tabs on Universe ▸ History could push the page sideways on a phone with a wide font. They wrap now.
+- **Fixed:** the Office's top could flicker open and shut just as you started to scroll.
+
+## 2.4.117 — Awards, All-Americans and a cleaner yearbook
+
+- **Awards have their real names.** The college yearbook, Universe and the writers say "Defensive End of the Year" and "Freshman of the Year", not "De" and "Freshman Poty". Years already on file are fixed too.
+- **Every season's winners are in Universe.** A college season MyDynasty has no almanac for shows the winners from your save.
+- **All-Americans are whole.** Each book lists the first team, then the second, with position, school and season. S2S was dropping seniors after they left and moving transfers to their new school. Players it lost are put back when they're still on file, and a year that never had the teams says so.
+- **The Pro Bowl keeps its players** the same way from now on.
+- **Tables fit a phone better.** Long names wrap, so most yearbook and Universe tables no longer run off the side. The widest still slide.
+- **Fixed:** NFL club values in the yearbook read "$5K" instead of "$5.2B".
+- **Fixed:** NFL playoff games say their round instead of "Wk 19", and the Super Bowl and conference title games aren't listed twice.
+- **Fixed:** "Preseason revisited" said nearly every team fell out when a year had no almanac. It goes by the last poll now.
+- **Fixed:** records say if they're for a game, a season or a career.
+- **Fixed:** a finished year with no champion on file said the title was "Still to play".
+- **Fixed:** a line about your team could light up for another school with a similar name, like Florida and Florida State.
+
+## 2.4.116 — SportsCenter by the time of year
+
+- **College SportsCenter changes with the season.** Regular weeks keep the show you have. The Army–Navy week is the game, then the title games ahead with S2S's lines and what each result does to the playoff field. Then come championship weekend, the bracket (seeds, first-round matchups, who got left out and who's hurt), playoff week, and a show all about the national championship.
+- **Three longer shows with two hosts, about 5 minutes each.** The season in review at Players Leaving, which goes through that year's yearbook page by page; one offseason show at Transfer Week (portal, signing class, who's going pro, coaches, and what people are talking about); and a preseason show that opens on what's official.
+- **Include the yearbook.** A tick on the Season in Review import, on to start with. The season's book is written with that import, and the season in review show goes through it. Off, S2S leaves the yearbook unwritten.
+- **One show for the whole offseason.** S2S doesn't make an episode for the stages in between, so your credits last. You can still make one by hand.
+- **Four imports get you through the offseason.** Season in Review, Players Leaving, Transfer Week, the preseason, then Week 0. The Newsroom names the next one, and Write stays off in between. National Signing Day and Training Results can still be written if you want them.
+- **Skipping stages no longer loses stories.** Go straight to Transfer Week and the paper still covers the signing class, the transfers and Training Results.
+- The NFL's show is the same as before.
+
+## 2.4.115 — Discover, rebuilt
+
+- **Discover shows what's going on out there.** Every post is one plain sentence with a few facts under it, and says where it came from: your save, Beyond The Field, MyDynasty or the Arc. Tabs are Everyone, Yours and Following. The made-up fan replies and likes are gone.
+- **Follow, Comment, Fix this.** Follow makes the post a storyline the paper keeps covering. A comment stays on the post. Fix this corrects it, and the writers use your version for the rest of the season.
+- **Fix your stadium from your home game.** Type how many seats you have and the crowd on that post is worked out again. It saves to Stadium capacity in Your setup.
+- **Your comments.** One list on Discover of what you fixed, with Undo, and the comments waiting on you.
+- **Your mods are in the feed.** Beyond The Field facts, the MyDynasty stories you accepted, and schools that might change conferences. What's off in Your setup is off here too.
+- **Out there this week.** Three posts on Home, each opening on Discover.
+- **The NFL side has all of it**, comments included, except the college mods and the stadium fix.
+- **Fixed:** a player who already holds a record no longer passes himself for it. A tie says it's a tie.
+
+## 2.4.114 — Promotion, relegation and the breakaway
+
+- **Your ladders, read from your save.** If Dynasty Customizer has promotion and relegation on, S2S finds the ladders and how many schools trade, and asks if they're right. If it can't find them, or reads them wrong, you can say so and it goes by which schools trade leagues.
+- **Who went up, who went down.** After each season the paper writes one story on it. SportsCenter's Money Report and the League page have it too. From week 8, the writers know who would go up or down if the season ended today.
+- **Parachute money.** A school that goes down keeps part of the TV money it lost: half, for two years, until you change it. In AD mode it goes on your books.
+- **Going up or down is free.** No exit fee, no grant of rights, and a full share of the new league's TV money right away, even with a charter on file. You're never asked why a school went up or down. Turn on **Promotion costs** in Your setup if you want your exit fee and grant of rights to apply. A school you move by hand still pays.
+- **S2S stands aside while promotion is on.** It suggests no moves of its own. Your pick for who moves the schools isn't changed, and it comes back if you turn promotion off in the mod.
+- **The breakaway has tiers.** On the Breakaway Arc, the two richest leagues lead it, with the leagues under them on your ladders. Confirm the tiers, then pick how many broke away, whether the paper calls it semi-pro or still college football, and whether each tier shares its TV money.
+- **Mods that fit this Arc.** Your setup lists the mods that make an Arc happen in the game, what to set in them, and which ones you have on.
+- S2S never changes a mod's settings.
+- **Playoff setup** says "Not set yet" in an offseason when the mod's playoff isn't in the save.
+- **Fixed:** a school you moved in the game during the offseason was reported as starting a season too early.
+- **Fixed:** when S2S first saw your school's move in the preseason, the exit fee and half share started a year late.
+
+## 2.4.113 — Crowds and your stadium
+
+- **Crowds from Gameday Atmosphere.** The mod sets its own crowd for each regular-season game you launch, and your save never gets it. S2S now uses the mod's number for those games. Everything else keeps the number in your save.
+- **AD mode books the crowd that came.** A game the mod sold out is booked sold out.
+- **Stadium capacity.** S2S uses the game's number until you type your own, like after you build a new stadium. Ticket money, sellouts and crowd stories use it from your next home game. The crowd stays as full as it was, so the paper says "about". Games already played keep theirs.
+- **Crowds in the paper.** A sellout or a crowd that shows up late can go in your notebook, your game's story and SportsCenter. It has its own dial.
+- **SportsCenter gets more of your setup.** A change you gave a reason can make League news, and a Beyond The Field fact runs when there's time. Neither airs twice. What the writers get now lists the show too.
+
+## 2.4.112 — Your setup is one page
+
+- **Your setup has its own row in Settings.** One page, top to bottom: set up your league, say why things changed, choose what the paper follows, see what the writers get, and ask your AI for help. Mods moved in there too.
+- **Numbers instead of words.** Realignment is the most moves for next season, 0 to 20. Booster money is 70% to 130% of usual. NCAA violations are a chance each week and how strict the NCAA is. A superconference is 16 to 20 schools. Picking an Arc fills them in, and you can change any of them after.
+- **You confirm every school that moves.** S2S suggests moves as rumors. Confirm one and the paper writes it as fact. If it isn't in your save by the preseason, go back to Transfer Week or call it off, and the paper says the deal fell through. S2S no longer decides other schools' moves by itself.
+- **What changed.** Everything you change, there or in the game, lands in one list. Add a reason and it can get its own story. Without one it's background, and the writers won't make a reason up. You can leave any of it out, or undo it.
+- **Storylines have dials.** Pick 3 to 12 pieces a week, then set how much comes from your stories, MyDynasty, Beyond The Field, the draft and coaching, your team, and the games: Off, A little, Normal or A lot. Cross off anything you don't want. Your choices from before carry over. The NFL side stays as it was.
+- **Ask your AI.** Collect your changes, copy one message into any AI, and paste its answer back. It fills in the reasons and suggests storylines. It never replaces your own words unless you say so.
+- **Fixed:** a dark shape covered the playoff rules on some pages.
+
+## 2.4.111 — One AD mode
+
+- **AD mode has its own row in Settings: On or Off.** Off hides the Office button and deletes nothing.
+- **A Danger zone to wipe AD mode.** It clears everything AD mode wrote for that league and starts it over at the week your save is on. Your save, the paper and Your setup stay as they are. It asks first.
+- **The old office is gone.** AD mode replaced it in November, and it was still in the app behind a switch. An old link to it opens AD mode. The college Coach mode beta was part of it, so it goes too, and so does The business table on college box scores.
+- **Your sponsor is back on SportsCenter.** The show opens with your radio partner, and donor news names your partners again. Both were still reading the old office.
+- **Your storylines say where they stand.** Your lead storyline gets the week's record, rank and score in the paper, also from AD mode now.
+- **Fixed:** a Custom playoff of 53 to 64 teams in the All in One read as the wrong size.
+
+## 2.4.110 — MyDynasty's storylines in your paper
+
+- **S2S reports the storylines you accept in MyDynasty.** A coach fired midseason, a suspended star or news about your school can get its own story, up to two an issue. The rest go in one roundup. How many run depends on your Pieces a week. Pending and ignored ones stay out, and events you write yourself count.
+- **SportsCenter has them too**, in League news.
+- **Suspended isn't hurt.** The save calls a suspended player "Resting", and S2S listed him as injured. Now it says Suspended, or Opted out of the bowl. AD mode's own suspensions say it too.
+- **Midseason firings name the interim.** After the carousel, the paper says whether he kept the job.
+- **Player and team pages** have a Storylines section.
+- **Turn it off** in Your setup ▸ League news ▸ League storylines. Your own storylines run either way.
+- **Fixed:** going back to an earlier save could stop the read with an error.
+
 ## 2.4.109 — Every setting in one spot
 
 - **All of the Arc's settings are in Your setup.** TV contracts, postseason payouts, shock years, conference size, rumors, the exit fee and the other conference rules, NCAA violations and school grades. Most can carry a reason, and the paper writes from it.

@@ -12,6 +12,8 @@ talk, and the end of it.
   case that was made for it (`+`) and what it would have cost (`−`).
   `wasReportedAsTalk` is true when the paper wrote rumblings about it.
   `yours` is true for the covered program.
+  `fellThrough` is true when the move had been settled and then came apart:
+  the school was going, and now it stays.
 - `era`: the economic era the sport is in (`name`, `yearOf`).
 - `userTeam`: the covered program.
 
@@ -27,7 +29,8 @@ talk, and the end of it.
 ## Rules
 
 - The reason the talk ended is not known: never invent one (no vote, no
-  money, no snub, no official). Say the talk went quiet.
+  money, no snub, no official). Say the talk went quiet, or, when
+  `fellThrough`, that the deal fell through and the school stays where it is.
 - No officials, no named people, no quotes, no sources, no dollar figures.
 - Every record, rank and crowd comes from what you are given, exactly.
 - Never mention the game, a save, a setting, an editor or a tool.
