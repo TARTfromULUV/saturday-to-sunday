@@ -7016,6 +7016,8 @@ html[data-bare] main.bare:has(.s5) { max-width: none; width: 100%; margin: 0; pa
 .gv-box[disabled] { opacity: .5; cursor: default; }
 .sc-head { flex-wrap: wrap; }
 .sc-head > div { min-width: 0; }
+.sc-beta { display: inline-block; font: 600 .66rem/1 var(--ui); letter-spacing: 0; text-transform: none; border-radius: 99px; padding: .3rem .55rem; background: color-mix(in srgb, currentColor 12%, transparent); vertical-align: middle; }
+@media (max-width: 374px) { .sc-head h1:has(.sc-beta) { font-size: 1.7rem; } }
 .vu-meter .linkish { background: none; border: 0; padding: 0; margin-top: .25rem; color: var(--shell-link, #0b5cd5); text-decoration: underline; font: inherit; font-size: .78rem; cursor: pointer; }
 .wk-add .chip small { margin-left: .3rem; font-size: .62rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--shell-soft); }
 /* [madden] the show's Setup tab and your music (December 19) */

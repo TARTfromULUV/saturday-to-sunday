@@ -57,7 +57,7 @@ Sunday.
 (your program's money and the Donor Wire). Each is in Settings ▸ your league ▸
 Add-ons. **Settings ▸ About** has the why and the roadmap.
 
-## AD mode
+## AD mode (beta)
 
 **Office** sits in the bottom bar. It opens once S2S has read a college week. College only.
 
@@ -80,6 +80,8 @@ you raise next year's.
   while the game is running, backs the save up first and reads every change back.
 - **Zip's mods.** AD mode runs with or without the All in One mod. On a league that runs it, Academic and Campus are
   the mod's and are left alone.
+
+**SportsCenter and AD mode are in beta.** They work, and I want to hear what breaks.
 
 Found a bug? **Settings ▸ Support ▸ Report a problem** copies what JJ needs to fix it.
 
