@@ -3,6 +3,10 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.127 — SportsCenter and AD mode say Beta
+
+- **SportsCenter and AD mode are marked Beta** at the top of their pages, in About, in the README and on the web page. They work. If something's off, Settings ▸ Support ▸ Report a problem copies what I need to fix it.
+
 ## 2.4.126 — Just your logo on Up to date
 
 - **The Team row shows your logo, not your name.** You know who you coach. It also ends names splitting in the middle of a word on a phone.
