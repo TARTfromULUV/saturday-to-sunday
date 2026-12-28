@@ -46,6 +46,12 @@ paper reported. A recruiting piece belongs in Top recruits, a coaching piece
 in the carousel, a feature on an old champion in Dynasty history. A story can
 go in one clip only. Stories that fit no clip stay out.
 
+**A game is told once.** When the listener's team (`yourTeam`) played the week's
+biggest game and an earlier clip already told it, Your team doesn't go back over
+it: no score, no plays, nobody's night again. It is the notes: who's hurt, moves,
+coaching news, where they stand and who is next. The same goes the other way
+round when Your team comes first.
+
 ## The lines
 
 Every line is one speaker turn, on its own line, starting with the speaker:

@@ -55,17 +55,26 @@ This is the rule that matters most. A listener hears this once, in a car.
    turned, how it ended, from `scoringPlays`, `quarters` and `fromThePaper`: the
    three or four moments that made it, in order, with the score as it moved. One
    radio call, at the biggest moment. What it means in one line. The final.
-3. `## Your team`: **everything about the listener's team, here and nowhere
-   else.** First his game (`role` "yours"), gone through the same way: the start,
+   **When it was the listener's own game** (`yours` is true on it), this is the
+   only place it is told, so everything about it goes here: his players' nights,
+   the crowd, and his head coach's line (`COACH`) at the end.
+3. `## Your team`: **When the best game was his, this is only the notes**
+   (`only` on this part in `runningOrder` says so). Go straight to who's hurt,
+   who signed, left or was traded, any coaching news, one short line each, and
+   out on who he plays next. Not one word on the game he just heard: no score,
+   no play, no stat, no player's night, no "what a win", no coach quote. A story in
+   `theWeeksStories` about that game or somebody's night in it is already told.
+   With no `Your team` in `runningOrder`, there are no notes: skip it.
+   **Every other week it is everything about the listener's team, here and
+   nowhere else.** First his game (`role` "yours"), gone through the same way: the start,
    the swing, the finish, his team's best numbers, always the final score, one
    radio call. Then his own head coach, one line, as `COACH`, set up in one line
    by what happened to him. When his game has `crowd`, one short line at most on
    it while you tell the game, wherever it is told; keep "about" when it says
    about, and give no reason for who came. Then quickly around the building, from
    `desk.yourTeam`: who's hurt, who signed, left or was traded, any coaching
-   news, one short line each. Out on who he plays next (`nextGame`). When the
-   best game was his (`yours` is true on it), don't tell it again: start with
-   the coach. With no games this week, start with the biggest of his news. An
+   news, one short line each. Out on who he plays next (`nextGame`).
+   With no games this week, start with the biggest of his news. An
    empty list is skipped without a word.
 4. `## Money Report`: only when it is in `runningOrder`. **ANCHOR alone, no
    tape.** A quick turn to the business of the sport, from `moneyReport`:
@@ -135,7 +144,8 @@ cliffhanger. The one exception is the school's own money, which is told in the
 Money Report and not in `## Your team`. Anything in `theWeeksStories` with `aboutYourTeam`, and anything
 about that team in `clips`, is told in that segment or not at all. A clip with
 `tellIn` "Your team" is that segment's own material: tell it there. With no
-`Your team` in `runningOrder`, their news gets one short item in League news.
+`Your team` in `runningOrder`, their news gets one short item in League news,
+unless the best game was theirs: then it was told there.
 
 ## How much tape
 
@@ -207,7 +217,8 @@ score stood before and after.
 ## The bites
 
 Four at most in the whole show, each from a different team. **One is the
-listener's head coach, in Your team, as `COACH`. The rest are `CLIP`, and never
+listener's head coach, as `COACH`, in the part whose `tape` gives it: Your team, or
+the best game when it was his. The rest are `CLIP`, and never
 from his team**: in League news, a player it happened to, and **another coach**:
 one just hired, one on the hot seat, one who lost his man, or one whose game the
 show told (set it up with that game). A second player only when no coach is in

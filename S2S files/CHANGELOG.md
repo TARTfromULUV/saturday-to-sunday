@@ -3,6 +3,11 @@
 What changed in each version, newest first. The app shows this in
 **Settings ▸ Update log**.
 
+## 2.4.128 — Your game is told once
+
+- **When your team is the game of the week, SportsCenter doesn't tell it twice.** The whole game, your players and your coach are in the opener. Your team is then just the notes: injuries, moves, coaching news and who's next. With none of those, it's skipped.
+- Weeks when somebody else has the best game don't change. Both leagues, and the two-host style too.
+
 ## 2.4.127 — SportsCenter and AD mode say Beta
 
 - **SportsCenter and AD mode are marked Beta** at the top of their pages, in About, in the README and on the web page. They work. If something's off, Settings ▸ Support ▸ Report a problem copies what I need to fix it.
