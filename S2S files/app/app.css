@@ -7666,7 +7666,7 @@ html[data-bare]:has(.pagebar) body, html[data-bare] .pagebar + main.bare { backg
 .up-go { flex: 1; min-width: 0; display: flex; align-items: center; justify-content: space-between; gap: .3rem; padding: .5rem .8rem .5rem 2.9rem; border: 0; background: none; font: 600 .84rem/1.25 var(--ui); }
 .up-go > span { min-width: 0; overflow-wrap: break-word; }
 .up-tick + .up-go { padding-left: 0; }
-@media (max-width: 374px) { .up-team { padding-inline: .45rem; gap: .35rem; } .up-go { padding: .5rem .5rem .5rem .45rem; font-size: .78rem; } .up-tick { width: 2.1rem; } .up-team small { font-size: .78rem; } }
+@media (max-width: 374px) { .up-team { padding-inline: .45rem; gap: .35rem; } .up-go { gap: .15rem; padding: .5rem .4rem .5rem .45rem; font-size: .74rem; } .up-tick { width: 1.95rem; } .up-team small { font-size: .78rem; } }
 .up-c.q .up-go { color: var(--shell-soft); font-weight: 500; }
 .up-ar { flex: none; width: .55rem; height: .55rem; border: solid var(--shell-soft); border-width: 0 2px 2px 0; transform: rotate(45deg) translate(-2px, -2px); }
 .up-ar.s { transform: rotate(-45deg); }

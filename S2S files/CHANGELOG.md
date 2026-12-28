@@ -6,7 +6,7 @@ What changed in each version, newest first. The app shows this in
 ## 2.4.126 — Just your logo on Up to date
 
 - **The Team row shows your logo, not your name.** You know who you coach. It also ends names splitting in the middle of a word on a phone.
-- **Small phones get more room** in every row.
+- **Small phones get more room** in every row, and the long postseason weeks have short names there, like Conf. title.
 
 ## 2.4.125 — A real-sounding crowd, and tackles you can hear
 
