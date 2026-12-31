@@ -135,3 +135,20 @@
     draw();
   }, true);
 })();
+
+// THE SHOW STARTS ITSELF (the owner, December 31: "have the college football SportsCenter clip start immediately, just to
+// show it; it can then go to the NFL next"). The front page's own ▶ Play both is pressed for the visitor, once a visit. A
+// browser that won't play sound before a tap gets it on the first tap or key instead, unless that tap is on SportsCenter
+// itself. The SportsCenter button stops it, as it always did.
+(() => {
+  const KEY = 's2s-sc-auto'; let heard = false, armed = false;
+  try { if (sessionStorage.getItem(KEY)) return; } catch { return; }
+  const play = HTMLMediaElement.prototype.play;
+  HTMLMediaElement.prototype.play = function () { const r = play.apply(this, arguments); r?.then?.(() => { heard = true; done(); }, () => {}); return r; };
+  const both = () => [...document.querySelectorAll('.sc-home [data-act="sc-both"]')].find((b) => b.offsetParent);
+  const done = () => { try { sessionStorage.setItem(KEY, '1'); } catch { /* a private window: it may start again on a reload */ } removeEventListener('pointerdown', tap, true); removeEventListener('keydown', tap, true); };
+  const press = () => { const b = both(); if (b && !heard) b.click(); return !!b; };
+  function tap(e) { if (heard) return done(); if (e.target?.closest?.('.sc-listen, #sc-win, .sc-tile, [data-act^="sc-"], .bl-bar')) return done(); setTimeout(press, 0); }
+  const arm = () => { if (armed || heard) return; armed = true; addEventListener('pointerdown', tap, true); addEventListener('keydown', tap, true); };
+  let n = 0; const t = setInterval(() => { if (heard || ++n > 120) return clearInterval(t); if (press()) { clearInterval(t); setTimeout(arm, 1500); } }, 500);
+})();
