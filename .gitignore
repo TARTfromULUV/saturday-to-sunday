@@ -78,9 +78,3 @@ review/
 app/ad-library/png/
 app/ad-library/raw/
 probe-recruits.json
-
-# --- the Windows program (desktop/build.mjs): everything it makes
-desktop/payload/
-desktop/dist/
-desktop/.cache/
-desktop/s2s.ico

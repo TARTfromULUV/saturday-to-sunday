@@ -265,9 +265,9 @@ The routine, if you are pointed at the autosave:
 
 1. Play your game. (The app quietly files it the moment it ends.)
 2. Advance the week.
-3. When **Write** appears, tap it, then **Send**.
+3. When **Write** appears, tap it.
 
-**This Week** on the button means there's no new week to write. **Sync** reads your save and
+**Up to date** means there's no new week to write. **Sync** reads your save and
 writes nothing (the preseason and quiet recruiting weeks).
 
 That is it. Writing before you play works too — you get the same issue,
