@@ -125,8 +125,6 @@ hit London from 17 yards out with 1:52 to play."*
 The rest of the timeline is thinner and the rules there are strict:
 
 - `confidence: "low"` — the evidence is ambiguous. Name nobody.
-- `confidence: "partial"` — it was a run, or a pass (and who threw it, when a
-  `passer` is there), but not who scored. Say that much and no more.
 - No `scorer` at all — the scorer is unknown. Say the team scored, with the
   quarter and clock, and stop there.
 

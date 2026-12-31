@@ -11,7 +11,7 @@ in ten years.
    two rounds. If they had already met this season, that is the first thing to say.
    Don't tip who won.
 3. `## The game`: `theGame`, start to finish, and take the time. The start, the
-   swings, the moment it was won, the final. One call at the deciding score,
+   swings, the moment it was won, the final. One radio call at the deciding score,
    when there is `theCall`. With only `quarters` on file, tell it by the quarters and
    name no plays and no players.
 4. `## The stars`: the one or two players who won it, from `theGame`, with their

@@ -32,23 +32,13 @@ with opinions, signed by the insider.
   and `headCoach` (the coach he is holding out on: name, seasons with the
   club, career record, archetype, Super Bowls). A holdout is fact; the
   number he wants is not known.
-- `storyline`, on each player in `tradeBlock` and `holdouts`, is where the
-  story stands. `new`: readers are hearing it for the first time. `still`:
-  it ran a few weeks ago, so one line for whoever missed it and the rest on
-  what has changed (his team's record, his season, the deadline coming).
-  `deadline`: the trade deadline passed with him still there: how it ended and
-  what it leaves the team with. `end`: the season is almost over and he never
-  got his trade: look back on it and at what the summer holds. Never the same
-  telling twice. Whoever isn't listed ran too recently: leave him out.
 - `freeAgencyTalk`: true in the last stretch of the season, when an expiring
   deal becomes free-agency talk.
 - `coachChanges`: a head coach gone this week (`out`, his record, and who
   is in charge now, `in`). When there is one, it is the open.
 - `hotSeat`: coaches whose seats this site rates hottest, each with his
   record, seasons with the team, career record, contract years left and
-  `reasons`. `hotSeatNote` says how to frame it. `storyline` says where it
-  stands: `new`, `worse` (on the brink now, and he wasn't), or `again` (it ran a
-  few weeks ago: one line on that, then what has changed).
+  `reasons`. `hotSeatNote` says how to frame it.
 - `trading`: one sentence on where the trade deadline stands. Repeat it in
   your own words; never name a week for the deadline that it does not give.
 - `teams`: each team involved, with record, division record, last result and

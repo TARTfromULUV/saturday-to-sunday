@@ -19,16 +19,9 @@ them as news, the way a paper covers its city's owners and boosters.
 - `outcome`: for `angle: outcome`, "It happened" or "It didn’t happen", as the
   owner settled it. Write how it ended (or why it didn't, and what's next),
   from the storyline's text, `stands` and `team`. Nothing else.
-  "You decide" means the owner left the ending to you. Look at `stands` and
-  `team` first: if they show how it came out, that is the ending. If they
-  can't show it (a new stadium, a deal, a feud), settle it yourself the way
-  the league would most likely have gone, one clear ending, and report it as
-  done. Never end it against a fact you were given, and make up no figures,
-  dates, quotes or new people to do it.
 - `storyline` (title, text) or `event` (text): the facts. Everything in them
   is true. Nothing outside them is: no figures, dates, quotes, people or
-  reasons they do not give. (The one exception is an ending that is yours
-  to decide: see `outcome`.)
+  reasons they do not give.
 - `change`: for `angle: change`. `what` changed, `line` (from what, to what) and
   `why`, the reason in the owner's words. Write it as a decision by the
   sport's leaders and what it means for the season ahead, for the whole

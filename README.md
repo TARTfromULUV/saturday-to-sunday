@@ -10,19 +10,7 @@ cards and team pages. The writing happens on your PC; you read it on your phone.
 S2S builds on Zip's Vintage ESPN App and Economy Overhaul: his foundation, with
 the Madden side added so a college dynasty and an NFL franchise are one universe.
 
-![S2S's Windows program: the Office, with the week's four steps on the left](docs/site/img/pc-office.jpg)
-
-**On your PC and on your phone.** The Windows program shows your league at full size: the picture above is its Office,
-and here are [My Team](docs/site/img/pc-team.jpg), [the standings](docs/site/img/pc-league.jpg) and
-[the week's scores](docs/site/img/pc-scores.jpg), all from the sample league. Its installer isn't published yet. When it
-is, it will be on this page's **Releases** list and the first button on
-[the site](https://tartfromuluv.github.io/saturday-to-sunday/). Until then, **Start here** below is how S2S starts.
-[The demo league](https://tartfromuluv.github.io/saturday-to-sunday/showcase/) shows the program on a wide screen and
-the phone app on a small one.
-
 **Two PDFs for sharing:** [the brochure](docs/S2S-Brochure.pdf) (what it is, why, how it works) and [the quick start](docs/S2S-Quick-Start.pdf) (three steps, one page).
-
-**For partners and collaborators:** [the one-page overview](docs/one-pager.html) ([PDF](docs/S2S-One-Pager.pdf)): U-LUV Gaming, the platform S2S is the first game on: who plugs in, why it should work, and what has to be shown next.
 
 ## Start here
 
