@@ -8,7 +8,7 @@ does to the field.
 1. `## Cold open`: `opening`, word for word, when there is one. Then the week in
    a line: one game today, every title next week.
 2. `## The only game`: `theGame`, quickly. How it started, where it turned, how it
-   ended, one radio call when it has `theCall`. If it is a famous rivalry you are
+   ended, one call when it has `theCall`. If it is a famous rivalry you are
    sure of (Army and Navy), one line of respect for what it is. Then move on.
 3. `## The title games`: the heart of the show, from `titleGames`, already in order
    of what matters. Give the first three or four a few lines each: who plays,

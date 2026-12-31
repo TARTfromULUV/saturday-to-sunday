@@ -8,7 +8,7 @@ the playoff. Never make the listener wait to learn who is in.
    thing that happened to the playoff field, as a tease.
 2. `## The title games`: every game in `games`, biggest first, about thirty
    seconds each: the setup in a line, the swing, the finish, the final score, and
-   what the winner won. A radio call only in a game that has `theCall`, two at most.
+   what the winner won. A call only in a game that has `theCall`, two at most.
 3. `## The other champions`: `otherChampions` in one quick run. The league and the
    team. A score only when it is the story.
 4. `## The playoff picture`: the point of the show, from `playoffField` and

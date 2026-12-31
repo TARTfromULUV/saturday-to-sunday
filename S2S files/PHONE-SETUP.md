@@ -66,7 +66,8 @@ Check these in order. Most of the time it's the first one.
    network, and not cellular.
 3. **Anywhere:** is Tailscale switched on, on the phone? Open the Tailscale
    app and check it says Connected.
-4. **Windows Firewall.** The first time S2S runs, Windows asks to allow
-   Node.js. If you tapped Cancel: Start ▸ "Allow an app through Windows
-   Firewall" ▸ tick **Node.js** for Private and Public.
+4. **Windows Firewall.** On the PC, open **Settings ▸ Devices**. If Windows
+   is keeping your phone out, it says so: press **Let my phone in**, then
+   **Yes** when Windows asks. This can happen when you move from S2S.bat to
+   the Windows program, because Windows counts it as a new program.
 5. **Says "Need the key"?** Scan the code on the PC again.

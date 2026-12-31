@@ -1,0 +1,242 @@
+/* The Windows program: Paper, SportsCenter, a game, a coach, search, saved. Every rule starts with html[data-program]. */
+
+/* ---- the status bar: the bottom line at its left, the lights (smaller), SportsCenter's button at its right end */
+html[data-program]:root { --wp-bar: 46px; }
+html[data-program] .wp-bar { gap: 0; padding: 0; overflow: hidden; }
+html[data-program] .wp-line { flex: 1 1 0; min-width: 0; height: 100%; display: flex; align-items: stretch; }
+html[data-program] .wp-line[hidden] { display: block; visibility: hidden; }
+html[data-program] .wp-all { flex: none; width: 46px; display: grid; place-items: center; border: 0; padding: 0; background: var(--wp-red); color: #fff; cursor: pointer; }
+html[data-program] .wp-all:hover { background: #931014; }
+html[data-program] .wp-line .bl-now { flex: 1; min-width: 0; display: flex; overflow: hidden; }
+html[data-program] .wp-line .bl-it { flex: 1; min-width: 0; gap: 10px; padding: 0 14px; color: #fff; font-family: inherit; }
+html[data-program] .wp-line .bl-it:hover .bl-h { text-decoration: underline; text-underline-offset: 3px; }
+html[data-program] .wp-line .bl-logo { width: 26px; height: 26px; }
+html[data-program] .wp-line .bl-tx { display: flex; align-items: baseline; gap: 12px; min-width: 0; }
+html[data-program] .wp-line .bl-k { flex: none; font: 600 13px/1.2 "Segoe UI", system-ui, sans-serif; color: #c3cad5; }
+html[data-program] .wp-line .bl-k i { margin-left: 6px; }
+html[data-program] .wp-line .bl-h { display: block; min-width: 0; margin: 0; font: 600 14.5px/1.25 "Segoe UI", system-ui, sans-serif; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+html[data-program] .wp-line .bl-sc { flex: 1; min-width: 0; display: flex; }
+html[data-program] .wp-line .bl-sc .tick { flex: 0 1 150px; min-width: 0; padding: 3px 12px; gap: 1px; font-size: 13px; }
+html[data-program] .wp-line .tick:hover { background: #2a2e35; }
+html[data-program] .wp-lights { flex: none; display: flex; align-items: center; gap: 14px; height: 100%; padding: 0 14px; border-left: 1px solid #353a42; }
+html[data-program] .wp-s { gap: 6px; }
+html[data-program] .wp-s.end { margin-left: 0; }
+html[data-program] .wp-s b { font-weight: 400; }
+html[data-program] .wp-s span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+html[data-program] .wp-play { flex: none; height: 100%; display: flex; }
+html[data-program] .wp-play .bl-play { display: flex; align-items: center; gap: 8px; height: 100%; padding: 0 16px 0 12px; border: 0; border-left: 1px solid #353a42; background: none; color: #fff; font: 600 13px/1 "Segoe UI", system-ui, sans-serif; cursor: pointer; }
+html[data-program] .wp-play .bl-play:hover { background: #2a2e35; }
+html[data-program] .wp-play .sc-disc { width: 30px; height: 30px; display: grid; place-items: center; font-style: normal; box-shadow: none; }
+html[data-program] .wp-play .sc-disc svg { width: 15px; height: 15px; }
+html[data-program] .wp-play .sc-dot { position: absolute; top: 6px; left: 34px; right: auto; width: 10px; height: 10px; border-radius: 50%; background: #ffd23f; box-shadow: 0 0 0 2px var(--wp-dark2); }
+html[data-program] .sc-win { left: auto; right: 14px; bottom: calc(var(--wp-bar) + 10px); width: 25rem; max-width: calc(100vw - 28px); max-height: calc(100vh - var(--wp-bar) - 90px); margin: 0; z-index: 46; }
+@media (min-width: 1700px) { /* a wide window has the room for what each light says */
+  html[data-program] .wp-s b { display: none; }
+  html[data-program] .wp-s span { position: static; width: auto; height: auto; clip-path: none; }
+  html[data-program] .wp-lights { gap: 20px; }
+}
+@media (max-width: 1239px) { html[data-program] .wp-play .bl-play > span { display: none; } html[data-program] .wp-play .bl-play { padding: 0 12px; } html[data-program] .wp-lights { gap: 10px; padding: 0 10px; } html[data-program] .wp-s.end em { display: none; } }
+@media (max-width: 899px) {
+  html[data-program] .wp-bar { overflow: hidden; }
+  html[data-program] .wp-s b, html[data-program] .wp-s.end { display: none; } /* (the dots alone: each still says what it is to a pointer and a screen reader) */
+  html[data-program] .wp-s { min-width: 24px; justify-content: center; }
+  html[data-program] .wp-lights { gap: 0; padding: 0 4px; }
+  html[data-program] .wp-line .bl-k i { display: none; }
+  html[data-program] .wp-line .bl-sc .tick { padding: 3px 8px; }
+}
+
+/* ---- every page here */
+html[data-program] .pq-page a { cursor: pointer; color: inherit; text-decoration: none; }
+/* The phone's Office has classes of its own named .k-page, .k-head, .k-card and .k-count (app.css); these put the kit's back on this area's pages. */
+html[data-program] .pq-page.k-page { display: block; }
+html[data-program] .pq-page .k-head { flex-direction: row; padding: 0; gap: 12px 24px; }
+html[data-program] .pq-page .k-tiles > div { gap: 3px; padding: 12px 14px; border-radius: 10px; background: var(--shell-card); }
+html[data-program] .pq-page .k-tiles small { font: 600 13px/1.3 "Segoe UI", system-ui, sans-serif; letter-spacing: 0; text-transform: none; color: var(--shell-soft); }
+html[data-program] .pq-page .k-tiles b { font: 700 28px/1.05 var(--wp-cond); color: var(--shell-ink); white-space: normal; }
+html[data-program] .pq-page .k-chip { min-height: 0; padding: 3px 9px; border: 0; font: 600 13px/1.3 "Segoe UI", system-ui, sans-serif; cursor: default; }
+html[data-program] .pq-page .k-foot { flex-direction: row; }
+html[data-program] .pq-page .k-scroll { scrollbar-width: auto; padding-bottom: 0; }
+html[data-program] :where(.pq-page .k-card) b { font: inherit; font-weight: 700; letter-spacing: 0; text-transform: none; } /* (the phone has a .k-card of its own, with capitals) */
+html[data-program] .pq-w { display: block; min-width: 0; }
+html[data-program] .pq-w small { display: block; font-size: 13px; color: var(--shell-soft); }
+html[data-program] .pq-w b { display: block; margin-top: 3px; font: 700 20px/1.18 var(--wp-cond); overflow-wrap: anywhere; }
+html[data-program] .pq-w span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; margin-top: 5px; font-size: 14px; line-height: 1.5; color: var(--shell-soft); }
+html[data-program] .pq-foot { display: flex; justify-content: center; margin-top: 18px; }
+html[data-program] .pq-foot small, html[data-program] .k-foot .wp-b small { margin-left: 6px; font-weight: 400; color: var(--shell-soft); }
+
+/* ---- Every story: headlines first, in a grid; the lead keeps its picture, no taller than 320 */
+html[data-program] .pq-story { display: flex; gap: 14px; align-items: flex-start; }
+html[data-program] .pq-story:hover b { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+html[data-program] .pq-story .pq-w { flex: 1; }
+html[data-program] .pq-mk { flex: none; display: grid; place-items: center; }
+html[data-program] .pq-mk .fd-hs { width: 56px; height: 56px; }
+html[data-program] .pq-mk .fd-lg { width: 52px; height: 52px; }
+html[data-program] .pq-mk .fd-th { display: block; flex: none; width: 96px; height: 64px; border-radius: 8px; }
+html[data-program] .pq-lead { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 0; align-items: stretch; padding: 0; overflow: hidden; margin-bottom: 18px; }
+html[data-program] .pq-art { display: block; height: clamp(200px, 22vw, 300px); max-height: 320px; overflow: hidden; background: #16181b; }
+html[data-program] .pq-art > * { display: block; width: 100%; height: 100%; margin: 0; border-radius: 0; object-fit: cover; }
+html[data-program] .pq-lead .pq-w { align-self: center; padding: 20px 24px; }
+html[data-program] .pq-lead .pq-w b { font-size: clamp(26px, 2.4vw, 36px); line-height: 1.08; }
+html[data-program] .pq-lead .pq-w span { font-size: 16px; -webkit-line-clamp: 4; }
+html[data-program] .pq-grid .fd-stat { display: flex; min-width: 0; margin: 0; padding: 16px; border-radius: 10px; }
+html[data-program] .pq-grid .fd-stat span { font-size: 14px; line-height: 1.45; color: #cfd3d9; }
+html[data-program] .pq-grid .fd-stat a { color: #fff; text-decoration: underline; }
+html[data-program] .pq-weeks .nw-nav { margin: 0; gap: 8px; }
+html[data-program] .pq-weeks select { flex: none; width: auto; min-width: 220px; height: 40px; padding: 0 10px; border: 1px solid var(--wp-line); border-radius: 8px; background: var(--shell-card); color: var(--shell-ink); font: 400 14.5px/1 "Segoe UI", system-ui, sans-serif; }
+html[data-program] .pq-kept { margin-top: 18px; }
+html[data-program] .pq-kept .arch-row { display: block; padding: 14px 16px; border: 1px solid var(--shell-rule); border-radius: 10px; background: var(--shell-card); font-size: 14px; }
+html[data-program] .pq-kept .arch-row b { display: block; font-size: 15px; }
+
+/* ---- saved */
+html[data-program] .pq-saved { display: grid; gap: 12px; align-content: space-between; }
+html[data-program] .pq-saved > a { display: flex; gap: 14px; align-items: flex-start; }
+html[data-program] .pq-saved > a:hover b { text-decoration: underline; text-underline-offset: 3px; }
+html[data-program] .pq-saved img { flex: none; width: 96px; height: 64px; border-radius: 8px; object-fit: cover; }
+html[data-program] .pq-sv { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 10px; border-top: 1px solid var(--shell-rule); }
+html[data-program] .pq-sv small { font-size: 13px; color: var(--shell-soft); }
+
+/* ---- an article: its own reading width, with the game, who's in it and the rest of the paper beside it */
+html[data-program] .pq-read { display: grid; grid-template-columns: minmax(0, 690px) minmax(280px, 360px); gap: 24px; justify-content: center; align-items: start; }
+html[data-program] .pq-read.alone { grid-template-columns: minmax(0, 690px); }
+html[data-program] .pq-reader { max-width: none; margin: 0; padding: 26px 32px 30px; font-family: var(--serif, Georgia, serif); }
+html[data-program] .pq-reader h1 { margin: 10px 0 8px; font: 700 clamp(30px, 2.8vw, 42px)/1.06 var(--wp-cond); }
+html[data-program] .pq-reader .standfirst { max-width: none; margin: 0 0 14px; font-size: 18px; line-height: 1.45; color: var(--shell-soft); }
+html[data-program] .pq-reader .prose { max-width: none; font-size: 17.5px; line-height: 1.65; } /* (the column is the reading width: about 75 letters a line) */
+html[data-program] .pq-reader .prose p { margin: 0 0 1.05em; }
+html[data-program] .pq-reader .prose :is(h2, h3) { margin: 1.6em 0 .5em; font: 700 24px/1.15 var(--wp-cond); }
+html[data-program] .pq-reader .prose :is(h2, h3):first-child { margin-top: 0; }
+html[data-program] .pq-reader .prose a { color: inherit; }
+html[data-program] .pq-reader .lead-photo img { max-height: 320px; width: 100%; object-fit: cover; }
+html[data-program] .pq-beside { position: sticky; top: 74px; }
+html[data-program] .pq-beside .wp-g:last-of-type { border-bottom: 0; }
+html[data-program] .pq-who { display: flex; flex-wrap: wrap; gap: 8px; }
+html[data-program] .pq-who a { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 0 12px; border: 1px solid var(--wp-line); border-radius: 999px; font-size: 14px; }
+html[data-program] .pq-who a:hover { background: var(--shell-bg); }
+html[data-program] .pq-who b { font-weight: 600; }
+html[data-program] .pq-rows a { display: block; padding: 10px 0; border-top: 1px solid var(--shell-rule); }
+html[data-program] .pq-rows a:first-child { border-top: 0; padding-top: 2px; }
+html[data-program] .pq-rows small { display: block; font-size: 13px; color: var(--shell-soft); }
+html[data-program] .pq-rows b { display: block; margin-top: 2px; font-size: 15px; font-weight: 600; line-height: 1.35; }
+html[data-program] .pq-rows a:hover b { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---- a game: the score and how it went at the left, the box score at the right */
+html[data-program] .pq-hop { margin-bottom: 14px; }
+html[data-program] .pq-hop .bx-nav { margin: 0; font-size: 14px; }
+html[data-program] .pq-hop .bx-nav a { min-height: 40px; display: flex; align-items: center; padding: 0 14px; border-radius: 8px; }
+html[data-program] .pq-hop .bx-nav .bx-next { justify-content: flex-end; }
+html[data-program] .pq-hop .bx-count { font-size: 13px; color: var(--shell-soft); }
+html[data-program] .pq-game .bx-head { margin: 0; padding: 16px 18px; border-radius: 10px; }
+html[data-program] .pq-game .bx-team { padding: 6px 0; }
+html[data-program] .pq-game :is(.bx-when, .bx-final) { font-size: 13px; letter-spacing: 0; text-transform: none; color: var(--shell-soft); }
+html[data-program] .pq-game table { width: 100%; font-variant-numeric: tabular-nums; }
+html[data-program] .pq-game :is(.bx-line, .bx-stats, .bx-players, .bx-sum) :is(td, th) { font-size: 14px; }
+html[data-program] .pq-game .bx-players { margin-top: 12px; }
+html[data-program] .pq-game .bx-players thead th { font-size: 13px; }
+html[data-program] .pq-game .bx-players td:not(.bx-pl), html[data-program] .pq-game .bx-players thead th:not(:first-child), html[data-program] .pq-game .bx-line :is(td, thead th:not(:first-child)) { text-align: right; }
+html[data-program] .pq-game .bx-cov a { display: block; padding: 10px 0; border-top: 1px solid var(--shell-rule); }
+html[data-program] .pq-game .bx-cov a:first-child { border-top: 0; }
+html[data-program] .pq-game .bx-cov b { display: block; font-size: 15px; }
+html[data-program] .pq-game .tierbtn { min-height: 38px; font-size: 13px; }
+
+/* ---- a preview */
+html[data-program] .pq-pvh .pv-head { margin: 0; }
+html[data-program] .pq-pre .pv-watch { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+html[data-program] .pq-pre table { width: 100%; font-variant-numeric: tabular-nums; }
+
+/* ---- a coach: a player's page, for a coach */
+html[data-program] .pq-coach .k-tiles { margin-bottom: 0; grid-template-columns: repeat(auto-fit, minmax(128px, 1fr)); }
+html[data-program] .pq-coach .k-tile b { font-size: 26px; }
+html[data-program] .pq-status { margin-top: 12px; font-size: 14.5px; line-height: 1.5; }
+html[data-program] .pq-status p { margin: 0 0 4px; }
+html[data-program] .pq-coach .pp-no { font-size: 64px; }
+
+/* ---- SportsCenter: this week's show, then every show you've made */
+html[data-program] .pq-scnews { margin: -6px 0 14px; font-size: 15px; color: var(--shell-soft); }
+html[data-program] .pq-shows { display: grid; gap: 18px; margin-bottom: 18px; align-items: start; }
+html[data-program] .pq-shows.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+html[data-program] .pq-shows > div { min-width: 0; }
+html[data-program] .pq-shows .sc-ep { margin: 0 0 12px; }
+html[data-program] .pq-shows .sc-drop { display: none; } /* (the rundown is always open here) */
+html[data-program] .pq-past .k-t tbody tr { cursor: pointer; }
+html[data-program] .pq-clip { display: block; max-width: 44ch; overflow: hidden; text-overflow: ellipsis; }
+
+/* ---- search: results for what you typed */
+html[data-program] .pq-found { padding: 6px 12px 10px; }
+html[data-program] .pq-srch .srch-nm { display: inline-flex; align-items: center; gap: 8px; }
+html[data-program] .pq-srch .srch-nm small { display: block; font-weight: 400; }
+html[data-program] .pq-srch .srch-logo { width: 22px; height: 22px; object-fit: contain; }
+html[data-program] .pq-srch .fnd-lg { margin-left: 8px; }
+html[data-program] .pq-srch tr.gone > * { color: var(--shell-soft); }
+html[data-program] .pq-srch tbody tr { cursor: pointer; }
+html[data-program] .pq-srch .srch-nil { margin-left: 5px; font-style: normal; font-size: 13px; color: var(--shell-soft); }
+html[data-program] .pq-find .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+@media (max-width: 1099px) {
+  html[data-program] .pq-read, html[data-program] .pq-game.k-two, html[data-program] .pq-pre.k-two, html[data-program] .pq-shows.two, html[data-program] .pq-coach .pp-top { grid-template-columns: minmax(0, 1fr); }
+  html[data-program] .pq-read { justify-content: stretch; }
+  html[data-program] .pq-beside { position: static; }
+  html[data-program] .pq-lead { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 599px) {
+  html[data-program] .pq-reader { padding: 18px 16px 22px; }
+  html[data-program] .pq-pre .pv-watch { grid-template-columns: minmax(0, 1fr); }
+  html[data-program] .pq-story .pq-mk .fd-th { width: 72px; height: 48px; }
+}
+/* (a light that needs you says so in full, at any width) */
+html[data-program] .wp-s.warn b { display: none; }
+html[data-program] .wp-s.warn span { position: static; width: auto; height: auto; clip-path: none; }
+html[data-program] .pq-page .k-bar > .k-count { font: 400 14px/1.3 "Segoe UI", system-ui, sans-serif; color: var(--shell-soft); } /* (the phone has a .k-count of its own) */
+html[data-program] .pq-grid { align-items: stretch; }
+html[data-program] .pq-game .bx-name { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 8px; align-items: baseline; }
+html[data-program] .pq-game .bx-name > i { grid-column: 1 / -1; font: 400 13px/1.4 "Segoe UI", system-ui, sans-serif; letter-spacing: 0; color: var(--shell-soft); }
+html[data-program] .pq-game .bx-name > b { font-size: 21px; } html[data-program] .pq-game .bx-name > .rk { font-size: 15px; }
+html[data-program] .pq-game .bx-name > b:only-of-type { grid-column: 1 / -1; }
+html[data-program] .pq-coach .pp-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+html[data-program] .pq-coach .k-chip { background: rgba(255, 255, 255, .14); color: #fff; }
+html[data-program] .pq-coach .k-chip.good { background: #dcefe1; color: #17512a; }
+
+/* ---- nothing under 13: the phone's own pieces, read at a desk (a story's drawn art is a picture and keeps its lettering) */
+html[data-program] .wp-line .tick :is(b, i, u, span) { font-size: 13px; }
+html[data-program] .pq-pre :is(.pv-stage, .pv-team i, .pv-lead span, .pv-lead i, th, .rk) { font-size: 13px; }
+html[data-program] .pq-game :is(th, td, .rk, small, i) { font-size: max(13px, 1em); }
+html[data-program] .pq-coach :is(.cr-main small, .cr-rec i, .cp-arch small, .cp-l, .cp-w, .cp-ends span, .nd small, .cc-st i, .cc-st small) { font-size: 13px; }
+html[data-program] .pq-sc :is(.sc-k, .sc-lgtag, .sc-new, .sc-m, .sc-tm span, .sc-ch, .sc-dl a, .sc-st .st, .sc-steps small, summary small, .sc-txh span, .sc-tl .who, .sc-tl .tx b, button i) { font-size: 13px; }
+html[data-program] .pq-reader :is(.desk, .byline-who i, .byline-when, .cm-list h3, .cm-list h3 i, .cm-body b, .cm-likes, figcaption) { font-size: 13px; }
+html[data-program] .pq-coach .cp-ax { grid-template-columns: minmax(0, 6.6rem) minmax(0, 1fr) minmax(0, 6.6rem); } html[data-program] .pq-coach .cp-ends span { white-space: nowrap; }
+html[data-program] .pq-coach .k-chip { display: inline-flex; align-items: center; }
+@media (max-width: 899px) { /* (a narrow window: the dots alone, so the line keeps its room) */
+  html[data-program] .wp-s.warn span { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); }
+  html[data-program] .wp-play .sc-dot { left: 30px; }
+}
+@media (max-width: 899px) { html[data-program] .wp-line .bl-sc { overflow: hidden; } html[data-program] .wp-line .bl-sc .tick { flex: 0 0 86px; } }
+html[data-program] main:has(.pq-page) .wp-top .up-pill { font-size: 13px; }
+
+/* ---- the line as the phone has it now: the logo opens the rundown, the words go where they point, the scores with their punchline */
+html[data-program] .wp-line .bl-in { width: 46px; font-size: 13px; }
+html[data-program] .wp-line .bl-in .bl-logo { width: 22px; height: 22px; }
+html[data-program] .wp-line .bl-in svg { width: 18px; height: 14px; }
+html[data-program] .wp-line .bl-in small { font-size: 13px; line-height: 1; }
+html[data-program] .wp-line .bl-in:has(.bl-logo) small, html[data-program] .wp-line .bl-in:has(svg) small { display: none; } /* (46 high: the mark alone; it says what it opens to a pointer and a screen reader) */
+html[data-program] .wp-line .bl-in:hover, html[data-program] .wp-line .bl-mode:hover, html[data-program] .wp-line .bl-gm:hover { background: #2a2e35; }
+html[data-program] .wp-line .bl-k u, html[data-program] .wp-line .bl-k b { font-size: 13px; }
+html[data-program] .wp-line .bl-gm { gap: 22px; padding: 0 14px; }
+html[data-program] .wp-line .bl-tm { font: 600 14.5px/1.3 "Segoe UI", system-ui, sans-serif; }
+html[data-program] .wp-line .bl-tm .bl-logo { width: 22px; height: 22px; }
+html[data-program] .wp-line .bl-tm b u, html[data-program] .wp-line .bl-gm em { font-size: 13px; }
+html[data-program] .wp-line .bl-plate { font: 700 17px/1 "Segoe UI", system-ui, sans-serif; padding: 0 14px; }
+html[data-program] .wp-line .bl-mode { width: auto; display: flex; align-items: center; gap: 7px; padding: 0 12px; border-left: 1px solid #353a42; font: 600 13px/1 "Segoe UI", system-ui, sans-serif; }
+html[data-program] .wp-line .bl-mode svg { width: 18px; height: 14px; }
+html[data-program] .wp-line .bl-h.long { font-size: 14px; }
+@media (max-width: 899px) { html[data-program] .wp-line .bl-mode { font-size: 0; gap: 0; padding: 0 9px; } html[data-program] .wp-line .bl-gm { gap: 10px; padding: 0 8px; } html[data-program] .wp-line .bl-tm b { flex: 0 1 auto; } }
+html[data-program] .wp-line .bl-in:has(> svg) { display: none; } /* (no team to show: the red button at the left end is the same door) */
+html[data-program] .wp-line .bl-h.long { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; white-space: normal; font-size: 13px; line-height: 1.22; }
+html[data-program] .wp-line .bl-it .bl-tx { align-items: center; }
+@media (max-width: 1699px) { html[data-program] .wp-s.end em { display: none; } }
+
+/* The line's own buttons, as the phone has them (2.4.154): its league, Next, National or My team, Start over. */
+html[data-program] .wp-line .bl-lg { width: auto; display: flex; align-items: center; gap: 7px; padding: 0 12px; border-right: 1px solid #353a42; background: none; font: 700 13px/1 "Segoe UI", system-ui, sans-serif; } html[data-program] .wp-line .bl-lg svg { width: 16px; height: 9px; }
+html[data-program] .wp-line :is(.bl-next, .bl-who, .bl-over:not([hidden])) { flex: none; width: auto; display: flex; align-items: center; gap: 7px; padding: 0 12px; border: 0; border-left: 1px solid #353a42; background: none; color: #fff; font: 600 13px/1 "Segoe UI", system-ui, sans-serif; cursor: pointer; }
+html[data-program] .wp-line .bl-next svg { width: 18px; height: 14px; } html[data-program] .wp-line :is(.bl-next small, .bl-over span) { font-size: 13px; }
+html[data-program] .wp-line .bl-who { flex-direction: column; align-items: flex-start; justify-content: center; gap: 3px; color: #a9b1bd; } html[data-program] .wp-line .bl-who b { font-size: 13px; line-height: 1; } html[data-program] .wp-line .bl-who b.on { color: #fff; }
+html[data-program] .wp-line :is(.bl-next, .bl-who, .bl-over, .bl-lg):hover { background: #2a2e35; }
+@media (max-width: 899px) { html[data-program] .wp-line :is(.bl-next small, .bl-over span) { display: none; } html[data-program] .wp-line :is(.bl-next, .bl-over:not([hidden])) { padding: 0 9px; } }
