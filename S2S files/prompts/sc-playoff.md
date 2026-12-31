@@ -7,7 +7,7 @@ end, then the bracket: who is left, who they play, and who could be waiting afte
    doesn't give away who survived.
 2. `## The playoff games`: every playoff game in `games`, biggest first. With one or
    two, go all the way through them. With three or four, a start, a swing and a
-   finish each. Say what round it is when `round` says so. Give every final. A radio
+   finish each. Say what round it is when `round` says so. Give every final. A
    call only in a game that has `theCall`, two at most. A line for the team that
    goes home. A bowl game outside the playoff is told only when it is `yours`, and
    then in Your team.

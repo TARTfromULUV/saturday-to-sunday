@@ -1,0 +1,105 @@
+# The Windows program, built and tried with nobody's PC: the public tree is made (tools/publish-public.mjs), the installer is
+# built from it (desktop/build.mjs --from), installed on the runner, and docs/dev/desktop/installed-test.mjs drives the
+# installed copy. The installer and the test's pictures are kept as the run's files. Red means don't hand that installer out.
+#
+# It is started by hand (Actions ▸ program ▸ Run workflow). It also runs on a pull request that changes the program's shell,
+# its test or this file: a hand-started workflow that only exists on a branch can't be started, so that is how a change to
+# any of the three proves itself before it is merged.
+name: program
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'desktop/**'
+      - 'docs/dev/desktop/installed-test.mjs'
+      - '.github/workflows/program.yml'
+permissions:
+  contents: read
+concurrency:
+  group: program-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  installer:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    env:
+      PUBLIC_REPO: https://github.com/TARTfromULUV/saturday-to-sunday
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --omit=optional --no-audit --no-fund
+      # The public tree, protected, exactly as it is published: what everyone but the owner gets.
+      - name: Make the public tree
+        shell: pwsh
+        run: |
+          $tools = Join-Path $env:RUNNER_TEMP 'protect'
+          New-Item -ItemType Directory -Force $tools | Out-Null
+          npm install --prefix $tools esbuild javascript-obfuscator --no-audit --no-fund
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          node tools/publish-public.mjs (Join-Path $env:RUNNER_TEMP 'public') $tools
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+      # The build is marked with the public repo's newest commit: Settings offers an update when that repo moves past it, and
+      # never offers to go back to what is published today.
+      - name: Build the installer
+        shell: pwsh
+        working-directory: desktop
+        run: |
+          $sha = (git ls-remote $env:PUBLIC_REPO refs/heads/main).Split()[0]
+          if (-not $sha) { Write-Error 'could not read the public repo'; exit 1 }
+          npm ci --no-audit --no-fund
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          node build.mjs --from (Join-Path $env:RUNNER_TEMP 'public') --sha $sha
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Get-ChildItem dist -Filter 'S2S-Setup-*.exe' | Format-Table Name, Length
+      - uses: actions/upload-artifact@v4
+        with:
+          name: S2S-Setup
+          path: desktop/dist/S2S-Setup-*.exe
+          if-no-files-found: error
+          compression-level: 0
+      - name: Install it
+        shell: pwsh
+        run: |
+          $setup = (Get-ChildItem desktop/dist -Filter 'S2S-Setup-*.exe' | Select-Object -First 1).FullName
+          Start-Process -FilePath $setup -ArgumentList '/S' -Wait
+          $exe = $null
+          foreach ($i in 1..60) {
+            $exe = Get-ChildItem (Join-Path $env:LOCALAPPDATA 'Programs') -Recurse -Filter 'S2S.exe' -ErrorAction SilentlyContinue | Select-Object -First 1
+            if ($exe) { break }
+            Start-Sleep -Seconds 2
+          }
+          if (-not $exe) { Write-Error 'S2S.exe was not installed'; exit 1 }
+          "S2S_EXE=$($exe.FullName)" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          Write-Host "Installed: $($exe.FullName)"
+      - run: npm install --no-save --no-audit --no-fund playwright@1.56.1
+      - run: npx playwright install chromium
+      # S2S_TEST_THIS_PC: the runner is nobody's PC, so the test may also try Start with Windows and a start on the usual
+      # data folder. GITHUB_TOKEN: reading the public repo's newest commit isn't cut off by the runner's shared address.
+      - name: Drive the installed program
+        shell: pwsh
+        env:
+          S2S_TEST_THIS_PC: '1'
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          $shots = Join-Path $env:RUNNER_TEMP 'shots'
+          New-Item -ItemType Directory -Force $shots | Out-Null
+          node docs/dev/desktop/installed-test.mjs $env:S2S_EXE (Join-Path $env:RUNNER_TEMP 's2s-test-data') 7791 $shots
+          exit $LASTEXITCODE
+      - name: Keep the program's own logs
+        if: always()
+        shell: pwsh
+        run: |
+          $shots = Join-Path $env:RUNNER_TEMP 'shots'
+          New-Item -ItemType Directory -Force $shots | Out-Null
+          Get-ChildItem $env:RUNNER_TEMP -Directory -Filter 's2s-test-data*-window' -ErrorAction SilentlyContinue | ForEach-Object {
+            $log = Join-Path $_.FullName 's2s.log'
+            if (Test-Path $log) { Copy-Item $log (Join-Path $shots "$($_.Name).log"); Write-Host "::group::$($_.Name)"; Get-Content $log -Tail 60; Write-Host '::endgroup::' }
+          }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: installed-test
+          path: ${{ runner.temp }}/shots
+          if-no-files-found: warn

@@ -161,6 +161,8 @@ decoration, they are what makes the sentence a report rather than a summary.
 The rest of the timeline is thinner and the rules there are strict:
 
 - `confidence: "low"` — the evidence is ambiguous. Name nobody.
+- `confidence: "partial"` — it was a run, or a pass (and who threw it, when a
+  `passer` is there), but not who scored. Say that much and no more.
 - No `scorer` at all — the scorer is unknown. Say the team scored, with the
   quarter and clock, and stop there.
 
@@ -172,8 +174,8 @@ likely from the statlines. A piece that says "Michigan scored with 47 seconds
 left" is correct; one that says "Michigan returned the ensuing kickoff for a
 touchdown" is fiction.
 
-Most rushing touchdowns come back unattributed. That is the data, not an
-oversight — do not fill the gap by guessing which back it was.
+Some touchdowns come back unattributed. That is the data, not an oversight —
+do not fill the gap by guessing who it was.
 
 ## Write from the box score
 
